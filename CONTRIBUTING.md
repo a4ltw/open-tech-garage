@@ -1,137 +1,137 @@
-# Contributing to Open Source Tools
+# 貢獻開源工具
 
-Thank you for your interest in contributing to our open source tools collection! This document provides guidelines and instructions for contributing.
+感謝您有興趣為我們的開源工具集做出貢獻！本文件提供貢獻的指南和說明。
 
-## Quick Start Guide
+## 快速入門指南
 
-1. [Choose your contribution type](#types-of-contributions)
-2. [Review the submission process](#submission-process)
-3. [Follow our documentation guidelines](#documentation-requirements)
-4. [Understand our review process](#review-process)
-5. [Styling Guidelines](#style-guidelines)
-6. [Additional Resources](#additional-resources)
-7. [Need Help](#need-help)
+1. [選擇您的貢獻類型](#貢獻類型)
+2. [檢閱提交流程](#提交流程)
+3. [遵循我們的文件指南](#文件要求)
+4. [了解我們的審查流程](#審查流程)
+5. [樣式指南](#樣式指南)
+6. [其他資源](#其他資源)
+7. [需要協助](#需要協助)
 
-## Types of Contributions
+## 貢獻類型
 
-### 1. Tool Submissions
-- Submit new open source tools that align with our mission
-- Tools must be well-documented and maintained
-- Must include all required information in the submission template
+### 1. 工具提交
+- 提交符合我們使命的新開源工具
+- 工具必須有良好的文件和維護
+- 必須在提交範本中包含所有必要資訊
 
-### 2. Documentation Improvements
-- Enhance existing tool documentation
-- Fix typos or unclear instructions
-- Add usage examples or tutorials
+### 2. 文件改善
+- 加強現有工具文件
+- 修正錯字或不清楚的說明
+- 新增使用範例或教學
 
-### 3. Bug Reports
-- Report issues with listed tools
-- Provide clear reproduction steps
-- Include system information when relevant
+### 3. 錯誤報告
+- 回報所列工具的問題
+- 提供清楚的重現步驟
+- 在相關時包含系統資訊
 
-### 4. Feature Suggestions
-- Propose new features for listed tools
-- Suggest improvements to the repository structure
-- Recommend new categories or tags
+### 4. 功能建議
+- 為所列工具提出新功能
+- 建議改善儲存庫結構
+- 推薦新類別或標籤
 
-## Submission Process
+## 提交流程
 
-### 1. Initial Submission
-- Create a new issue using the "New Tool Submission" template
-- For existing tools, the label will be changed from 'new-tool' to 'edit-tool'
-- Provide required information:
-  - Tool name, URL, and category
-  - Deployment method and requirements
-  - Target users and use cases
+### 1. 初始提交
+- 使用「新工具提交」範本建立新問題
+- 對於現有工具，標籤將從「新工具」變更為「編輯工具」
+- 提供必要資訊：
+  - 工具名稱、URL 和類別
+  - 部署方法和要求
+  - 目標使用者和使用案例
 
-### 2. Review Process
-- Issue is automatically labeled with 'new-tool' and 'needs-review'
-- OCF/WPI team reviews the submission
-- Community members can provide feedback
-- Tool is assessed against basic criteria
+### 2. 審查流程
+- 問題會自動標示為「新工具」和「需要審查」
+- OCF/WPI 團隊會審查提交內容
+- 社群成員可以提供回饋
+- 工具會根據基本標準進行評估
 
-### 3. Automation Process
-When approved:
-- 'approved' label is added and 'needs-review' is removed
-- Automated GitHub Action workflow triggers
-- Tool information is processed and validated
-- Documentation is automatically generated
-- Repository is updated with new tool information
-- Issue is automatically closed upon successful integration
+### 3. 自動化流程
+核准後：
+- 新增「已核准」標籤並移除「需要審查」
+- 自動化的 GitHub Action 工作流程會觸發
+- 工具資訊會被處理和驗證
+- 文件會自動產生
+- 儲存庫會更新為新的工具資訊
+- 成功整合後，問題會自動關閉
 
-## Documentation Requirements
+## 文件要求
 
-Each tool in our repository must include:
+我們儲存庫中的每個工具都必須包含：
 
-### 1. Overview
-- Tool purpose and features
-- Use cases and benefits
-- Target audience
+### 1. 總覽
+- 工具用途和功能
+- 使用案例和優點
+- 目標對象
 
-### 2. Technical Details
-- System requirements
-- Dependencies
-- Installation guides
-- Configuration options
+### 2. 技術細節
+- 系統要求
+- 依賴項
+- 安裝指南
+- 設定選項
 
-### 3. User Guides
-- Step-by-step setup
-- Basic usage
-- Advanced features
-- Troubleshooting
+### 3. 使用者指南
+- 逐步設定
+- 基本用法
+- 進階功能
+- 疑難排解
 
-### 4. Evaluation Results
-- Performance metrics
-- Security assessment
-- Usability findings
-- Recommended alternatives
+### 4. 評估結果
+- 效能指標
+- 安全性評估
+- 可用性發現
+- 建議的替代方案
 
-## Review Process
+## 審查流程
 
-### 1. Initial Check
-- All required information provided
-- Meets basic quality standards
-- Appropriate categorization
+### 1. 初始檢查
+- 提供所有必要資訊
+- 符合基本品質標準
+- 適當的分類
 
-### 2. Technical Review
-- Code quality assessment
-- Security check
-- Documentation review
+### 2. 技術審查
+- 程式碼品質評估
+- 安全性檢查
+- 文件審查
 
-### 3. Community Feedback
-- Community members can comment
-- Suggestions for improvements
-- Use case validation
+### 3. 社群回饋
+- 社群成員可以發表評論
+- 改善建議
+- 使用案例驗證
 
-### 4. Final Approval
-- OCF/WPI team adds 'approved' label
-- Automated integration process begins
-- Changes are committed to the repository
+### 4. 最終核准
+- OCF/WPI 團隊新增「已核准」標籤
+- 自動化整合流程開始
+- 變更會提交至儲存庫
 
-## Style Guidelines
+## 樣式指南
 
-### Documentation
-- Use clear, concise language
-- Include code examples when relevant
-- Follow markdown best practices
-- Keep formatting consistent
+### 文件
+- 使用清晰、簡潔的語言
+- 在相關時包含程式碼範例
+- 遵循 markdown 最佳實務
+- 保持格式一致
 
-### Metadata
-- Use appropriate categories and tags 
-- Keep descriptions informative but brief
-- Include all required links
-- Update timestamps when needed
+### 元資料
+- 使用適當的類別和標籤
+- 保持描述資訊豐富但簡潔
+- 包含所有必要的連結
+- 需要時更新時間戳
 
-## Additional Resources
+## 其他資源
 
-- [Automation Process](.github/README-scripts.md) - How the automated submission process works
+- [自動化流程](.github/README-scripts.md) - 自動化提交流程的運作方式
 
-## Need Help?
+## 需要協助？
 
-If you have questions about contributing:
-1. Check existing issues
-2. Check the workflow run logs (if automation-related)
-3. Create a new issue with the label `question`
-4. Contact the maintainers
+如果您對貢獻有任何疑問：
+1. 檢查現有問題
+2. 檢查工作流程執行記錄（如果與自動化相關）
+3. 建立一個標示為「問題」的新問題
+4. 聯絡維護人員
 
-Thank you for contributing to making open source tools more accessible and useful for everyone!
+感謝您為讓開源工具對每個人都更容易存取和使用而做出貢獻！

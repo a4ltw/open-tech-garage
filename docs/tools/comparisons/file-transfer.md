@@ -1,30 +1,30 @@
-# File Transfer Tools Comparison
-## Overview
-Quick comparison of key features and ratings:
+# 檔案傳輸工具比較
+## 總覽
+主要功能和評分的快速比較：
 
-| Tool | Overall Rating | Cost | Technical Level | Key Features |
+| 工具 | 整體評分 | 費用 | 技術層級 | 主要功能 |
 |------|----------------|------|-----------------|--------------|
-| [Magic Wormhole](https://github.com/magic-wormhole/magic-wormhole) | ⭐⭐⭐⭐☆ (4.15) | Fully Free | Intermediate | Secure File Transfer, End-to-End Encryption, Human-Friendly One-Time Codes |
-| [Send](https://github.com/timvisee/send) | ⭐⭐⭐⯪☆ (3.62) | Free Core | Beginner | Email Delivery, Email API, Template Management |
-| [Croc](https://github.com/schollz/croc) | ⭐⭐⭐⯪☆ (3.98) | Fully Free | Intermediate | Secure File Transfer, End-to-End Encryption, Cross-Platform Support |
+| [Magic Wormhole](https://github.com/magic-wormhole/magic-wormhole) | ⭐⭐⭐⭐☆ (4.15) | 完全免費 | 中級 | 安全檔案傳輸、端對端加密、人性化的一次性代碼 |
+| [Send](https://github.com/timvisee/send) | ⭐⭐⭐⯪☆ (3.62) | 免費核心 | 初學者 | 電子郵件傳送、電子郵件 API、範本管理 |
+| [Croc](https://github.com/schollz/croc) | ⭐⭐⭐⯪☆ (3.98) | 完全免費 | 中級 | 安全檔案傳輸、端對端加密、跨平台支援 |
 
-## Platform Support
-| Tool | Operating Systems | Mobile Support | Offline Use | Languages | Usability Rating |
+## 平台支援
+| 工具 | 作業系統 | 行動裝置支援 | 離線使用 | 語言 | 可用性評分 |
 |------|------------------|----------------|--------------|-----------|------------------|
-| [Magic Wormhole](https://github.com/magic-wormhole/magic-wormhole) | MacOS, Linux, Windows | ❌ | ❌ | English | ⭐⭐⭐⭐⯪ (4.30) |
-| [Send](https://github.com/timvisee/send) | Windows, macOS, Linux, Android, iOS | ✅ | ✅ | Over 71 languages including English and Simplified and Traditional Chinese | ⭐⭐⭐⯪☆ (3.30) |
-| [Croc](https://github.com/schollz/croc) | Windows, macOS, Linux, Android, iOS | ❌ | ❌ | English | ⭐⭐⭐⭐⯪ (4.30) |
+| [Magic Wormhole](https://github.com/magic-wormhole/magic-wormhole) | MacOS、Linux、Windows | ❌ | ❌ | 英文 | ⭐⭐⭐⭐⯪ (4.30) |
+| [Send](https://github.com/timvisee/send) | Windows、macOS、Linux、Android、iOS | ✅ | ✅ | 超過 71 種語言，包括英文、簡體中文和繁體中文 | ⭐⭐⭐⯪☆ (3.30) |
+| [Croc](https://github.com/schollz/croc) | Windows、macOS、Linux、Android、iOS | ❌ | ❌ | 英文 | ⭐⭐⭐⭐⯪ (4.30) |
 
-## Security & Privacy
-| Tool | Security Features | Data Collection | License | Community Support | Security Rating |
+## 安全與隱私
+| 工具 | 安全功能 | 資料收集 | 授權 | 社群支援 | 安全評分 |
 |------|-------------------|-----------------|----------|------------------|----------------|
-| [Magic Wormhole](https://github.com/magic-wormhole/magic-wormhole) | End-to-End Encryption, One-Time Passwords (OTPs) for Authentication, Public/Private Key Pair Encryption, Strong Cryptography (RSA & X25519), Protection Against Man-in-the-Middle (MITM) Attacks, Human-Friendly Verification Codes, Secure Key Exchange, Default Use of Secure Communication Protocols (TLS). | Minimal | GNU AGPL V3 | ✅ | ⭐⭐⭐⭐⯪ (4.60) |
-| [Send](https://github.com/timvisee/send) | E2EE, Transport Layer Security (TLS) | Minimal | MPL-2.0 | ✅ | ⭐⭐⭐⯪☆ (3.40) |
-| [Croc](https://github.com/schollz/croc) | End-to-End Encryption with PAKE, One-Time Code Phrases, Custom Code Support, Resumable Transfers, No Port Forwarding Required, IPv6 and IPv4 Support, SOCKS5 Proxy Support (including Tor), No Account Required, Open Source under MIT License. | Minimal | MIT License | ⚠️ | ⭐⭐⭐⭐☆ (4.20) |
+| [Magic Wormhole](https://github.com/magic-wormhole/magic-wormhole) | 端對端加密、用於驗證的一次性密碼（OTP）、公鑰/私鑰對加密、強密碼學（RSA 和 X25519）、防禦中間人（MITM）攻擊、人性化的驗證碼、安全金鑰交換、預設使用安全通訊協定（TLS）。 | 最少 | GNU AGPL V3 | ✅ | ⭐⭐⭐⭐⯪ (4.60) |
+| [Send](https://github.com/timvisee/send) | E2EE、傳輸層安全性（TLS） | 最少 | MPL-2.0 | ✅ | ⭐⭐⭐⯪☆ (3.40) |
+| [Croc](https://github.com/schollz/croc) | 使用 PAKE 進行端對端加密、一次性代碼片語、自訂代碼支援、可續傳的傳輸、無需連接埠轉送、支援 IPv6 和 IPv4、支援 SOCKS5 代理（包括 Tor）、無需帳戶、在 MIT 授權下開源。 | 最少 | MIT 授權 | ⚠️ | ⭐⭐⭐⭐☆ (4.20) |
 
-## Maintenance & Deployment
-| Tool | Deployment Type | Maintenance Status | Last Tested | Maintenance Rating |
+## 維護與部署
+| 工具 | 部署類型 | 維護狀態 | 最近測試日期 | 維護評分 |
 |------|----------------|-------------------|-------------|-------------------|
-| [Magic Wormhole](https://github.com/magic-wormhole/magic-wormhole) | A service with a local client that’s hosted by a third party - You install a client on your device, but it connects to and depends on a remote server. | Updated at least once a month. The development team is responsive to good changes. No clear government funding. Appears to be done by an individual , which may support neutrality. Overall is financially stable. | 2025-04-02 | ⭐⭐⭐☆☆ (3.00) |
-| [Send](https://github.com/timvisee/send) | A service with a local client that’s hosted by a third party and A service that is hosted by a third party but can also be self-hosted | It is not frequently updated but the main developer is responsive to updates. There, is no funding for this project, but you can donate to the developer. There are also no sponsorships, but the software appears to be financially sustainable. | 2025-03-27 | ⭐⭐⭐⯪☆ (3.30) |
-| [Croc](https://github.com/schollz/croc) | A service that is hosted by a third party but can also be self-hosted. | Frequent Updates. Pretty responsive with the latest commits occurring at least a couple times a month. Funded by Zack Shollz (Software Engineer + Scientist & owner of project). Not government backed which may impact the level of security (vulnerabilities more common due to lower resources. There are about 20 monthly sponsors. | 2025-04-07 | ⭐⭐⭐⯪☆ (3.30) |
+| [Magic Wormhole](https://github.com/magic-wormhole/magic-wormhole) | 一款帶有本機客戶端的服務，由第三方託管 - 您在您的裝置上安裝一個客戶端，但它會連接並依賴遠端伺服器。 | 每月至少更新一次。開發團隊對好的變更反應迅速。沒有明確的政府資金。似乎是由個人完成的，這可能支援中立性。總體而言，財務狀況穩定。 | 2025-04-02 | ⭐⭐⭐☆☆ (3.00) |
+| [Send](https://github.com/timvisee/send) | 一款帶有本機客戶端的服務，由第三方託管，也可以自行託管 | 更新不頻繁，但主要開發人員對更新反應迅速。這個專案沒有資金，但您可以向開發人員捐款。也沒有贊助，但軟體似乎在財務上是可持續的。 | 2025-03-27 | ⭐⭐⭐⯪☆ (3.30) |
+| [Croc](https://github.com/schollz/croc) | 一款由第三方託管的服務，但也可以自行託管。 | 頻繁更新。反應非常迅速，最新的提交至少每月幾次。由 Zack Shollz（軟體工程師 + 科學家和專案所有者）資助。沒有政府支持，這可能會影響安全等級（由於資源較少，漏洞更常見）。大約有 20 個每月贊助者。 | 2025-04-07 | ⭐⭐⭐⯪☆ (3.30) |

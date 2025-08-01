@@ -1,22 +1,22 @@
-# Data & Metadata Redaction Tools Comparison
-## Overview
-Quick comparison of key features and ratings:
+# 資料和元資料編輯工具比較
+## 總覽
+主要功能和評分的快速比較：
 
-| Tool | Overall Rating | Cost | Technical Level | Key Features |
+| 工具 | 整體評分 | 費用 | 技術層級 | 主要功能 |
 |------|----------------|------|-----------------|--------------|
-| [MAT2](https://github.com/jvoisin/mat2) | ⭐⭐⭐⯪☆ (3.83) | Fully Free | Intermediate | Metadata Removal, EXIF Data Stripping, Custom Metadata Configuration |
+| [MAT2](https://github.com/jvoisin/mat2) | ⭐⭐⭐⯪☆ (3.83) | 完全免費 | 中級 | 元資料移除、EXIF 資料剝離、自訂元資料設定 |
 
-## Platform Support
-| Tool | Operating Systems | Mobile Support | Offline Use | Languages | Usability Rating |
+## 平台支援
+| 工具 | 作業系統 | 行動裝置支援 | 離線使用 | 語言 | 可用性評分 |
 |------|------------------|----------------|--------------|-----------|------------------|
-| [MAT2](https://github.com/jvoisin/mat2) | Windows, Linux, macOS | ❌ | ✅ | English (due to command line interface) | ⭐⭐⭐☆☆ (3.00) |
+| [MAT2](https://github.com/jvoisin/mat2) | Windows、Linux、macOS | ❌ | ✅ | 英文（因使用命令列介面） | ⭐⭐⭐☆☆ (3.00) |
 
-## Security & Privacy
-| Tool | Security Features | Data Collection | License | Community Support | Security Rating |
+## 安全與隱私
+| 工具 | 安全功能 | 資料收集 | 授權 | 社群支援 | 安全評分 |
 |------|-------------------|-----------------|----------|------------------|----------------|
-| [MAT2](https://github.com/jvoisin/mat2) | MAT2 does not have dedicated security features as it primarily focuses on privacy by removing metadata from files. The tool's purpose is to strip EXIF data, location information, and device details embedded in files to prevent privacy leaks. However, it does not implement encryption, authentication, or other security measures like secure file transfer or data protection. Its privacy focus ensures no user data is collected, and it is open-source, allowing for transparency and community audits. | No Data Collection | GNU Lesser General Public License (LGPL-3.0) | ✅ | ⭐⭐⭐⭐☆ (4.00) |
+| [MAT2](https://github.com/jvoisin/mat2) | MAT2 沒有專用的安全功能，因為它主要透過從檔案中移除元資料來注重隱私。該工具的目的是剝離嵌入在檔案中的 EXIF 資料、位置資訊和裝置詳細資訊，以防止隱私洩漏。但是，它不實作加密、驗證或其他安全措施，例如安全檔案傳輸或資料保護。其注重隱私的特性確保不收集使用者資料，並且它是開源的，允許透明度和社群稽核。 | 無資料收集 | GNU 寬通用公共授權（LGPL-3.0） | ✅ | ⭐⭐⭐⭐☆ (4.00) |
 
-## Maintenance & Deployment
-| Tool | Deployment Type | Maintenance Status | Last Tested | Maintenance Rating |
+## 維護與部署
+| 工具 | 部署類型 | 維護狀態 | 最近測試日期 | 維護評分 |
 |------|----------------|-------------------|-------------|-------------------|
-| [MAT2](https://github.com/jvoisin/mat2) | A standalone software - Runs entirely locally (e.g., runs on computer and doesn’t depend on external server) | Actively maintained. The project receives multiple updates per year, with recent commits as of 2025. Updates include bug fixes, support for new file formats, and dependency improvements. The development team is highly responsive. The lead developer, Julien Voisin, is active in maintaining the tool and responds to issues regularly on GitLab. Feature requests and bug reports are typically acknowledged within a few days. Indirectly funded through its use in larger projects. Tails OS (a privacy-focused live operating system) integrates MAT2 and receives NGO and foundation funding, which indirectly supports MAT2’s development (supported by the Tails ecosystem which is supported by organizations like Tor Project, Access Now, and others). | 2025-04-29 | ⭐⭐⭐⯪☆ (3.70) |
+| [MAT2](https://github.com/jvoisin/mat2) | 一款獨立軟體 - 完全在本機端運行（例如，在電腦上運行，不依賴外部伺服器） | 積極維護。該專案每年都會收到多次更新，最近的提交截至 2025 年。更新包括錯誤修復、對新檔案格式的支援以及依賴項改進。開發團隊反應非常迅速。主要開發人員 Julien Voisin 積極維護該工具，並定期在 GitLab 上回應問題。功能請求和錯誤報告通常會在幾天內得到確認。透過在較大的專案中使用間接獲得資金。Tails OS（一個注重隱私的即時作業系統）整合了 MAT2，並獲得了非政府組織和基金會的資助，這間接支援了 MAT2 的開發（由 Tails 生態系統支援，該生態系統由 Tor 專案、Access Now 等組織支援）。 | 2025-04-29 | ⭐⭐⭐⯪☆ (3.70) |

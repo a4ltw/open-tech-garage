@@ -1,241 +1,241 @@
-# Example Assessment: Tor Browser
+# 評估範例：Tor 瀏覽器
 
-## Testing & Evaluation Sheet
+## 測試與評估表
 
-### Tool Overview
-- **Name**: Tor Browser
-- **Category**: Privacy & Security
-- **Purpose**: A privacy-focused web browser that routes traffic through the Tor network to protect users' anonymity and privacy online
-- **Date Tested**: 2024-03-15
-- **Status**: 
-  - [x] Deployed / Not Deployed (Launched or not)
-  - [x] Operational - Actively running/maintained
-  - [ ] In Testing - Currently being evaluated or piloted
-  - [ ] Inactive/Deprecated - No longer maintained or functional
-- **Deployment Architecture**:
-  - [x] A standalone software - Runs entirely locally (e.g., runs on computer and doesn't depend on external server)
-  - [ ] A locally hosted service with separate server and client component
-  - [ ] A service with a local client that's hosted by a third party
-  - [ ] A service that is hosted by a third party but can also be self-hosted
-- **Version**: 13.0.10
+### 工具總覽
+- **名稱**：Tor 瀏覽器
+- **類別**：隱私與安全
+- **用途**：一款注重隱私的網頁瀏覽器，可將流量路由至 Tor 網路，以保護使用者的匿名性和線上隱私
+- **測試日期**：2024-03-15
+- **狀態**：
+  - [x] 已部署 / 未部署（已啟動或未啟動）
+  - [x] 運作中 - 積極運行/維護
+  - [ ] 測試中 - 目前正在評估或試行
+  - [ ] 非活躍/已棄用 - 不再維護或運作
+- **部署架構**：
+  - [x] 獨立軟體 - 完全在本機執行（例如，在電腦上執行且不依賴外部伺服器）
+  - [ ] 本機託管的服務，具有獨立的伺服器和用戶端元件
+  - [ ] 具有本機用戶端的服務，由第三方託管
+  - [ ] 由第三方託管但也可以自行託管的服務
+- **版本**：13.0.10
 
-### Installation & Setup
-- **OS Compatibility**: Windows, macOS, Linux, Android
-- **Installation Manual**: Yes
-- **Installation Steps**: 
-  1. Download the appropriate version for your OS from torproject.org
-  2. Extract the downloaded file
-  3. Run the browser executable
-  4. Configure initial settings (optional)
-- **Common Installation Issues & Fixes**: 
-  - Issue: Browser fails to connect to Tor network
-  - Fix: Check internet connection and firewall settings
-  - Issue: Slow initial connection
-  - Fix: Wait for network to establish, consider using bridges
-- **User Documentation**: Yes
-- **Required Technical Knowledge**: Beginner
-- **Special Configurations**: None required for basic use
+### 安裝與設定
+- **作業系統相容性**：Windows、macOS、Linux、Android
+- **安裝手冊**：是
+- **安裝步驟**：
+  1. 從 torproject.org 下載適合您作業系統的版本
+  2. 解壓縮下載的檔案
+  3. 執行瀏覽器執行檔
+  4. 設定初始設定（可選）
+- **常見安裝問題與修正**：
+  - 問題：瀏覽器無法連線至 Tor 網路
+  - 修正：檢查網際網路連線和防火牆設定
+  - 問題：初始連線緩慢
+  - 修正：等待網路建立，考慮使用網橋
+- **使用者文件**：是
+- **所需技術知識**：初學者
+- **特殊設定**：基本使用無需特殊設定
 
-### Testing & Evaluation
+### 測試與評估
 
-#### Operational Functionality
-- **Functionality**
-  - Test Steps: Verified core features including browsing, private browsing, security settings, and network configuration
-  - [ ] The tool is mostly non-functional with many broken features and bugs
-  - [ ] Several broken features or bugs
-  - [ ] Minor bugs or issues
-  - [x] Mostly functional with few bugs or no bugs
-  - [ ] Fully functional with no bugs
+#### 操作功能
+- **功能**
+  - 測試步驟：驗證核心功能，包括瀏覽、私密瀏覽、安全設定和網路設定
+  - [ ] 該工具大多無法運作，有許多損壞的功能和錯誤
+  - [ ] 數個損壞的功能或錯誤
+  - [ ] 次要錯誤或問題
+  - [x] 大致上功能正常，幾乎沒有錯誤或沒有錯誤
+  - [ ] 功能完全正常，沒有錯誤
 
-- **Internet Dependence**:
-  - Simulated no internet connection: Browser cannot function without internet
-  - Tested on 2G/3G networks: Works but with reduced performance
+- **網際網路依賴性**：
+  - 模擬沒有網際網路連線：瀏覽器在沒有網際網路的情況下無法運作
+  - 在 2G/3G 網路上測試：可以運作，但效能會降低
 
-- **Localization & Language Support**
-  - Languages Available: 50+ languages
-  - East Asian Languages: Chinese (Simplified and Traditional), Japanese, Korean
-  - Community Localization: Yes, active community contributing translations
+- **在地化與語言支援**
+  - 可用語言：50 多種語言
+  - 東亞語言：中文（簡體和繁體）、日文、韓文
+  - 社群在地化：是，活躍的社群貢獻翻譯
 
-- **Mobile Accessibility**
-  - Mobile App: Available for Android
-  - Key Functions: All core browsing features work on mobile
-  - Mobile Browser Support: Not available for iOS
+- **行動裝置可及性**
+  - 行動應用程式：適用於 Android
+  - 主要功能：所有核心瀏覽功能都可在行動裝置上運作
+  - 行動瀏覽器支援：不適用於 iOS
 
-#### Usability for Non-Technical Users
-- **Ease of Installation & Deployment**
-  - Installation Steps: 3-4 steps
-  - Installation Type: One-click installation
-  - Documentation Status: Regularly updated
-  - Installation Time: 5-10 minutes
+#### 非技術使用者的可用性
+- **安裝與部署的簡易性**
+  - 安裝步驟：3-4 個步驟
+  - 安裝類型：一鍵安裝
+  - 文件狀態：定期更新
+  - 安裝時間：5-10 分鐘
 
-- **User Onboarding Experience**
-  - Tool-tips: Available for security features
-  - In-app Guidance: Security level settings explained
-  - Quick Start Guide: Included in documentation
+- **使用者入門體驗**
+  - 工具提示：適用於安全功能
+  - 應用程式內指引：已說明安全等級設定
+  - 快速入門指南：包含在文件中
 
-- **Technical Experience Level Required**
-  - No programming background needed
-  - Visual interface
-  - Menu-driven
-  - No terminal commands required
+- **所需技術經驗等級**
+  - 無需程式設計背景
+  - 視覺化介面
+  - 選單驅動
+  - 無需終端機命令
 
-#### Security & Privacy Strength
-- **Encryption Standards**
-  - Encryption: AES-256 encryption used
-  - E2E Encryption: Yes, for HTTPS connections
-  - Algorithm: AES-256-GCM for TLS 1.3
+#### 安全與隱私強度
+- **加密標準**
+  - 加密：使用 AES-256 加密
+  - E2E 加密：是，適用於 HTTPS 連線
+  - 演算法：適用於 TLS 1.3 的 AES-256-GCM
 
-- **Known Strength Resilience**
-  - Censorship Resistance: Yes, includes built-in bridges
-  - Circumvention Tools: Yes, built-in
-  - Known Weaknesses: Some websites block Tor exit nodes
+- **已知強度彈性**
+  - 抗審查性：是，包含內建網橋
+  - 規避工具：是，內建
+  - 已知弱點：某些網站會封鎖 Tor 出口節點
 
-- **Comparison with Known Standards**
-  - Meets or exceeds industry security standards
-  - Regular security audits
-  - Strong privacy protections
+- **與已知標準的比較**
+  - 符合或超過業界安全標準
+  - 定期安全稽核
+  - 強大的隱私保護
 
-- **Data Minimization**
-  - Minimal data collection
-  - No tracking
-  - No telemetry
+- **資料最小化**
+  - 最少的資料收集
+  - 無追蹤
+  - 無遙測
 
-- **Privacy Policy Transparency**
-  - Clear privacy policy
-  - No data collection
-  - Open source code
+- **隱私權政策透明度**
+  - 清晰的隱私權政策
+  - 無資料收集
+  - 開源程式碼
 
-#### Maintenance/Sustainability
-- **Community Support**
-  - Active community forums
-  - Documentation available
-  - Support channels: Forums, IRC, Email
+#### 維護/永續性
+- **社群支援**
+  - 活躍的社群論壇
+  - 提供文件
+  - 支援管道：論壇、IRC、電子郵件
 
-- **Development Active Status**
-  - Update Frequency: Monthly
-  - Team Responsiveness: High
-  - Last Update: March 2024
+- **開發活躍狀態**
+  - 更新頻率：每月
+  - 團隊回應速度：高
+  - 上次更新：2024 年 3 月
 
-- **Funding and Sponsorship**
-  - Main Funders: NGOs, individual donors
-  - Sponsors: Various privacy-focused organizations
-  - Financial Sustainability: Good, stable funding
+- **資金與贊助**
+  - 主要資助者：非政府組織、個人捐助者
+  - 贊助商：各種注重隱私的組織
+  - 財務永續性：良好，資金穩定
 
-#### Performance / Effectiveness & Reliability
-- **Testing Environment Setup**:
-  - Device: MacBook Pro M1, 16GB RAM
-  - OS: macOS 13.2
-  - Network: 100Mbps broadband
+#### 效能/有效性與可靠性
+- **測試環境設定**：
+  - 裝置：MacBook Pro M1，16GB RAM
+  - 作業系統：macOS 13.2
+  - 網路：100Mbps 寬頻
 
-- **User Experience Observations**
-  - Smooth browsing experience
-  - Responsive interface
-  - Occasional slowdowns on initial connection
+- **使用者體驗觀察**
+  - 流暢的瀏覽體驗
+  - 回應迅速的介面
+  - 初始連線時偶爾會變慢
 
-- **Speed & Responsiveness**:
-  - Load Time: 2-3 seconds for simple pages
-  - Responsiveness: Good
-  - Delays: Initial connection setup (30-60 seconds)
+- **速度與回應速度**：
+  - 載入時間：簡單頁面 2-3 秒
+  - 回應速度：良好
+  - 延遲：初始連線設定（30-60 秒）
 
-- **Resource Usage**:
-  - CPU: 5-15% during normal use
-  - Memory: 200-300MB
-  - Storage: 100MB
+- **資源使用**：
+  - CPU：正常使用期間 5-15%
+  - 記憶體：200-300MB
+  - 儲存空間：100MB
 
-- **Network Performance**:
-  - Latency: 200-300ms
-  - Bandwidth: 2-3Mbps
-  - Connection Stability: Good
+- **網路效能**：
+  - 延遲：200-300ms
+  - 頻寬：2-3Mbps
+  - 連線穩定性：良好
 
-- **Reliability**
-  - Error Rate: <1%
-  - Uptime: 99.9%
-  - Core Tests: 100% success rate
+- **可靠性**
+  - 錯誤率：<1%
+  - 正常執行時間：99.9%
+  - 核心測試：100% 成功率
 
-### Deployment Considerations
-- **Open Source & Transparency**:
-  - Fully open source
-  - Code available on GitHub
-  - Regular security audits
+### 部署考量
+- **開源與透明度**：
+  - 完全開源
+  - 程式碼可在 GitHub 上取得
+  - 定期安全稽核
 
-- **Cloud vs. Local Deployment**:
-  - Local deployment only
-  - No cloud requirements
-  - Self-contained application
+- **雲端與本機部署**：
+  - 僅限本機部署
+  - 無雲端需求
+  - 獨立應用程式
 
-- **Dependencies**:
-  - No external dependencies
-  - Self-contained
-  - Clear documentation
+- **依賴項**：
+  - 無外部依賴項
+  - 獨立
+  - 清晰的文件
 
-- **Post-Deployment Maintenance**
-  - Easy to maintain
-  - Regular updates
-  - Simple update process
+- **部署後維護**
+  - 易於維護
+  - 定期更新
+  - 簡單的更新流程
 
-### Testing Scenarios
-#### Scenario 1: Basic Browsing
-- Notes: Tested basic web browsing functionality
-- Documentation: All core features worked as expected
-- Performance: Good, with expected slowdown due to Tor routing
+### 測試情境
+#### 情境 1：基本瀏覽
+- 筆記：測試基本網頁瀏覽功能
+- 文件：所有核心功能皆如預期運作
+- 效能：良好，因 Tor 路由而預期會變慢
 
-#### Scenario 2: Security Features
-- Notes: Tested security settings and privacy features
-- Documentation: All security features functioned correctly
-- Performance: No impact on system performance
+#### 情境 2：安全功能
+- 筆記：測試安全設定和隱私功能
+- 文件：所有安全功能皆正常運作
+- 效能：對系統效能無影響
 
-### Insights & Recommendations
-- **Key Findings**
-  - Excellent privacy protection
-  - Good usability for non-technical users
-  - Reliable performance
-  - Strong community support
+### 洞見與建議
+- **主要發現**
+  - 出色的隱私保護
+  - 對非技術使用者而言具有良好的可用性
+  - 可靠的效能
+  - 強大的社群支援
 
-- **Strengths**:
-  - Strong privacy protections
-  - Easy to use
-  - Regular updates
-  - Good documentation
-  - Active community
+- **優點**：
+  - 強大的隱私保護
+  - 易於使用
+  - 定期更新
+  - 良好的文件
+  - 活躍的社群
 
-- **Weaknesses**:
-  - Slower than regular browsers
-  - Some websites block access
-  - No iOS support
-  - Initial connection setup time
+- **弱點**：
+  - 比一般瀏覽器慢
+  - 某些網站會封鎖存取
+  - 不支援 iOS
+  - 初始連線設定時間
 
-- **Suggested Improvements**
-  - Improve initial connection speed
-  - Add iOS support
-  - Enhance mobile experience
-  - Add more built-in bridges
+- **建議改進**
+  - 改善初始連線速度
+  - 新增 iOS 支援
+  - 增強行動裝置體驗
+  - 新增更多內建網橋
 
-- **Alternative Tools**:
-  - Brave Browser (less privacy-focused but faster)
-  - Firefox with privacy extensions (more customizable)
-  - I2P Browser (alternative anonymity network)
+- **替代工具**：
+  - Brave 瀏覽器（較不注重隱私但速度較快）
+  - 具有隱私擴充功能的 Firefox（更具可自訂性）
+  - I2P 瀏覽器（替代的匿名網路）
 
-### License
+### 授權
 - GPL-3.0
 
-### Cost/Resource Implications
-- **Total Cost of Ownership**:
-  - Free to use
-  - No premium features
-  - No hidden costs
-  - Minimal maintenance required
+### 成本/資源影響
+- **總擁有成本**：
+  - 免費使用
+  - 無付費功能
+  - 無隱藏成本
+  - 最少的維護需求
 
-### Why is this useful to civil societies in authoritarian environments?
-Tor Browser is particularly valuable for civil society organizations in authoritarian environments because:
-1. It provides strong anonymity and privacy protections
-2. It helps bypass internet censorship
-3. It protects against surveillance
-4. It's free and open source
-5. It's regularly updated to counter new censorship techniques
-6. It has built-in bridges to help access the Tor network in restricted regions
-7. It's available in multiple languages, including East Asian languages
-8. It requires minimal technical knowledge to use
-9. It's actively maintained and supported by a strong community
-10. It has been proven effective in various challenging environments
+### 這對威權環境中的公民社會有何用處？
+Tor 瀏覽器對於威權環境中的公民社會組織特別有價值，因為：
+1. 它提供強大的匿名性和隱私保護
+2. 它有助於規避網際網路審查
+3. 它能防範監視
+4. 它是免費且開源的
+5. 它會定期更新以應對新的審查技術
+6. 它有內建的網橋，有助於在受限制的地區存取 Tor 網路
+7. 它提供多種語言版本，包括東亞語言
+8. 它只需要最少的技術知識即可使用
+9. 它由一個強大的社群積極維護和支援
+10. 它已在各種具挑戰性的環境中證明其有效性
 
-Note: While Tor Browser is generally available worldwide, some countries actively block access to the Tor network. In such cases, users may need to use bridges or other circumvention tools to access the network. 
+注意：雖然 Tor 瀏覽器通常在全球都可用，但某些國家/地區會主動封鎖對 Tor 網路的存取。在這種情況下，使用者可能需要使用網橋或其他規避工具才能存取網路。

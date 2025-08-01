@@ -1,22 +1,22 @@
-# Language Tools Tools Comparison
-## Overview
-Quick comparison of key features and ratings:
+# 語言工具比較
+## 總覽
+主要功能和評分的快速比較：
 
-| Tool | Overall Rating | Cost | Technical Level | Key Features |
+| 工具 | 整體評分 | 費用 | 技術層級 | 主要功能 |
 |------|----------------|------|-----------------|--------------|
-| [LanguageTool](https://languagetool.org/) | ⭐⭐⭐⯪☆ (3.46) | Free Core | Beginner | Grammar Checking, Spelling Correction, Style Suggestions |
+| [LanguageTool](https://languagetool.org/) | ⭐⭐⭐⯪☆ (3.46) | 免費核心 | 初學者 | 文法檢查、拼字校正、樣式建議 |
 
-## Platform Support
-| Tool | Operating Systems | Mobile Support | Offline Use | Languages | Usability Rating |
+## 平台支援
+| 工具 | 作業系統 | 行動裝置支援 | 離線使用 | 語言 | 可用性評分 |
 |------|------------------|----------------|--------------|-----------|------------------|
-| [LanguageTool](https://languagetool.org/) | Windows, macOS, Linux, Android, iOS | ✅ | ✅ | 30 languages | ⭐⭐⭐⭐⯪ (4.70) |
+| [LanguageTool](https://languagetool.org/) | Windows、macOS、Linux、Android、iOS | ✅ | ✅ | 30 種語言 | ⭐⭐⭐⭐⯪ (4.70) |
 
-## Security & Privacy
-| Tool | Security Features | Data Collection | License | Community Support | Security Rating |
+## 安全與隱私
+| 工具 | 安全功能 | 資料收集 | 授權 | 社群支援 | 安全評分 |
 |------|-------------------|-----------------|----------|------------------|----------------|
-| [LanguageTool](https://languagetool.org/) | Data Encryption, No Storage of Text by Default, Self-Hosted Option, GDPR Compliance, Optional Offline Mode, Secure API Access | Extensive | LGPL-2.1 license | ✅ | ⭐⭐⯪☆☆ (2.60) |
+| [LanguageTool](https://languagetool.org/) | 資料加密、預設不儲存文字、自行託管選項、符合 GDPR、可選的離線模式、安全的 API 存取 | 廣泛 | LGPL-2.1 授權 | ✅ | ⭐⭐⯪☆☆ (2.60) |
 
-## Maintenance & Deployment
-| Tool | Deployment Type | Maintenance Status | Last Tested | Maintenance Rating |
+## 維護與部署
+| 工具 | 部署類型 | 維護狀態 | 最近測試日期 | 維護評分 |
 |------|----------------|-------------------|-------------|-------------------|
-| [LanguageTool](https://languagetool.org/) | A standalone software – Runs entirely locally: If you download and install the LanguageTool desktop application or set up the offline version, it runs entirely on your computer without sending data to external servers. A locally hosted service with separate server and client component: You can also self-host LanguageTool by setting up the backend (server) and using browser extensions or other clients that connect to it. This gives you full control over your data while keeping the tool’s features. A service with a local client that’s hosted by a third party: You can install a browser extension, add-on, or use the web interface (the local client). These clients connect to LanguageTool’s remote servers, which handle grammar checking and processing. User text is sent to their servers for analysis unless you use a self-hosted or offline version. | Has recent updates to the code. Development team is quick often. LanguageTool is part of the larger company, Learneo, which can provide funding. LanguageTool has paid/subscription versions that provide funding. The company seems to be financially stable as well. | 2025-04-29 | ⭐⭐⭐⭐⯪ (4.30) |
+| [LanguageTool](https://languagetool.org/) | 一款獨立軟體 – 完全在本機端運行：如果您下載並安裝 LanguageTool 桌面應用程式或設定離線版本，它會完全在您的電腦上運行，不會將資料傳送到外部伺服器。一款在本機端託管的服務，具有獨立的伺服器和客戶端元件：您也可以透過設定後端（伺服器）並使用連接到它的瀏覽器擴充功能或其他客戶端來自行託管 LanguageTool。這讓您可以完全控制您的資料，同時保留工具的功能。一款帶有本機客戶端的服務，由第三方託管：您可以安裝瀏覽器擴充功能、附加元件或使用網頁介面（本機客戶端）。這些客戶端會連接到 LanguageTool 的遠端伺服器，這些伺服器會處理文法檢查和處理。除非您使用自行託管或離線版本，否則使用者文字會傳送到他們的伺服器進行分析。 | 最近有程式碼更新。開發團隊通常很快。LanguageTool 是較大的公司 Learneo 的一部分，該公司可以提供資金。LanguageTool 有付費/訂閱版本，可提供資金。該公司似乎財務狀況穩定。 | 2025-04-29 | ⭐⭐⭐⭐⯪ (4.30) |

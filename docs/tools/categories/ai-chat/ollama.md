@@ -1,52 +1,52 @@
 # Ollama
 
-## Basic Information
-- **Tool Name**: Ollama
-- **Category**: AI Chat
-- **URL**: https://ollama.com/
-- **Description**: Run large language models locally on personal computers for private, offline AI assistance.
-- **Status**: Active
+## 基本資訊
+- **工具名稱**：Ollama
+- **類別**：AI 聊天
+- **URL**：https://ollama.com/
+- **描述**：在個人電腦上本機端運行大型語言模型，以提供私密、離線的人工智慧協助。
+- **狀態**：活躍
 
-## Core Features and Compatibility
-- **Core Features**: Offline LLM Operation, Local Model Hosting, Command-Line Interface, Multiple Model Support (LLaMA, etc.), Cross-Platform Compatibility, Model Management, API Integration Support, Fast Inference, Resource Usage Optimization, Custom Model Configuration
-- **Operating Systems**: macOS (Intel and Apple Silicon), Windows, Linux (Ubuntu/Debian-based)
-- **Offline Functionality**: ✅
-- **Mobile Support**: ❌
-- **Languages Supported**: Multiple languages including English, Chinese, Japanese, Spanish, Korean (model dependent)
-- **Technical Level**: Intermediate
+## 核心功能與相容性
+- **核心功能**：離線 LLM 操作、本機模型託管、命令列介面、多種模型支援（LLaMA 等）、跨平台相容性、模型管理、API 整合支援、快速推論、資源使用最佳化、自訂模型設定
+- **作業系統**：macOS（Intel 和 Apple Silicon）、Windows、Linux（基於 Ubuntu/Debian）
+- **離線功能**：✅
+- **行動裝置支援**：❌
+- **支援語言**：多種語言，包括英文、中文、日文、西班牙文、韓文（取決於模型）
+- **技術層級**：中級
 
-## Security and Privacy
-- **Security Features**: 100% Local Operation, No Data Collection or Transmission, System-Level Security, Offline Model Execution, No Cloud Dependencies, No Account Required, Open Source Codebase, Local Data Processing
-- **Data Collection Level**: No Data Collection
-- **Security and Privacy Rating**: ⭐⭐⭐⭐☆ (4.00)
+## 安全與隱私
+- **安全功能**：100% 本機操作、無資料收集或傳輸、系統層級安全性、離線模型執行、無雲端依賴、無需帳戶、開源程式碼庫、本機資料處理
+- **資料收集層級**：無資料收集
+- **安全與隱私評分**：⭐⭐⭐⭐☆ (4.00)
 
-## Deployment and Technical Details
-- **Deployment Architecture**: A standalone software - Runs entirely locally (e.g., runs on computer and doesn't depend on external server)
-- **License**: MIT License
-- **Cost**: Fully Free
+## 部署與技術細節
+- **部署架構**：一款獨立軟體 - 完全在本機端運行（例如，在電腦上運行，不依賴外部伺服器）
+- **授權**：MIT 授權
+- **費用**：完全免費
 
-## Maintenance and Support
-- **Maintenance Status**: Regular updates with recent version 0.6.8 released on May 3, 2025. Active GitHub repository with engaged community. Development team actively responds to issues and implements community feedback. Community-driven funding model with private backers and open-source contributors. No government funding, maintaining independence.
-- **Community Support**: ✅
-- **Maintenance and Sustainability Rating**: ⭐⭐⭐⭐⯪ (4.70)
+## 維護與支援
+- **維護狀態**：定期更新，最近版本 0.6.8 於 2025 年 5 月 3 日發布。活躍的 GitHub 儲存庫，社群參與度高。開發團隊積極回應問題並實作社群回饋。社群驅動的募資模式，有私人支持者和開源貢獻者。沒有政府資助，保持獨立性。
+- **社群支援**：✅
+- **維護與永續性評分**：⭐⭐⭐⭐⯪ (4.70)
 
-## Performance and Ratings
-- **Operational Functionality**: ⭐⭐⭐⯪☆ (3.30)
-- **Usability**: ⭐⭐⭐⯪☆ (3.70)
-- **Effectiveness and Reliability**: ⭐⭐⭐⭐⯪ (4.50)
-- **Overall Rating**: ⭐⭐⭐⭐☆ (4.05)
+## 效能與評分
+- **操作功能**：⭐⭐⭐⯪☆ (3.30)
+- **可用性**：⭐⭐⭐⯪☆ (3.70)
+- **有效性與可靠性**：⭐⭐⭐⭐⯪ (4.50)
+- **整體評分**：⭐⭐⭐⭐☆ (4.05)
 
-## Documentation & Testing
-- **Full Documentation**: [Ollama Documentation](https://github.com/user-attachments/files/20054085/ollama.pdf)
-- **Version Tested**: 0.6.8
-- **Date Tested**: 2025-05-06
-- **Testing Environment**: Macbook Pro (14 inch, M4 Chip), 10-core CPU, 24 GB Memory, OS: 15.2 Sequoia, Network: Wifi
+## 文件與測試
+- **完整文件**：[Ollama 文件](https://github.com/user-attachments/files/20054085/ollama.pdf)
+- **測試版本**：0.6.8
+- **測試日期**：2025-05-06
+- **測試環境**：Macbook Pro（14 吋，M4 晶片），10 核心 CPU，24 GB 記憶體，作業系統：15.2 Sequoia，網路：Wifi
 
-## Additional Information
-- **Limitations and Vulnerabilities**: No GUI by default (CLI only), No mobile app available, Large models require significant hardware resources (8-16GB RAM minimum for larger models), Limited error messaging during setup failures, GPU support may be limited on some systems, Installation requires command-line familiarity, Resource intensive for larger models
-- **Additional Notes**: Particularly valuable for civil society organizations in authoritarian environments due to complete offline capability, censorship resistance, and privacy-by-design architecture. Enables local AI operations without external dependencies, making it ideal for sensitive environments or areas with restricted internet access.
+## 其他資訊
+- **限制與漏洞**：預設沒有 GUI（僅限 CLI）、沒有可用的行動應用程式、大型模型需要大量硬體資源（較大的模型至少需要 8-16GB RAM）、設定失敗期間的錯誤訊息有限、某些系統上的 GPU 支援可能有限、安裝需要熟悉命令列、較大的模型資源密集
+- **其他說明**：由於完全離線功能、抗審查性和隱私設計架構，對於在威權環境中的公民社會組織特別有價值。能夠在沒有外部依賴的情況下進行本地 AI 操作，使其非常適合敏感環境或網路存取受限的地區。
 
-## Submission Information
-- **Submitted By**: adequatej
-- **Submission Date**: 2025-05-09
-- **Last Updated**: 2025-05-09
+## 提交資訊
+- **提交者**：adequatej
+- **提交日期**：2025-05-09
+- **最後更新**：2025-05-09

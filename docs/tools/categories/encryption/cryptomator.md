@@ -1,52 +1,52 @@
 # Cryptomator
 
-## Basic Information
-- **Tool Name**: Cryptomator
-- **Category**: Encryption
-- **URL**: https://cryptomator.org/
-- **Description**: Designed to provide client-side encryption for files stored in the cloud
-- **Status**: Active
+## 基本資訊
+- **工具名稱**：Cryptomator
+- **類別**：加密
+- **URL**：https://cryptomator.org/
+- **描述**：旨在為儲存在雲端中的檔案提供客戶端加密
+- **狀態**：活躍
 
-## Core Features and Compatibility
-- **Core Features**: Local-First Encryption, Cross-Platform Support, Zero-Knowledge Architecture, Vault Recovery, Cloud Storage Integration, AES-GCM Encryption, Password Protection, File Content and Metadata Encryption, Multiple Language Support, Mobile Apps
-- **Operating Systems**: Windows, macOS, Linux, Android, iOS
-- **Offline Functionality**: ✅
-- **Mobile Support**: ✅
-- **Languages Supported**: Over 50 languages including Chinese (Simplified and Traditional), Japanese, and Korean
-- **Technical Level**: Beginner
+## 核心功能與相容性
+- **核心功能**：本地優先加密、跨平台支援、零知識架構、保險庫復原、雲端儲存整合、AES-GCM 加密、密碼保護、檔案內容和元資料加密、多國語言支援、行動應用程式
+- **作業系統**：Windows、macOS、Linux、Android、iOS
+- **離線功能**：✅
+- **行動裝置支援**：✅
+- **支援語言**：超過 50 種語言，包括中文（簡體和繁體）、日文和韓文
+- **技術層級**：初學者
 
-## Security and Privacy
-- **Security Features**: End-to-End Encryption, AES-GCM (256-bit), ECDH-ES for Key Exchange, PBES2-HS256+A128KW for Key Derivation, Zero-Knowledge Architecture, Metadata Encryption, No Third-Party Trackers, Plausible Deniability, Local Encryption Processing
-- **Data Collection Level**: Minimal
-- **Security and Privacy Rating**: ⭐⭐⭐⭐☆ (4.20)
+## 安全與隱私
+- **安全功能**：端對端加密、AES-GCM（256 位元）、用於金鑰交換的 ECDH-ES、用於金鑰衍生的 PBES2-HS256+A128KW、零知識架構、元資料加密、無第三方追蹤器、合理否認、本機加密處理
+- **資料收集層級**：最少
+- **安全與隱私評分**：⭐⭐⭐⭐☆ (4.20)
 
-## Deployment and Technical Details
-- **Deployment Architecture**: A standalone software - Runs entirely locally (e.g., runs on computer and doesn't depend on external server)
-- **License**: GPLv3
-- **Cost**: Free Core
+## 部署與技術細節
+- **部署架構**：一款獨立軟體 - 完全在本機端運行（例如，在電腦上運行，不依賴外部伺服器）
+- **授權**：GPLv3
+- **費用**：免費核心
 
-## Maintenance and Support
-- **Maintenance Status**: Updated weekly/monthly with very responsive development team. Funded by Skymatic GmbH (core development company) and user contributions through direct donations, GitHub Sponsors, and app store purchases. No major NGO or government funders. 390k+ downloads and daily users.
-- **Community Support**: ✅
-- **Maintenance and Sustainability Rating**: ⭐⭐⭐⭐⯪ (4.60)
+## 維護與支援
+- **維護狀態**：每週/每月更新，開發團隊反應非常迅速。由 Skymatic GmbH（核心開發公司）和使用者透過直接捐款、GitHub 贊助商和應用程式商店購買提供資金。沒有主要的非政府組織或政府資助者。下載量超過 39 萬次，每日使用者眾多。
+- **社群支援**：✅
+- **維護與永續性評分**：⭐⭐⭐⭐⯪ (4.60)
 
-## Performance and Ratings
-- **Operational Functionality**: ⭐⭐⭐⭐⭐ (5.00)
-- **Usability**: ⭐⭐⭐⭐⯪ (4.30)
-- **Effectiveness and Reliability**: ⭐⭐⭐⭐☆ (4.00)
-- **Overall Rating**: ⭐⭐⭐⭐⯪ (4.34)
+## 效能與評分
+- **操作功能**：⭐⭐⭐⭐⭐ (5.00)
+- **可用性**：⭐⭐⭐⭐⯪ (4.30)
+- **有效性與可靠性**：⭐⭐⭐⭐☆ (4.00)
+- **整體評分**：⭐⭐⭐⭐⯪ (4.34)
 
-## Documentation & Testing
-- **Full Documentation**: [Cryptomator Documentation](https://github.com/user-attachments/files/20054319/cryptomater.pdf)
-- **Version Tested**: 1.15.3
-- **Date Tested**: 2025-04-22
-- **Testing Environment**: HP Envy x360, 13th Gen Intel(R) i7 processor, 16 GB RAM, Windows 11, Network: 4G
+## 文件與測試
+- **完整文件**：[Cryptomator 文件](https://github.com/user-attachments/files/20054319/cryptomater.pdf)
+- **測試版本**：1.15.3
+- **測試日期**：2025-04-22
+- **測試環境**：HP Envy x360，第 13 代 Intel(R) i7 處理器，16 GB RAM，Windows 11，網路：4G
 
-## Additional Information
-- **Limitations and Vulnerabilities**: No built-in syncing (relies on third-party cloud sync clients), Paid features for mobile apps (iOS and Android require one-time purchase), Vaults need to be manually created in cloud storage, No built-in circumvention tools, Potential metadata leakage if server traffic is monitored
-- **Additional Notes**: Particularly valuable for civil society organizations in authoritarian environments as it encrypts files locally before cloud storage, requires no registration or cloud-based logins, works across diverse platforms, and prevents data interception through local encryption/decryption. Its decentralized nature makes it harder for governments to block or disrupt.
+## 其他資訊
+- **限制與漏洞**：沒有內建同步功能（依賴第三方雲端同步用戶端）、行動應用程式的付費功能（iOS 和 Android 需要一次性購買）、需要在雲端儲存中手動建立保險庫、沒有內建規避工具、如果伺服器流量受到監控，可能會洩漏元資料
+- **其他說明**：對於在威權環境中的公民社會組織特別有價值，因為它在雲端儲存前會在本機加密檔案，無需註冊或雲端登入，可在不同平台上運作，並透過本機加密/解密防止資料攔截。其去中心化的性質使得政府更難以封鎖或干擾。
 
-## Submission Information
-- **Submitted By**: adequatej
-- **Submission Date**: 2025-05-06
-- **Last Updated**: 2025-05-06
+## 提交資訊
+- **提交者**：adequatej
+- **提交日期**：2025-05-06
+- **最後更新**：2025-05-06

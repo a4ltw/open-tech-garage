@@ -1,26 +1,26 @@
-# Messaging Tools Comparison
-## Overview
-Quick comparison of key features and ratings:
+# 即時通訊工具比較
+## 總覽
+主要功能和評分的快速比較：
 
-| Tool | Overall Rating | Cost | Technical Level | Key Features |
+| 工具 | 整體評分 | 費用 | 技術層級 | 主要功能 |
 |------|----------------|------|-----------------|--------------|
-| [Signal](https://signal.org/) | ⭐⭐⭐⭐⯪ (4.97) | Fully Free | Beginner | End-to-End Encrypted Messaging, Voice and Video Calls, Group Chats |
-| [Quiet](https://tryquiet.org/) | ⭐⭐⭐⯪☆ (3.26) | Fully Free | Beginner | End-to-End Encryption, Tor-Based Communication, No Central Servers |
+| [Signal](https://signal.org/) | ⭐⭐⭐⭐⯪ (4.97) | 完全免費 | 初學者 | 端對端加密訊息、語音和視訊通話、群組聊天 |
+| [Quiet](https://tryquiet.org/) | ⭐⭐⭐⯪☆ (3.26) | 完全免費 | 初學者 | 端對端加密、基於 Tor 的通訊、無中央伺服器 |
 
-## Platform Support
-| Tool | Operating Systems | Mobile Support | Offline Use | Languages | Usability Rating |
+## 平台支援
+| 工具 | 作業系統 | 行動裝置支援 | 離線使用 | 語言 | 可用性評分 |
 |------|------------------|----------------|--------------|-----------|------------------|
-| [Signal](https://signal.org/) | Android, macOS, iOS, Windows, Linux | ✅ | ⚠️ | 68 languages | ⭐⭐⭐⭐⭐ (5.00) |
-| [Quiet](https://tryquiet.org/) | Windows, macOS, Linux, iOS (TestFlight Beta) | ⚠️ | ❌ | English | ⭐⭐⭐⭐☆ (4.00) |
+| [Signal](https://signal.org/) | Android、macOS、iOS、Windows、Linux | ✅ | ⚠️ | 68 種語言 | ⭐⭐⭐⭐⭐ (5.00) |
+| [Quiet](https://tryquiet.org/) | Windows、macOS、Linux、iOS (TestFlight Beta) | ⚠️ | ❌ | 英文 | ⭐⭐⭐⭐☆ (4.00) |
 
-## Security & Privacy
-| Tool | Security Features | Data Collection | License | Community Support | Security Rating |
+## 安全與隱私
+| 工具 | 安全功能 | 資料收集 | 授權 | 社群支援 | 安全評分 |
 |------|-------------------|-----------------|----------|------------------|----------------|
-| [Signal](https://signal.org/) | End-To-End Encryption, Encrypted Group Chats, Disappearing Messages, Screen Security, Registration Lock, No Ads or Trackers, Open Source Code, Encrypted Attachments, Incognito Keyboard (Android), Relay Calls, 2 Factor Authentication, ZRTP | Minimal | GNU Affero General Public License v3.0 | ✅ | ⭐⭐⭐⭐⭐ (5.00) |
-| [Quiet](https://tryquiet.org/) | End-to-End Encryption, Tor Onion Services Integration, No Metadata Collection, No Email/Phone Required, No Central Servers, Anonymous Usage, Local Data Storage | Minimal | GPL-3.0 | ✅ | ⭐⭐⭐⯪☆ (3.80) |
+| [Signal](https://signal.org/) | 端對端加密、加密群組聊天、閱後即焚訊息、螢幕安全、註冊鎖定、無廣告或追蹤器、開源程式碼、加密附件、無痕鍵盤（Android）、轉送通話、雙因素驗證、ZRTP | 最少 | GNU Affero 通用公共授權 v3.0 | ✅ | ⭐⭐⭐⭐⭐ (5.00) |
+| [Quiet](https://tryquiet.org/) | 端對端加密、Tor 洋蔥服務整合、無元資料收集、無需電子郵件/電話、無中央伺服器、匿名使用、本機資料儲存 | 最少 | GPL-3.0 | ✅ | ⭐⭐⭐⯪☆ (3.80) |
 
-## Maintenance & Deployment
-| Tool | Deployment Type | Maintenance Status | Last Tested | Maintenance Rating |
+## 維護與部署
+| 工具 | 部署類型 | 維護狀態 | 最近測試日期 | 維護評分 |
 |------|----------------|-------------------|-------------|-------------------|
-| [Signal](https://signal.org/) | A service with a local client that’s hosted by a third party - You install a client on your device, but it connects to and depends on a remote server (e.g., install app (client), but servers handle message relaying, etc.). | Publicly available update logs in appstore. Development team responds within anywhere from an hour to a day. Funding and Sponsorship include donations from individuals and over $22,000,000 dollars in 2023. | 2025-03-27 | ⭐⭐⭐⭐⭐ (5.00) |
-| [Quiet](https://tryquiet.org/) | A standalone software - Runs entirely locally (e.g., runs on computer and doesn't depend on external server) | Currently in beta with frequent updates and bug fixes. Development is active with new releases every few days. Project relies on donations for funding. Large number of open issues from 2023 onwards, likely due to beta status. | 2025-04-23 | ⭐⭐⭐⯪☆ (3.70) |
+| [Signal](https://signal.org/) | 一款帶有本機客戶端的服務，由第三方託管 - 您在您的裝置上安裝一個客戶端，但它會連接並依賴遠端伺服器（例如，安裝應用程式（客戶端），但伺服器處理訊息轉發等）。 | 公開的更新日誌可在應用程式商店中取得。開發團隊的回應時間從一小時到一天不等。資金和贊助包括個人捐款以及 2023 年超過 22,000,000 美元的捐款。 | 2025-03-27 | ⭐⭐⭐⭐⭐ (5.00) |
+| [Quiet](https://tryquiet.org/) | 一款獨立軟體 - 完全在本機端運行（例如，在電腦上運行，不依賴外部伺服器） | 目前處於測試階段，頻繁更新和修復錯誤。開發活躍，每隔幾天就會有新版本發布。專案依靠捐款提供資金。從 2023 年起有大量未解決的問題，可能是由於處於測試階段。 | 2025-04-23 | ⭐⭐⭐⯪☆ (3.70) |

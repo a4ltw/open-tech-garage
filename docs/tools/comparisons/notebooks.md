@@ -1,26 +1,26 @@
-# Notebooks Tools Comparison
-## Overview
-Quick comparison of key features and ratings:
+# 筆記本工具比較
+## 總覽
+主要功能和評分的快速比較：
 
-| Tool | Overall Rating | Cost | Technical Level | Key Features |
+| 工具 | 整體評分 | 費用 | 技術層級 | 主要功能 |
 |------|----------------|------|-----------------|--------------|
-| [Notesnook](https://notesnook.com/) | ⭐⭐⭐⭐⯪ (4.29) | Free Core | Beginner | End-to-End Encrypted Notes, Markdown Support, Rich Text Editing |
-| [Standard Notes](https://standardnotes.com/) | ⭐⭐⭐⯪☆ (3.61) | Free Core | Beginner | End-to-End Encryption, Offline Access, Cross-Platform Sync |
+| [Notesnook](https://notesnook.com/) | ⭐⭐⭐⭐⯪ (4.29) | 免費核心 | 初學者 | 端對端加密筆記、Markdown 支援、富文本編輯 |
+| [Standard Notes](https://standardnotes.com/) | ⭐⭐⭐⯪☆ (3.61) | 免費核心 | 初學者 | 端對端加密、離線存取、跨平台同步 |
 
-## Platform Support
-| Tool | Operating Systems | Mobile Support | Offline Use | Languages | Usability Rating |
+## 平台支援
+| 工具 | 作業系統 | 行動裝置支援 | 離線使用 | 語言 | 可用性評分 |
 |------|------------------|----------------|--------------|-----------|------------------|
-| [Notesnook](https://notesnook.com/) | Windows, Linux, macOS, Android, iOS | ✅ | ✅ | Interface: English (but can write in 50+ languages) | ⭐⭐⭐⭐⯪ (4.70) |
-| [Standard Notes](https://standardnotes.com/) | Windows, Linux, macOS (Intel, Apple Silicon), iOS, Android, Web App | ✅ | ✅ | English | ⭐⭐⭐⭐⯪ (4.30) |
+| [Notesnook](https://notesnook.com/) | Windows、Linux、macOS、Android、iOS | ✅ | ✅ | 介面：英文（但可以書寫 50 多種語言） | ⭐⭐⭐⭐⯪ (4.70) |
+| [Standard Notes](https://standardnotes.com/) | Windows、Linux、macOS（Intel、Apple Silicon）、iOS、Android、Web 應用程式 | ✅ | ✅ | 英文 | ⭐⭐⭐⭐⯪ (4.30) |
 
-## Security & Privacy
-| Tool | Security Features | Data Collection | License | Community Support | Security Rating |
+## 安全與隱私
+| 工具 | 安全功能 | 資料收集 | 授權 | 社群支援 | 安全評分 |
 |------|-------------------|-----------------|----------|------------------|----------------|
-| [Notesnook](https://notesnook.com/) | End-to-End Encryption, Zero-Knowledge Architecture, Argon2 Key Derivation, ChaCha20-Poly1305-IETF Encryption, Local-Only Vault Option, Encrypted Backups, Open-Source Codebase, No Telemetry Tracking, Password-Protected Notes, Biometric Lock Support, Encrypted Syncing (When Enabled), Self-Hosting Support. | Minimal | GNU General Public License V3 | ✅ | ⭐⭐⭐⭐☆ (4.20) |
-| [Standard Notes](https://standardnotes.com/) | End-to-End Encryption (XChaCha20-Poly1305), Optional Two-Factor Authentication, No IP Address Storage, Minimal Metadata Collection, Third-Party Security Audits (2022), Local Data Storage, No Location Tracking, No Usage Analytics | Minimal | AGPL-3.0 | ⚠️ | ⭐⭐⭐⭐☆ (4.20) |
+| [Notesnook](https://notesnook.com/) | 端對端加密、零知識架構、Argon2 金鑰衍生、ChaCha20-Poly1305-IETF 加密、僅限本機的保險庫選項、加密備份、開源程式碼庫、無遙測追蹤、密碼保護的筆記、生物辨識鎖定支援、加密同步（啟用時）、自行託管支援。 | 最少 | GNU 通用公共授權 V3 | ✅ | ⭐⭐⭐⭐☆ (4.20) |
+| [Standard Notes](https://standardnotes.com/) | 端對端加密（XChaCha20-Poly1305）、可選的雙因素驗證、不儲存 IP 位址、最少的元資料收集、第三方安全稽核（2022 年）、本機資料儲存、無位置追蹤、無使用分析 | 最少 | AGPL-3.0 | ⚠️ | ⭐⭐⭐⭐☆ (4.20) |
 
-## Maintenance & Deployment
-| Tool | Deployment Type | Maintenance Status | Last Tested | Maintenance Rating |
+## 維護與部署
+| 工具 | 部署類型 | 維護狀態 | 最近測試日期 | 維護評分 |
 |------|----------------|-------------------|-------------|-------------------|
-| [Notesnook](https://notesnook.com/) | A service with a local client that’s hosted by a third party - You install a client on your device, but it connects to and depends on a remote server. Can also be self-hosted. | Very frequent updates; Updated about once a month on average. Very responsive development team and can be contacted through email, discord, reddit, and twitter for issues or questions. Notesnook is funded solely through its subscription-based Pro plan and small grassroots community donations, with no government backing. It maintains a public ledger of monthly contributions (as low as $1) and total raised funds (~$171 as of April 2025) through its Open Collective Page. The software appears to be well established and financially stable. | 2025-04-21 | ⭐⭐⭐⯪☆ (3.30) |
-| [Standard Notes](https://standardnotes.com/) | A service that is hosted by a third party but can also be self-hosted | Last GitHub update November 2024, iOS update 9 months ago. Acquired by Proton in April 2024, providing financial stability. Funded through user subscriptions. Development team response time is slow. Small but active community with Discord and Twitter presence. | 2025-04-03 | ⭐⭐⯪☆☆ (2.70) |
+| [Notesnook](https://notesnook.com/) | 一款帶有本機客戶端的服務，由第三方託管 - 您在您的裝置上安裝一個客戶端，但它會連接並依賴遠端伺服器。也可以自行託管。 | 更新非常頻繁；平均每月更新一次。開發團隊反應非常迅速，可以透過電子郵件、Discord、Reddit 和 Twitter 聯繫他們以解決問題或提問。Notesnook 的資金完全來自其基於訂閱的專業版計畫和小型草根社群捐款，沒有政府支持。它透過其 Open Collective 頁面維護每月捐款（低至 1 美元）和籌集資金總額（截至 2025 年 4 月約為 171 美元）的公開分類帳。該軟體似乎已建立良好且財務穩定。 | 2025-04-21 | ⭐⭐⭐⯪☆ (3.30) |
+| [Standard Notes](https://standardnotes.com/) | 一款由第三方託管的服務，但也可以自行託管 | 上次 GitHub 更新為 2024 年 11 月，iOS 更新為 9 個月前。Proton 於 2024 年 4 月收購，提供財務穩定性。透過使用者訂閱提供資金。開發團隊回應時間緩慢。社群雖小但活躍，在 Discord 和 Twitter 上都有蹤跡。 | 2025-04-03 | ⭐⭐⯪☆☆ (2.70) |

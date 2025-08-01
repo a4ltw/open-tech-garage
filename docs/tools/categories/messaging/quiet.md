@@ -1,52 +1,52 @@
 # Quiet
 
-## Basic Information
-- **Tool Name**: Quiet
-- **Category**: Messaging
-- **URL**: https://tryquiet.org/
-- **Description**: A secure messaging platform that operates over Tor onion services, providing end-to-end encryption and decentralized communication without relying on central servers.
-- **Status**: Active
+## 基本資訊
+- **工具名稱**：Quiet
+- **類別**：即時通訊
+- **URL**：https://tryquiet.org/
+- **描述**：一個在 Tor 洋蔥服務上運行的安全即時通訊平台，提供端對端加密和去中心化通訊，不依賴中央伺服器。
+- **狀態**：活躍
 
-## Core Features and Compatibility
-- **Core Features**: End-to-End Encryption, Tor-Based Communication, No Central Servers, Community-Based Channels, File Sharing, Emoji Support, Document Upload, QR Code Member Addition, Desktop and Mobile Support, Channel Management, Message Export
-- **Operating Systems**: Windows, macOS, Linux, iOS (TestFlight Beta)
-- **Offline Functionality**: ❌
-- **Mobile Support**: ⚠️
-- **Languages Supported**: English
-- **Technical Level**: Beginner
+## 核心功能與相容性
+- **核心功能**：端對端加密、基於 Tor 的通訊、無中央伺服器、基於社群的頻道、檔案共用、表情符號支援、文件上傳、QR Code 新增成員、桌面和行動裝置支援、頻道管理、訊息匯出
+- **作業系統**：Windows、macOS、Linux、iOS (TestFlight Beta)
+- **離線功能**：❌
+- **行動裝置支援**：⚠️
+- **支援語言**：英文
+- **技術層級**：初學者
 
-## Security and Privacy
-- **Security Features**: End-to-End Encryption, Tor Onion Services Integration, No Metadata Collection, No Email/Phone Required, No Central Servers, Anonymous Usage, Local Data Storage
-- **Data Collection Level**: Minimal
-- **Security and Privacy Rating**: ⭐⭐⭐⯪☆ (3.80)
+## 安全與隱私
+- **安全功能**：端對端加密、Tor 洋蔥服務整合、無元資料收集、無需電子郵件/電話、無中央伺服器、匿名使用、本機資料儲存
+- **資料收集層級**：最少
+- **安全與隱私評分**：⭐⭐⭐⯪☆ (3.80)
 
-## Deployment and Technical Details
-- **Deployment Architecture**: A standalone software - Runs entirely locally (e.g., runs on computer and doesn't depend on external server)
-- **License**: GPL-3.0
-- **Cost**: Fully Free
+## 部署與技術細節
+- **部署架構**：一款獨立軟體 - 完全在本機端運行（例如，在電腦上運行，不依賴外部伺服器）
+- **授權**：GPL-3.0
+- **費用**：完全免費
 
-## Maintenance and Support
-- **Maintenance Status**: Currently in beta with frequent updates and bug fixes. Development is active with new releases every few days. Project relies on donations for funding. Large number of open issues from 2023 onwards, likely due to beta status.
-- **Community Support**: ✅
-- **Maintenance and Sustainability Rating**: ⭐⭐⭐⯪☆ (3.70)
+## 維護與支援
+- **維護狀態**：目前處於測試階段，頻繁更新和修復錯誤。開發活躍，每隔幾天就會有新版本發布。專案依靠捐款提供資金。從 2023 年起有大量未解決的問題，可能是由於處於測試階段。
+- **社群支援**：✅
+- **維護與永續性評分**：⭐⭐⭐⯪☆ (3.70)
 
-## Performance and Ratings
-- **Operational Functionality**: ⭐⯪☆☆☆ (1.70)
-- **Usability**: ⭐⭐⭐⭐☆ (4.00)
-- **Effectiveness and Reliability**: ⭐⭐☆☆☆ (2.00)
-- **Overall Rating**: ⭐⭐⭐⯪☆ (3.26)
+## 效能與評分
+- **操作功能**：⭐⯪☆☆☆ (1.70)
+- **可用性**：⭐⭐⭐⭐☆ (4.00)
+- **有效性與可靠性**：⭐⭐☆☆☆ (2.00)
+- **整體評分**：⭐⭐⭐⯪☆ (3.26)
 
-## Documentation & Testing
-- **Full Documentation**: [Quiet Documentation](https://github.com/user-attachments/files/20054334/quiet.pdf)
-- **Version Tested**: 4.1.2
-- **Date Tested**: 2025-04-23
-- **Testing Environment**: HP 11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz, Windows 64, Network: WiFi
+## 文件與測試
+- **完整文件**：[Quiet 文件](https://github.com/user-attachments/files/20054334/quiet.pdf)
+- **測試版本**：4.1.2
+- **測試日期**：2025-04-23
+- **測試環境**：HP 第 11 代 Intel(R) Core(TM) i7-11800H @ 2.30GHz，Windows 64，網路：WiFi
 
-## Additional Information
-- **Limitations and Vulnerabilities**: Currently in beta and not recommended for security-critical activities. No third-party security audits. Some features are broken or buggy: cannot delete messages, rename channels, or consistently leave communities. Mobile support limited to TestFlight beta. Occasional lag and performance issues. File sharing functionality is inconsistent. Tor may be blocked in some regions requiring additional circumvention. Resource intensive with noticeable CPU usage.
-- **Additional Notes**: Particularly valuable for civil society organizations in authoritarian environments due to its decentralized nature and use of Tor onion services, which makes it harder to block or surveil. However, the beta status and lack of security audits make it unsuitable for high-risk communications at present.
+## 其他資訊
+- **限制與漏洞**：目前處於測試階段，不建議用於安全關鍵活動。沒有第三方安全稽核。某些功能已損壞或有錯誤：無法刪除訊息、重新命名頻道或一致地離開社群。行動裝置支援僅限於 TestFlight 測試版。偶爾會出現延遲和效能問題。檔案共用功能不一致。Tor 在某些地區可能會被封鎖，需要額外的規避措施。資源密集，CPU 使用率明顯。
+- **其他說明**：由於其去中心化的性質和使用 Tor 洋蔥服務，對於在威權環境中的公民社會組織特別有價值，這使得它更難被封鎖或監視。然而，其測試階段的狀態和缺乏安全稽核使其目前不適合用於高風險通訊。
 
-## Submission Information
-- **Submitted By**: adequatej
-- **Submission Date**: 2025-05-06
-- **Last Updated**: 2025-05-06
+## 提交資訊
+- **提交者**：adequatej
+- **提交日期**：2025-05-06
+- **最後更新**：2025-05-06

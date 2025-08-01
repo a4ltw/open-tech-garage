@@ -1,22 +1,22 @@
-# AI Chat Tools Comparison
-## Overview
-Quick comparison of key features and ratings:
+# AI 聊天工具比較
+## 總覽
+主要功能和評分的快速比較：
 
-| Tool | Overall Rating | Cost | Technical Level | Key Features |
+| 工具 | 整體評分 | 費用 | 技術層級 | 主要功能 |
 |------|----------------|------|-----------------|--------------|
-| [Ollama](https://ollama.com/) | ⭐⭐⭐⭐☆ (4.05) | Fully Free | Intermediate | Offline LLM Operation, Local Model Hosting, Command-Line Interface |
+| [Ollama](https://ollama.com/) | ⭐⭐⭐⭐☆ (4.05) | 完全免費 | 中級 | 離線 LLM 操作、本機模型託管、命令列介面 |
 
-## Platform Support
-| Tool | Operating Systems | Mobile Support | Offline Use | Languages | Usability Rating |
+## 平台支援
+| 工具 | 作業系統 | 行動裝置支援 | 離線使用 | 語言 | 可用性評分 |
 |------|------------------|----------------|--------------|-----------|------------------|
-| [Ollama](https://ollama.com/) | macOS (Intel and Apple Silicon), Windows, Linux (Ubuntu/Debian-based) | ❌ | ✅ | Multiple languages including English, Chinese, Japanese, Spanish, Korean (model dependent) | ⭐⭐⭐⯪☆ (3.70) |
+| [Ollama](https://ollama.com/) | macOS（Intel 和 Apple Silicon）、Windows、Linux（基於 Ubuntu/Debian） | ❌ | ✅ | 多種語言，包括英文、中文、日文、西班牙文、韓文（取決於模型） | ⭐⭐⭐⯪☆ (3.70) |
 
-## Security & Privacy
-| Tool | Security Features | Data Collection | License | Community Support | Security Rating |
+## 安全與隱私
+| 工具 | 安全功能 | 資料收集 | 授權 | 社群支援 | 安全評分 |
 |------|-------------------|-----------------|----------|------------------|----------------|
-| [Ollama](https://ollama.com/) | 100% Local Operation, No Data Collection or Transmission, System-Level Security, Offline Model Execution, No Cloud Dependencies, No Account Required, Open Source Codebase, Local Data Processing | No Data Collection | MIT License | ✅ | ⭐⭐⭐⭐☆ (4.00) |
+| [Ollama](https://ollama.com/) | 100% 本機操作、無資料收集或傳輸、系統層級安全性、離線模型執行、無雲端依賴、無需帳戶、開源程式碼庫、本機資料處理 | 無資料收集 | MIT 授權 | ✅ | ⭐⭐⭐⭐☆ (4.00) |
 
-## Maintenance & Deployment
-| Tool | Deployment Type | Maintenance Status | Last Tested | Maintenance Rating |
+## 維護與部署
+| 工具 | 部署類型 | 維護狀態 | 最近測試日期 | 維護評分 |
 |------|----------------|-------------------|-------------|-------------------|
-| [Ollama](https://ollama.com/) | A standalone software - Runs entirely locally (e.g., runs on computer and doesn't depend on external server) | Regular updates with recent version 0.6.8 released on May 3, 2025. Active GitHub repository with engaged community. Development team actively responds to issues and implements community feedback. Community-driven funding model with private backers and open-source contributors. No government funding, maintaining independence. | 2025-05-06 | ⭐⭐⭐⭐⯪ (4.70) |
+| [Ollama](https://ollama.com/) | 一款獨立軟體 - 完全在本機端運行（例如，在電腦上運行，不依賴外部伺服器） | 定期更新，最近版本 0.6.8 於 2025 年 5 月 3 日發布。活躍的 GitHub 儲存庫，社群參與度高。開發團隊積極回應問題並實作社群回饋。社群驅動的募資模式，有私人支持者和開源貢獻者。沒有政府資助，保持獨立性。 | 2025-05-06 | ⭐⭐⭐⭐⯪ (4.70) |

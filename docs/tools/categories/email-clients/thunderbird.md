@@ -1,52 +1,52 @@
 # ThunderBird
 
-## Basic Information
-- **Tool Name**: ThunderBird
-- **Category**: Email Clients
-- **URL**: https://www.thunderbird.net/en-US/
-- **Description**: Thunderbird is an open-source email application developed by Mozilla for managing multiple emails accounts with strong privacy, PGP encryption, OAuth2 support, and add-on extensibility.
-- **Status**: Active
+## 基本資訊
+- **工具名稱**：ThunderBird
+- **類別**：電子郵件用戶端
+- **URL**：https://www.thunderbird.net/en-US/
+- **描述**：Thunderbird 是由 Mozilla 開發的一款開源電子郵件應用程式，用於管理多個電子郵件帳戶，具有強大的隱私保護、PGP 加密、OAuth2 支援和附加元件擴充性。
+- **狀態**：活躍
 
-## Core Features and Compatibility
-- **Core Features**: Email Management, Multi-Account Support, Customizable Interface, Open-Source, Advanced Search, Message Filtering, Junk Mail Filters, Calendar Integration, Add-On Support, POP3/IMAP Support.
-- **Operating Systems**: Windows, macOS, Linux, Android
-- **Offline Functionality**: ⚠️
-- **Mobile Support**: ⚠️
-- **Languages Supported**: 63 languages
-- **Technical Level**: Intermediate
+## 核心功能與相容性
+- **核心功能**：電子郵件管理、多帳戶支援、可自訂介面、開源、進階搜尋、郵件過濾、垃圾郵件過濾器、行事曆整合、附加元件支援、POP3/IMAP 支援。
+- **作業系統**：Windows、macOS、Linux、Android
+- **離線功能**：⚠️
+- **行動裝置支援**：⚠️
+- **支援語言**：63 種語言
+- **技術層級**：中級
 
-## Security and Privacy
-- **Security Features**: End-to-End Encryption (OpenPGP, S/MIME), Secure Email Signatures, Two-Factor Authentication (for email accounts), Phishing Protection, Junk Mail Filters, TLS Support, Encrypted Storage of Credentials, Anti-Tracking Features, Privacy-Focused Add-Ons.
-- **Data Collection Level**: Minimal
-- **Security and Privacy Rating**: ⭐⭐⭐⭐☆ (4.20)
+## 安全與隱私
+- **安全功能**：端對端加密（OpenPGP、S/MIME）、安全電子郵件簽章、雙因素驗證（適用於電子郵件帳戶）、網路釣魚防護、垃圾郵件過濾器、TLS 支援、加密儲存憑證、反追蹤功能、注重隱私的附加元件。
+- **資料收集層級**：最少
+- **安全與隱私評分**：⭐⭐⭐⭐☆ (4.20)
 
-## Deployment and Technical Details
-- **Deployment Architecture**: Thunderbird is a standalone, open-source desktop email client that is deployed locally on a user’s device. It is installed directly onto OS systems, where it manages and syncs emails, contacts, and calendars through IMAP, POP3, and other email protocols. The tool does not require a server for basic functionality but supports integration with external email services for sending and receiving messages (Thunderbird application is a standalone software but email data is located on the remote email server---IMAP or POP3).
-- **License**: MPL-2.0
-- **Cost**: Fully Free
+## 部署與技術細節
+- **部署架構**：Thunderbird 是一款獨立的開源桌面電子郵件用戶端，部署在使用者的裝置上。它直接安裝在作業系統上，透過 IMAP、POP3 和其他電子郵件協定管理和同步電子郵件、聯絡人和行事曆。該工具的基本功能不需要伺服器，但支援與外部電子郵件服務整合以收發郵件（Thunderbird 應用程式是獨立軟體，但電子郵件資料位於遠端電子郵件伺服器---IMAP 或 POP3）。
+- **授權**：MPL-2.0
+- **費用**：完全免費
 
-## Maintenance and Support
-- **Maintenance Status**: It is updated regularly with new monthly releases for users who want all available features and bug fixes monthly. Bug reports and feature requests are handled through [Bugzilla](https://bugzilla.mozilla.org/) and GitHub. Response times vary but important security issues are prioritized quickly. It is primarily funded by the Mozilla Foundation (a non-profit organization). Sustainable through generous donations and small partnerships. Thunderbird is financially sustainable and has long term development plans.
-- **Community Support**: ✅
-- **Maintenance and Sustainability Rating**: ⭐⭐⭐⭐⯪ (4.70)
+## 維護與支援
+- **維護狀態**：它會定期更新，每月為希望獲得所有可用功能和錯誤修復的使用者提供新的月度版本。錯誤報告和功能請求透過 [Bugzilla](https://bugzilla.mozilla.org/) 和 GitHub 處理。回應時間各不相同，但重要的安全問題會優先處理。它主要由 Mozilla 基金會（一個非營利組織）資助。透過慷慨的捐贈和小型合作夥伴關係維持永續發展。Thunderbird 財務狀況穩定，並有長期的發展計畫。
+- **社群支援**：✅
+- **維護與永續性評分**：⭐⭐⭐⭐⯪ (4.70)
 
-## Performance and Ratings
-- **Operational Functionality**: ⭐⭐⭐⭐⯪ (4.30)
-- **Usability**: ⭐⭐⭐⭐☆ (4.00)
-- **Effectiveness and Reliability**: ⭐⭐⭐⭐⯪ (4.50)
-- **Overall Rating**: ⭐⭐⭐⭐⯪ (4.29)
+## 效能與評分
+- **操作功能**：⭐⭐⭐⭐⯪ (4.30)
+- **可用性**：⭐⭐⭐⭐☆ (4.00)
+- **有效性與可靠性**：⭐⭐⭐⭐⯪ (4.50)
+- **整體評分**：⭐⭐⭐⭐⯪ (4.29)
 
-## Documentation & Testing
-- **Full Documentation**: [ThunderBird Documentation](https://github.com/user-attachments/files/20026858/Thunderbird.Analysis.pdf)
-- **Version Tested**: 137.0.2
-- **Date Tested**: 2025-04-23
-- **Testing Environment**: Dell XPS 15, Windows, 4G
+## 文件與測試
+- **完整文件**：[ThunderBird 文件](https://github.com/user-attachments/files/20026858/Thunderbird.Analysis.pdf)
+- **測試版本**：137.0.2
+- **測試日期**：2025-04-23
+- **測試環境**：Dell XPS 15，Windows，4G
 
-## Additional Information
-- **Limitations and Vulnerabilities**: No **Built-in** Circumvention of Censorship: Thunderbird does not have “built in” support for tools like VPNs, Tor, or other censorship circumvention methods. Setup for E2EE: It requires some experimentation and a solid understanding of encryption keys to fully understand how the encryption process works and to effectively use it. Less Integration with Cloud Services: Thunderbird does not integrate as seamlessly with cloud storage solutions like Gmail, Outlook, etc., compared to native webmail services.
-- **Additional Notes**: _No response_
+## 其他資訊
+- **限制與漏洞**：沒有**內建**規避審查的功能：Thunderbird 沒有「內建」支援 VPN、Tor 或其他規避審查方法的工具。E2EE 的設定：需要一些實驗和對加密金鑰的深入了解，才能完全理解加密過程並有效地使用它。與雲端服務的整合較少：與原生的網頁郵件服務相比，Thunderbird 與 Gmail、Outlook 等雲端儲存解決方案的整合不夠順暢。
+- **其他說明**：無回應
 
-## Submission Information
-- **Submitted By**: shawnp221
-- **Submission Date**: 2025-05-04
-- **Last Updated**: 2025-05-04
+## 提交資訊
+- **提交者**：shawnp221
+- **提交日期**：2025-05-04
+- **最後更新**：2025-05-04

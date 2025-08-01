@@ -1,52 +1,52 @@
 # Bitwarden
 
-## Basic Information
-- **Tool Name**: Bitwarden
-- **Category**: Password Management
-- **URL**: https://bitwarden.com/
-- **Description**: Bitwarden is a secure password manager that helps individuals and organizations store, manage, and share passwords and sensitive data safely. It uses end-to-end encryption to protect your information.
-- **Status**: Active
+## 基本資訊
+- **工具名稱**：Bitwarden
+- **類別**：密碼管理
+- **URL**：https://bitwarden.com/
+- **描述**：Bitwarden 是一款安全的密碼管理器，可協助個人和組織安全地儲存、管理和分享密碼及敏感資料。它使用端對端加密來保護您的資訊。
+- **狀態**：活躍
 
-## Core Features and Compatibility
-- **Core Features**: Password Storage, Password Generator, End-to-End Encryption, Secure Sharing, Cross-Platform Access, Autofill Credentials, Vault Health Reports, Two-Factor Authentication (2FA), Password Breach Monitoring, Organization/Team Management
-- **Operating Systems**: Windows, Linux, macOS, iOS, Android
-- **Offline Functionality**: ⚠️
-- **Mobile Support**: ✅
-- **Languages Supported**: 56 languages available
-- **Technical Level**: Beginner
+## 核心功能與相容性
+- **核心功能**：密碼儲存、密碼產生器、端對端加密、安全共用、跨平台存取、自動填入憑證、保險庫健康報告、雙因素驗證（2FA）、密碼外洩監控、組織/團隊管理
+- **作業系統**：Windows、Linux、macOS、iOS、Android
+- **離線功能**：⚠️
+- **行動裝置支援**：✅
+- **支援語言**：提供 56 種語言
+- **技術層級**：初學者
 
-## Security and Privacy
-- **Security Features**: End-to-End Encryption, Zero-Knowledge Architecture, Two-Factor Authentication (2FA), Biometric Unlock, Encrypted Vault Sharing, Self-Hosted Option, Password Breach Monitoring, Role-Based Access Control, Open-Source Codebase, End-to-End Encrypted Data Export
-- **Data Collection Level**: Minimal
-- **Security and Privacy Rating**: ⭐⭐⭐⭐⯪ (4.80)
+## 安全與隱私
+- **安全功能**：端對端加密、零知識架構、雙因素驗證（2FA）、生物辨識解鎖、加密保險庫共用、自行託管選項、密碼外洩監控、基於角色的存取控制、開源程式碼庫、端對端加密資料匯出
+- **資料收集層級**：最少
+- **安全與隱私評分**：⭐⭐⭐⭐⯪ (4.80)
 
-## Deployment and Technical Details
-- **Deployment Architecture**: A service that is hosted by a third party but can also be self-hosted.
-- **License**: GPL-3.0
-- **Cost**: Free Core
+## 部署與技術細節
+- **部署架構**：一款由第三方託管的服務，但也可以自行託管。
+- **授權**：GPL-3.0
+- **費用**：免費核心
 
-## Maintenance and Support
-- **Maintenance Status**: Frequent updates ~ 2 every month. Development team is responsive and they address the issues request. Funding and Sponsorship. Bitwarden has funding from investors, numbers vary surrounding the amount of current investors. Raised $100M in a series C September 6th 2022. Software seems financially sustainable.
-- **Community Support**: ✅
-- **Maintenance and Sustainability Rating**: ⭐⭐⭐⭐⯪ (4.70)
+## 維護與支援
+- **維護狀態**：頻繁更新，約每月 2 次。開發團隊反應迅速，他們會處理問題請求。資金和贊助。Bitwarden 擁有投資者的資金，目前投資者的數量各不相同。在 2022 年 9 月 6 日的 C 輪融資中籌集了 1 億美元。軟體似乎在財務上是可持續的。
+- **社群支援**：✅
+- **維護與永續性評分**：⭐⭐⭐⭐⯪ (4.70)
 
-## Performance and Ratings
-- **Operational Functionality**: ⭐⭐⭐⭐⯪ (4.70)
-- **Usability**: ⭐⭐⭐⭐⯪ (4.30)
-- **Effectiveness and Reliability**: ⭐⭐⭐⭐⭐ (5.00)
-- **Overall Rating**: ⭐⭐⭐⭐⯪ (4.69)
+## 效能與評分
+- **操作功能**：⭐⭐⭐⭐⯪ (4.70)
+- **可用性**：⭐⭐⭐⭐⯪ (4.30)
+- **有效性與可靠性**：⭐⭐⭐⭐⭐ (5.00)
+- **整體評分**：⭐⭐⭐⭐⯪ (4.69)
 
-## Documentation & Testing
-- **Full Documentation**: [Bitwarden Documentation](https://github.com/user-attachments/files/20023933/Bitwarden.Analysis.pdf)
-- **Version Tested**: v2025.3.1
-- **Date Tested**: 2025-03-27
-- **Testing Environment**: HP ZBook, Windows, 4G
+## 文件與測試
+- **完整文件**：[Bitwarden 文件](https://github.com/user-attachments/files/20023933/Bitwarden.Analysis.pdf)
+- **測試版本**：v2025.3.1
+- **測試日期**：2025-03-27
+- **測試環境**：HP ZBook，Windows，4G
 
-## Additional Information
-- **Limitations and Vulnerabilities**: Website provides a lot of information and users could get lost in all of it. Some features not free: Advanced 2FA, Encrypted file attachments, Emergency access, Integrated authenticator, Vault Health Reports, Priority Support
-- **Additional Notes**: _No response_
+## 其他資訊
+- **限制與漏洞**：網站提供大量資訊，使用者可能會迷失其中。部分功能非免費：進階 2FA、加密檔案附件、緊急存取、整合式驗證器、保險庫健康報告、優先支援
+- **其他說明**：無回應
 
-## Submission Information
-- **Submitted By**: shawnp221
-- **Submission Date**: 2025-05-03
-- **Last Updated**: 2025-05-03
+## 提交資訊
+- **提交者**：shawnp221
+- **提交日期**：2025-05-03
+- **最後更新**：2025-05-03

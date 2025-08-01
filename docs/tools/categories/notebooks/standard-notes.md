@@ -1,52 +1,52 @@
 # Standard Notes
 
-## Basic Information
-- **Tool Name**: Standard Notes
-- **Category**: Notebooks
-- **URL**: https://standardnotes.com/
-- **Description**: Free, secure note-taking app with end-to-end encryption and privacy features, offering offline functionality and minimal data collection.
-- **Status**: Active
+## 基本資訊
+- **工具名稱**：Standard Notes
+- **類別**：筆記本
+- **URL**：https://standardnotes.com/
+- **描述**：免費、安全的筆記應用程式，具有端對端加密和隱私功能，提供離線功能和最少的資料收集。
+- **狀態**：活躍
 
-## Core Features and Compatibility
-- **Core Features**: End-to-End Encryption, Offline Access, Cross-Platform Sync, Note Tagging, File Linking, Note Starring, Data Export/Import, Two-Factor Authentication, Local Data Storage, Basic Text Editing
-- **Operating Systems**: Windows, Linux, macOS (Intel, Apple Silicon), iOS, Android, Web App
-- **Offline Functionality**: ✅
-- **Mobile Support**: ✅
-- **Languages Supported**: English
-- **Technical Level**: Beginner
+## 核心功能與相容性
+- **核心功能**：端對端加密、離線存取、跨平台同步、筆記標籤、檔案連結、筆記標星、資料匯出/匯入、雙因素驗證、本機資料儲存、基本文字編輯
+- **作業系統**：Windows、Linux、macOS（Intel、Apple Silicon）、iOS、Android、Web 應用程式
+- **離線功能**：✅
+- **行動裝置支援**：✅
+- **支援語言**：英文
+- **技術層級**：初學者
 
-## Security and Privacy
-- **Security Features**: End-to-End Encryption (XChaCha20-Poly1305), Optional Two-Factor Authentication, No IP Address Storage, Minimal Metadata Collection, Third-Party Security Audits (2022), Local Data Storage, No Location Tracking, No Usage Analytics
-- **Data Collection Level**: Minimal
-- **Security and Privacy Rating**: ⭐⭐⭐⭐☆ (4.20)
+## 安全與隱私
+- **安全功能**：端對端加密（XChaCha20-Poly1305）、可選的雙因素驗證、不儲存 IP 位址、最少的元資料收集、第三方安全稽核（2022 年）、本機資料儲存、無位置追蹤、無使用分析
+- **資料收集層級**：最少
+- **安全與隱私評分**：⭐⭐⭐⭐☆ (4.20)
 
-## Deployment and Technical Details
-- **Deployment Architecture**: A service that is hosted by a third party but can also be self-hosted
-- **License**: AGPL-3.0
-- **Cost**: Free Core
+## 部署與技術細節
+- **部署架構**：一款由第三方託管的服務，但也可以自行託管
+- **授權**：AGPL-3.0
+- **費用**：免費核心
 
-## Maintenance and Support
-- **Maintenance Status**: Last GitHub update November 2024, iOS update 9 months ago. Acquired by Proton in April 2024, providing financial stability. Funded through user subscriptions. Development team response time is slow. Small but active community with Discord and Twitter presence.
-- **Community Support**: ⚠️
-- **Maintenance and Sustainability Rating**: ⭐⭐⯪☆☆ (2.70)
+## 維護與支援
+- **維護狀態**：上次 GitHub 更新為 2024 年 11 月，iOS 更新為 9 個月前。Proton 於 2024 年 4 月收購，提供財務穩定性。透過使用者訂閱提供資金。開發團隊回應時間緩慢。社群雖小但活躍，在 Discord 和 Twitter 上都有蹤跡。
+- **社群支援**：⚠️
+- **維護與永續性評分**：⭐⭐⯪☆☆ (2.70)
 
-## Performance and Ratings
-- **Operational Functionality**: ⭐⭐⯪☆☆ (2.70)
-- **Usability**: ⭐⭐⭐⭐⯪ (4.30)
-- **Effectiveness and Reliability**: ⭐⭐⭐☆☆ (3.00)
-- **Overall Rating**: ⭐⭐⭐⯪☆ (3.61)
+## 效能與評分
+- **操作功能**：⭐⭐⯪☆☆ (2.70)
+- **可用性**：⭐⭐⭐⭐⯪ (4.30)
+- **有效性與可靠性**：⭐⭐⭐☆☆ (3.00)
+- **整體評分**：⭐⭐⭐⯪☆ (3.61)
 
-## Documentation & Testing
-- **Full Documentation**: [Standard Notes Documentation](https://github.com/user-attachments/files/20054460/standardnotes.pdf)
-- **Version Tested**: 3.195.13
-- **Date Tested**: 2025-04-03
-- **Testing Environment**: HP 11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz, Windows 64, Network: WiFi
+## 文件與測試
+- **完整文件**：[Standard Notes 文件](https://github.com/user-attachments/files/20054460/standardnotes.pdf)
+- **測試版本**：3.195.13
+- **測試日期**：2025-04-03
+- **測試環境**：HP 第 11 代 Intel(R) Core(TM) i7-11800H @ 2.30GHz，Windows 64，網路：WiFi
 
-## Additional Information
-- **Limitations and Vulnerabilities**: Limited text editing capabilities in free version (no formatting), Problematic undo/redo functionality (character-by-character), Non-standard indentation behavior, Import functionality issues with backup files, No password recovery option (data loss if password forgotten), Mobile version lacks encryption, Performance issues with large documents, Many features behind paywall including basic formatting
-- **Additional Notes**: Valuable for civil society organizations in authoritarian environments due to strong encryption, offline functionality, and minimal metadata collection. Not blocked in China. Resource usage varies (Idle: <1% CPU, 278MB RAM; Active: 17% CPU, 875MB RAM). Network usage is minimal (Send: 14 B/sec, Receive: 21 B/sec). Case-sensitive login fields may cause access issues.
+## 其他資訊
+- **限制與漏洞**：免費版本中的文字編輯功能有限（無格式化）、復原/重做功能有問題（逐字元）、非標準的縮排行為、備份檔案的匯入功能問題、無密碼復原選項（忘記密碼則資料遺失）、行動版本缺乏加密、處理大型文件時有效能問題、許多功能（包括基本格式化）都在付費牆後
+- **其他說明**：由於強大的加密、離線功能和最少的元資料收集，對於在威權環境中的公民社會組織很有價值。在中國未被封鎖。資源使用情況各不相同（閒置：<1% CPU，278MB RAM；使用中：17% CPU，875MB RAM）。網路使用量極少（傳送：14 B/秒，接收：21 B/秒）。區分大小寫的登入欄位可能會導致存取問題。
 
-## Submission Information
-- **Submitted By**: adequatej
-- **Submission Date**: 2025-04-05
-- **Last Updated**: 2025-04-05
+## 提交資訊
+- **提交者**：adequatej
+- **提交日期**：2025-04-05
+- **最後更新**：2025-04-05

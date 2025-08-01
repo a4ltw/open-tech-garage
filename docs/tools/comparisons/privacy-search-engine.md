@@ -1,22 +1,22 @@
-# Privacy Search Engine Tools Comparison
-## Overview
-Quick comparison of key features and ratings:
+# 隱私搜尋引擎工具比較
+## 總覽
+主要功能和評分的快速比較：
 
-| Tool | Overall Rating | Cost | Technical Level | Key Features |
+| 工具 | 整體評分 | 費用 | 技術層級 | 主要功能 |
 |------|----------------|------|-----------------|--------------|
-| [DuckDuckGo](https://duckduckgo.com/) | ⭐⭐⭐⭐⯪ (4.35) | Free Core | Beginner | Private Search, HTTPS Upgrading, Third-Party Tracker Blocking |
+| [DuckDuckGo](https://duckduckgo.com/) | ⭐⭐⭐⭐⯪ (4.35) | 免費核心 | 初學者 | 私密搜尋、HTTPS 升級、第三方追蹤器攔截 |
 
-## Platform Support
-| Tool | Operating Systems | Mobile Support | Offline Use | Languages | Usability Rating |
+## 平台支援
+| 工具 | 作業系統 | 行動裝置支援 | 離線使用 | 語言 | 可用性評分 |
 |------|------------------|----------------|--------------|-----------|------------------|
-| [DuckDuckGo](https://duckduckgo.com/) | Windows, macOS, Android, iOS, Browser Extensions (Chrome, Edge, Firefox, Opera) | ✅ | ❌ | 70+ languages including Traditional Chinese, Simplified Chinese, Vietnamese, Japanese, Thai, Sinhala, Korean, Kurdish | ⭐⭐⭐⭐⭐ (5.00) |
+| [DuckDuckGo](https://duckduckgo.com/) | Windows、macOS、Android、iOS、瀏覽器擴充功能（Chrome、Edge、Firefox、Opera） | ✅ | ❌ | 70 多種語言，包括繁體中文、簡體中文、越南語、日語、泰語、僧伽羅語、韓語、庫德語 | ⭐⭐⭐⭐⭐ (5.00) |
 
-## Security & Privacy
-| Tool | Security Features | Data Collection | License | Community Support | Security Rating |
+## 安全與隱私
+| 工具 | 安全功能 | 資料收集 | 授權 | 社群支援 | 安全評分 |
 |------|-------------------|-----------------|----------|------------------|----------------|
-| [DuckDuckGo](https://duckduckgo.com/) | No IP Address Collection, No Search History Storage, HTTPS Upgrading, Third-Party Tracker Blocking, Fingerprinting Protection, Cookie Protection, Global Privacy Control (GPC), Open Source Code, No Personal Data Collection | Minimal | Apache-2.0 | ⚠️ | ⭐⭐⭐⭐☆ (4.00) |
+| [DuckDuckGo](https://duckduckgo.com/) | 不收集 IP 位址、不儲存搜尋歷史記錄、HTTPS 升級、第三方追蹤器攔截、指紋保護、Cookie 保護、全球隱私控制（GPC）、開源程式碼、不收集個人資料 | 最少 | Apache-2.0 | ⚠️ | ⭐⭐⭐⭐☆ (4.00) |
 
-## Maintenance & Deployment
-| Tool | Deployment Type | Maintenance Status | Last Tested | Maintenance Rating |
+## 維護與部署
+| 工具 | 部署類型 | 維護狀態 | 最近測試日期 | 維護評分 |
 |------|----------------|-------------------|-------------|-------------------|
-| [DuckDuckGo](https://duckduckgo.com/) | A service with a local client that's hosted by a third party - You install a client on your device, but it connects to and depends on a remote server | Last updated February 21, 2025. Development team is responsive with updates typically within hours. Privately held company funded through privacy-respecting search ads. Limited but active GitHub community. | 2025-04-17 | ⭐⭐⭐⭐☆ (4.00) |
+| [DuckDuckGo](https://duckduckgo.com/) | 一款帶有本機客戶端的服務，由第三方託管 - 您在您的裝置上安裝一個客戶端，但它會連接並依賴遠端伺服器 | 最近更新於 2025 年 2 月 21 日。開發團隊反應迅速，通常在數小時內提供更新。由注重隱私的搜尋廣告資助的私人公司。GitHub 社群有限但活躍。 | 2025-04-17 | ⭐⭐⭐⭐☆ (4.00) |

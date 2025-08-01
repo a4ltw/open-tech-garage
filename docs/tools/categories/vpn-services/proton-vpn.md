@@ -1,52 +1,52 @@
 # Proton VPN
 
-## Basic Information
-- **Tool Name**: Proton VPN
-- **Category**: VPN Services
-- **URL**: https://protonvpn.com/
-- **Description**: Provides secure and private internet browsing by encrypting user traffic and masking their IP address, offering enhanced online privacy and anonymity.
-- **Status**: Active
+## 基本資訊
+- **工具名稱**：Proton VPN
+- **類別**：VPN 服務
+- **URL**：https://protonvpn.com/
+- **描述**：透過加密使用者流量和遮罩其 IP 位址來提供安全和私密的網際網路瀏覽，提供增強的線上隱私和匿名性。
+- **狀態**：活躍
 
-## Core Features and Compatibility
-- **Core Features**: Secure VPN Tunnel, No-Logs Policy, High-Speed Servers, Split Tunneling, Multi-Hop VPN (Secure Core), Cross-Platform Apps (Windows, macOS, Linux, iOS, Android), Streaming Support (Netflix, Hulu), P2P Support, Ad and Malware Blocker (NetShield), 10 Simultaneous Connections (on Higher Plans), Bypass Censorship Features, Open-Source Apps.
-- **Operating Systems**: Windows, macOS, Linux, Android, iOS
-- **Offline Functionality**: ❌
-- **Mobile Support**: ✅
-- **Languages Supported**: ~20 languages
-- **Technical Level**: Beginner
+## 核心功能與相容性
+- **核心功能**：安全 VPN 通道、無日誌政策、高速伺服器、分割通道、多跳 VPN（安全核心）、跨平台應用程式（Windows、macOS、Linux、iOS、Android）、串流媒體支援（Netflix、Hulu）、P2P 支援、廣告和惡意軟體攔截器（NetShield）、10 個同時連線（在較高等級的方案中）、繞過審查功能、開源應用程式。
+- **作業系統**：Windows、macOS、Linux、Android、iOS
+- **離線功能**：❌
+- **行動裝置支援**：✅
+- **支援語言**：約 20 種語言
+- **技術層級**：初學者
 
-## Security and Privacy
-- **Security Features**: Strong Encryption (AES-256-GCM, 4096-bit RSA, HMAC SHA-384), Perfect Forward Secrecy (PFS), No-Logs Policy, Secure Core (Multi-Hop Routing), DNS and IP Leak Protection, Kill Switch, Always-On VPN, NetShield Ad and Malware Blocker, Tor Over VPN, Open-Source Apps, Independent Security Audits, OpenVPN/IKEv2/WireGuard Protocols, VPN Accelerator, Encrypted DNS Queries, No Personal Information Required for Signup, Swiss-Based Jurisdiction (Strong Privacy Laws), Software Sandboxing (OS-level), Argon2 (used in Proton ecosystem), ChaCha20-Poly1305 encryption (via WireGuard), MITM Protection (certificate pinning), Traffic Obfuscation (Stealth protocol)
-- **Data Collection Level**: Minimal
-- **Security and Privacy Rating**: ⭐⭐⭐⭐⭐ (5.00)
+## 安全與隱私
+- **安全功能**：強加密（AES-256-GCM、4096 位元 RSA、HMAC SHA-384）、完全正向加密（PFS）、無日誌政策、安全核心（多跳路由）、DNS 和 IP 洩漏保護、Kill Switch、Always-On VPN、NetShield 廣告和惡意軟體攔截器、Tor over VPN、開源應用程式、獨立安全稽核、OpenVPN/IKEv2/WireGuard 協定、VPN 加速器、加密 DNS 查詢、註冊無需個人資訊、瑞士司法管轄區（嚴格的隱私法）、軟體沙箱（作業系統層級）、Argon2（用於 Proton 生態系統）、ChaCha20-Poly1305 加密（透過 WireGuard）、MITM 保護（憑證綁定）、流量混淆（Stealth 協定）
+- **資料收集層級**：最少
+- **安全與隱私評分**：⭐⭐⭐⭐⭐ (5.00)
 
-## Deployment and Technical Details
-- **Deployment Architecture**: A service with a local client that’s hosted by a third party - You install a client on your device, but it connects to and depends on a remote server.
-- **License**: GNU General Public License v3.0
-- **Cost**: Free Core
+## 部署與技術細節
+- **部署架構**：一款帶有本機客戶端的服務，由第三方託管 - 您在您的裝置上安裝一個客戶端，但它會連接並依賴遠端伺服器。
+- **授權**：GNU 通用公共授權 v3.0
+- **費用**：免費核心
 
-## Maintenance and Support
-- **Maintenance Status**: Frequent updates. Developers are active; consistent updates and improvements across certain platforms. Proton developers actively monitor forums like Proton’s Reddit and GitHub issues for feedback, often incorporating suggestions into future releases. Transparency: They publicly communicate upcoming changes (e.g. protocol deprecations) and explain the reasoning behind them. Specific details about the total amount of funding or annual revenue are not publicly disclosed but Proton AG has received funding from various sources over the years. European Commission Grant: In 2017, Proton AG was awarded €2 million by the European Commission’s Horizon 2020 program to support the development of ProtonDrive. Crowdfunding: ProtonMail’s initial development was significantly supported by a crowdfunding campaign in 2014, which raised over $550,000 from more than 10,000 supporters. Subscription Revenue: Proton’s primary source of ongoing funding comes from its user base through paid subscriptions for services like ProtonMail and ProtonVPN. Proton AG is primarily funded through: User Subscriptions and the European Commission Grant. Proton AG does engage in sponsorship activities to promote its services. For instance, Proton has sponsored YouTubers and other content creators to raise awareness about its privacy-focused services. Additionally, Proton has a Partners Program that allows individuals and organizations to earn rewards for promoting Proton’s services. These sponsorships and partnerships are part of Proton’s marketing strategies and do not influence the company’s commitment to user privacy and security.
-- **Community Support**: ✅
-- **Maintenance and Sustainability Rating**: ⭐⭐⭐⭐⭐ (5.00)
+## 維護與支援
+- **維護狀態**：頻繁更新。開發人員活躍；在某些平台上持續更新和改進。Proton 開發人員積極監控 Proton 的 Reddit 和 GitHub 問題等論壇以獲取回饋，並經常將建議納入未來的版本中。透明度：他們公開傳達即將發生的變更（例如協定棄用）並解釋其背後的原因。有關總資金或年收入的具體細節並未公開揭露，但 Proton AG 多年來已從各種來源獲得資金。歐盟委員會補助金：2017 年，Proton AG 獲得歐盟委員會 Horizon 2020 計畫的 200 萬歐元，以支援 ProtonDrive 的開發。群眾募資：ProtonMail 的初期開發在 2014 年獲得了一項群眾募資活動的大力支援，該活動從 10,000 多名支持者那裡籌集了超過 550,000 美元。訂閱收入：Proton 持續資金的主要來源是其用戶群，他們透過付費訂閱 ProtonMail 和 ProtonVPN 等服務。Proton AG 的主要資金來源是：使用者訂閱和歐盟委員會補助金。Proton AG 確實從事贊助活動以推廣其服務。例如，Proton 曾贊助 YouTuber 和其他內容創作者，以提高對其注重隱私的服務的認識。此外，Proton 還有一個合作夥伴計畫，允許個人和組織透過推廣 Proton 的服務來獲得獎勵。這些贊助和合作夥伴關係是 Proton 行銷策略的一部分，不會影響公司對使用者隱私和安全的承諾。
+- **社群支援**：✅
+- **維護與永續性評分**：⭐⭐⭐⭐⭐ (5.00)
 
-## Performance and Ratings
-- **Operational Functionality**: ⭐⭐⭐⭐☆ (4.00)
-- **Usability**: ⭐⭐⭐⭐⯪ (4.30)
-- **Effectiveness and Reliability**: ⭐⭐⭐⭐⭐ (5.00)
-- **Overall Rating**: ⭐⭐⭐⭐⯪ (4.73)
+## 效能與評分
+- **操作功能**：⭐⭐⭐⭐☆ (4.00)
+- **可用性**：⭐⭐⭐⭐⯪ (4.30)
+- **有效性與可靠性**：⭐⭐⭐⭐⭐ (5.00)
+- **整體評分**：⭐⭐⭐⭐⯪ (4.73)
 
-## Documentation & Testing
-- **Full Documentation**: [Proton VPN Documentation](https://github.com/user-attachments/files/20034866/ProtonVPN.Analysis.pdf)
-- **Version Tested**: v4.0
-- **Date Tested**: 2025-04-15
-- **Testing Environment**: Device: Macbook Pro (14 inch, M4 Chip), 10-core CPU, 24 GB Memory, OS: 15.2 Sequoia (macOS), Network: Wifi
+## 文件與測試
+- **完整文件**：[Proton VPN 文件](https://github.com/user-attachments/files/20034866/ProtonVPN.Analysis.pdf)
+- **測試版本**：v4.0
+- **測試日期**：2025-04-15
+- **測試環境**：裝置：Macbook Pro（14 吋，M4 晶片），10 核心 CPU，24 GB 記憶體，作業系統：15.2 Sequoia (macOS)，網路：Wifi
 
-## Additional Information
-- **Limitations and Vulnerabilities**: Backend infrastructure is not open-source, limiting full transparency. Limited customizability of VPN behavior outside official client. Not all features are available on the free tier (e.g., Secure Core, Tor over VPN). May be overwhelming for non-technical users who want fine-grained control, but relatively pretty easy to use for default features.
-- **Additional Notes**: _No response_
+## 其他資訊
+- **限制與漏洞**：後端基礎架構非開源，限制了完全的透明度。官方用戶端之外的 VPN 行為可自訂性有限。並非所有功能都在免費層級提供（例如，安全核心、Tor over VPN）。對於想要精細控制的非技術使用者來說可能過於複雜，但對於預設功能來說相對容易使用。
+- **其他說明**：無回應
 
-## Submission Information
-- **Submitted By**: shawnp221
-- **Submission Date**: 2025-05-05
-- **Last Updated**: 2025-05-05
+## 提交資訊
+- **提交者**：shawnp221
+- **提交日期**：2025-05-05
+- **最後更新**：2025-05-05

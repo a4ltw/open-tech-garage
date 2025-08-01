@@ -1,52 +1,52 @@
 # ds
 
-## Basic Information
-- **Tool Name**: ds
-- **Category**: File Transfer
-- **URL**: https://www.example.com
-- **Description**: vsd
-- **Status**: Active
+## 基本資訊
+- **工具名稱**：ds
+- **類別**：檔案傳輸
+- **URL**：https://www.example.com
+- **描述**：vsd
+- **狀態**：活躍
 
-## Core Features and Compatibility
-- **Core Features**: cd
-- **Operating Systems**: dca
-- **Offline Functionality**: ✅
-- **Mobile Support**: 
-- **Languages Supported**: cdaasc
-- **Technical Level**: Beginner
+## 核心功能與相容性
+- **核心功能**：cd
+- **作業系統**：dca
+- **離線功能**：✅
+- **行動裝置支援**：
+- **支援語言**：cdaasc
+- **技術層級**：初學者
 
-## Security and Privacy
-- **Security Features**: 
-- **Data Collection Level**: No Data Collection
-- **Security and Privacy Rating**: N/A
+## 安全與隱私
+- **安全功能**：
+- **資料收集層級**：無資料收集
+- **安全與隱私評分**：不適用
 
-## Deployment and Technical Details
-- **Deployment Architecture**: sd
-- **License**: mie
-- **Cost**: Fully Free
+## 部署與技術細節
+- **部署架構**：sd
+- **授權**：mie
+- **費用**：完全免費
 
-## Maintenance and Support
-- **Maintenance Status**: vsv
-- **Community Support**: ✅
-- **Maintenance and Sustainability Rating**: ⭐⭐⭐☆☆ (3.00)
+## 維護與支援
+- **維護狀態**：vsv
+- **社群支援**：✅
+- **維護與永續性評分**：⭐⭐⭐☆☆ (3.00)
 
-## Performance and Ratings
-- **Operational Functionality**: ⭐⭐⭐☆☆ (3.00)
-- **Usability**: ⭐⭐⭐⭐☆ (4.00)
-- **Effectiveness and Reliability**: N/A
-- **Overall Rating**: ⭐⭐⭐⭐☆ (4.00)
+## 效能與評分
+- **操作功能**：⭐⭐⭐☆☆ (3.00)
+- **可用性**：⭐⭐⭐⭐☆ (4.00)
+- **有效性與可靠性**：不適用
+- **整體評分**：⭐⭐⭐⭐☆ (4.00)
 
-## Documentation & Testing
-- **Full Documentation**: [ds Documentation](https://github.com/user-attachments/files/20003669/Tor.Analysis.pdf)
-- **Version Tested**: 1
-- **Date Tested**: 2024
-- **Testing Environment**: c
+## 文件與測試
+- **完整文件**：[ds 文件](https://github.com/user-attachments/files/20003669/Tor.Analysis.pdf)
+- **測試版本**：1
+- **測試日期**：2024
+- **測試環境**：c
 
-## Additional Information
-- **Limitations and Vulnerabilities**: 
-- **Additional Notes**: dc
+## 其他資訊
+- **限制與漏洞**：
+- **其他說明**：dc
 
-## Submission Information
-- **Submitted By**: shawnp221
-- **Submission Date**: 2025-05-01
-- **Last Updated**: 2025-05-01
+## 提交資訊
+- **提交者**：shawnp221
+- **提交日期**：2025-05-01
+- **最後更新**：2025-05-01

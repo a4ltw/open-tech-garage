@@ -1,54 +1,68 @@
-# Tool Scoring System
+# 工具評分系統
 
-This document outlines how tools are scored and rated in our repository.
+本文件概述了我們儲存庫中工具的評分和評級方式。
 
-## Scoring Metrics
+## 評分指標
 
-These five categories contribute to the overall tool assessment score. Each category has sub-metrics with assigned weights, and the category score is calculated as a weighted average of its sub-metrics.
+這五個類別有助於整體工具評估分數。每個類別都有指定權重的子指標，類別分數計算為其子指標的加權平均值。
 
-### 1. Operational Functionality (Weight: 10%)
-| Sub-Metric                       | Data Type | Example Value |
+### 1. 操作功能（權重：10%）
+| 子指標 | 資料類型 | 範例值 |
 |-----------------------------------------|----------|--------------|
-| Functionality     | Integer (1-5) | 3 |
-| Localization and Language Support         | Integer (1-5) | 5 |
-| Mobile Accessibility      | Integer (1-5) | 2 |
+| 功能 | 整數 (1-5) | 3 |
+| 在地化與語言支援 | 整數 (1-5) | 5 |
+| 行動裝置可及性 | 整數 (1-5) | 2 |
 
-### 2. Usability for Non-Technical Users (Weight: 25%)
-| Sub-Metric                      |  Data Type | Example Value |
+### 2. 非技術使用者的可用性（權重：25%）
+| 子指標 | 資料類型 | 範例值 |
 |---------------------------------|----------|--------------|
-| Ease of installation/deployment |  Integer (1-5) | 3 |
-| User onboarding experience      |  Integer (1-5) | 4 |
-| Technical experience required   |  Integer (1-5) | 2 |
+| 安裝/部署的簡易性 | 整數 (1-5) | 3 |
+| 使用者入門體驗 | 整數 (1-5) | 4 |
+| 所需技術經驗 | 整數 (1-5) | 2 |
 
-### 3. Security & Privacy Strength (Weight: 30%)
-| Sub-Metric                      |  Data Type | Example Value |
+### 3. 安全與隱私強度（權重：30%）
+| 子指標 | 資料類型 | 範例值 |
 |---------------------------------|----------|--------------|
-| Encryption standards            | Integer (1-5) | 5 |
-| Resilience against known threats| Integer (1-5) | 4 |
-| Compliance with security best practices | Integer (1-5) | 3 |
-| Data minimization               |  Integer (1-5) | 4 |
-| Privacy policy transparency     |  Integer (1-5) | 5 |
+| 加密標準 | 整數 (1-5) | 5 |
+| 對抗已知威脅的彈性 | 整數 (1-5) | 4 |
+| 符合安全最佳實務 | 整數 (1-5) | 3 |
+| 資料最小化 | 整數 (1-5) | 4 |
+| 隱私權政策透明度 | 整數 (1-5) | 5 |
 
-### 4. Maintenance & Sustainability (Weight: 15%)
-| Sub-Metric                      |  Data Type | Example Value |
+### 4. 維護與永續性（權重：15%）
+| 子指標 | 資料類型 | 範例值 |
 |---------------------------------|----------|--------------|
-| Active development              |  Integer (1-5) | 5 |
-| Community support               |  Integer (1-5) | 3 |
-| Funding & sponsorship           |  Integer (1-5) | 2 |
+| 積極開發 | 整數 (1-5) | 5 |
+| 社群支援 | 整數 (1-5) | 3 |
+| 資金與贊助 | 整數 (1-5) | 2 |
 
-### 5. Performance Efficiency (Weight: 20%)
-| Sub-Metric                      |  Data Type | Example Value |
+### 5. 效能效率（權重：20%）
+| 子指標 | 資料類型 | 範例值 |
 |---------------------------------|----------|--------------|
-| CSO Function                      | Integer (1-5)   | 4 |
-| Relevance          |  Integer (1-5) | 3 |
-| Effectiveness |  Integer (1-5) | 2 |
+| CSO 功能 | 整數 (1-5) | 4 |
+| 相關性 | 整數 (1-5) | 3 |
+| 有效性 | 整數 (1-5) | 2 |
 
-## Final Scoring Calculation
+## 最終評分計算
 
-Each category is scored as a weighted average of its sub-metrics which are just simply added and divided by the number of sub-metrics for that category. The final tool score is then computed as a weighted sum of all five categories:
+每個類別的評分是其子指標的加權平均值，子指標 просто加總後除以該類別的子指標數量。然後，最終工具分數計算為所有五個類別的加權總和：
 
 $$
-\text{Final Score} = (0.10 \times \text{Operational Functionality}) + (0.25 \times \text{Usability}) + (0.30 \times \text{Security}) + (0.15 \times \text{Maintenance/Sustainability}) + (0.20 \times \text{Performance})
+\text{最終分數} = (0.10 \times \text{操作功能}) + (0.25 \times \text{可用性}) + (0.30 \times \text{安全性}) + (0.15 \times \text{維護/永續性}) + (0.20 \times \text{效能})
 $$
 
-We are planning to create a system that allows users to adjust weights dynamically on a webpage to find tools that match their specific needs. *Coming Soon!* 
+我們正計劃建立一個系統，讓使用者可以在網頁上動態調整權重，以尋找符合其特定需求的工具。*即將推出！*
+
+## 評級量表
+
+最終分數會轉換為 1 到 5 的星級評等：
+
+| 分數範圍 | 星級評等 |
+|-------------|-------------|
+| 4.5 - 5.0 | ⭐⭐⭐⭐⭐ |
+| 3.5 - 4.49 | ⭐⭐⭐⭐☆ |
+| 2.5 - 3.49 | ⭐⭐⭐☆☆ |
+| 1.5 - 2.49 | ⭐⭐☆☆☆ |
+| 0 - 1.49 | ⭐☆☆☆☆ |
+
+此系統可確保我們的工具評估一致、透明，並有助於使用者做出明智的決定。

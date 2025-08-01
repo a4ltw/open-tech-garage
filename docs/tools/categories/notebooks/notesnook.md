@@ -1,52 +1,52 @@
 # Notesnook
 
-## Basic Information
-- **Tool Name**: Notesnook
-- **Category**: Notebooks
-- **URL**: https://notesnook.com/
-- **Description**: Note-taking app that offers end-to-end encryption and designed to replace mainstream apps without compromising user privacy.
-- **Status**: Active
+## 基本資訊
+- **工具名稱**：Notesnook
+- **類別**：筆記本
+- **URL**：https://notesnook.com/
+- **描述**：筆記應用程式，提供端對端加密，旨在取代主流應用程式，而不會損害使用者隱私。
+- **狀態**：活躍
 
-## Core Features and Compatibility
-- **Core Features**: End-to-End Encrypted Notes, Markdown Support, Rich Text Editing, Cross-Device Sync, Offline Access, Tags and Notebooks Organization, Secure Note Sharing, Web Clipper, Note Version History, Self-Hosting Option
-- **Operating Systems**: Windows, Linux, macOS, Android, iOS
-- **Offline Functionality**: ✅
-- **Mobile Support**: ✅
-- **Languages Supported**: Interface: English (but can write in 50+ languages)
-- **Technical Level**: Beginner
+## 核心功能與相容性
+- **核心功能**：端對端加密筆記、Markdown 支援、富文本編輯、跨裝置同步、離線存取、標籤和筆記本整理、安全筆記共用、網頁擷取器、筆記版本歷史記錄、自行託管選項
+- **作業系統**：Windows、Linux、macOS、Android、iOS
+- **離線功能**：✅
+- **行動裝置支援**：✅
+- **支援語言**：介面：英文（但可以書寫 50 多種語言）
+- **技術層級**：初學者
 
-## Security and Privacy
-- **Security Features**: End-to-End Encryption, Zero-Knowledge Architecture, Argon2 Key Derivation, ChaCha20-Poly1305-IETF Encryption, Local-Only Vault Option, Encrypted Backups, Open-Source Codebase, No Telemetry Tracking, Password-Protected Notes, Biometric Lock Support, Encrypted Syncing (When Enabled), Self-Hosting Support.
-- **Data Collection Level**: Minimal
-- **Security and Privacy Rating**: ⭐⭐⭐⭐☆ (4.20)
+## 安全與隱私
+- **安全功能**：端對端加密、零知識架構、Argon2 金鑰衍生、ChaCha20-Poly1305-IETF 加密、僅限本機的保險庫選項、加密備份、開源程式碼庫、無遙測追蹤、密碼保護的筆記、生物辨識鎖定支援、加密同步（啟用時）、自行託管支援。
+- **資料收集層級**：最少
+- **安全與隱私評分**：⭐⭐⭐⭐☆ (4.20)
 
-## Deployment and Technical Details
-- **Deployment Architecture**: A service with a local client that’s hosted by a third party - You install a client on your device, but it connects to and depends on a remote server. Can also be self-hosted.
-- **License**: GNU General Public License V3
-- **Cost**: Free Core
+## 部署與技術細節
+- **部署架構**：一款帶有本機客戶端的服務，由第三方託管 - 您在您的裝置上安裝一個客戶端，但它會連接並依賴遠端伺服器。也可以自行託管。
+- **授權**：GNU 通用公共授權 V3
+- **費用**：免費核心
 
-## Maintenance and Support
-- **Maintenance Status**: Very frequent updates; Updated about once a month on average. Very responsive development team and can be contacted through email, discord, reddit, and twitter for issues or questions. Notesnook is funded solely through its subscription-based Pro plan and small grassroots community donations, with no government backing. It maintains a public ledger of monthly contributions (as low as $1) and total raised funds (~$171 as of April 2025) through its Open Collective Page. The software appears to be well established and financially stable.
-- **Community Support**: ✅
-- **Maintenance and Sustainability Rating**: ⭐⭐⭐⯪☆ (3.30)
+## 維護與支援
+- **維護狀態**：更新非常頻繁；平均每月更新一次。開發團隊反應非常迅速，可以透過電子郵件、Discord、Reddit 和 Twitter 聯繫他們以解決問題或提問。Notesnook 的資金完全來自其基於訂閱的專業版計畫和小型草根社群捐款，沒有政府支持。它透過其 Open Collective 頁面維護每月捐款（低至 1 美元）和籌集資金總額（截至 2025 年 4 月約為 171 美元）的公開分類帳。該軟體似乎已建立良好且財務穩定。
+- **社群支援**：✅
+- **維護與永續性評分**：⭐⭐⭐⯪☆ (3.30)
 
-## Performance and Ratings
-- **Operational Functionality**: ⭐⭐⭐⭐⯪ (4.70)
-- **Usability**: ⭐⭐⭐⭐⯪ (4.70)
-- **Effectiveness and Reliability**: ⭐⭐⭐⭐⯪ (4.50)
-- **Overall Rating**: ⭐⭐⭐⭐⯪ (4.29)
+## 效能與評分
+- **操作功能**：⭐⭐⭐⭐⯪ (4.70)
+- **可用性**：⭐⭐⭐⭐⯪ (4.70)
+- **有效性與可靠性**：⭐⭐⭐⭐⯪ (4.50)
+- **整體評分**：⭐⭐⭐⭐⯪ (4.29)
 
-## Documentation & Testing
-- **Full Documentation**: [Notesnook Documentation](https://github.com/user-attachments/files/20034420/Notesnook.Analysis.pdf)
-- **Version Tested**: V.3.0.32-904c452-desktop
-- **Date Tested**: 2025-04-21
-- **Testing Environment**: HP Envy x360 13th Gen Intel(R) i7 processor 16 GB RAM, OS: Windows, Network, WiFi
+## 文件與測試
+- **完整文件**：[Notesnook 文件](https://github.com/user-attachments/files/20034420/Notesnook.Analysis.pdf)
+- **測試版本**：V.3.0.32-904c452-desktop
+- **測試日期**：2025-04-21
+- **測試環境**：HP Envy x360 第 13 代 Intel(R) i7 處理器 16 GB RAM，作業系統：Windows，網路，WiFi
 
-## Additional Information
-- **Limitations and Vulnerabilities**: Its platform availability may be limiting, with some platforms lacking full feature parity. The option to self-host requires technical expertise, which can be a barrier for non-technical users. Additionally, the app relies on third-party hosting by default, raising privacy concerns for those wanting full control over their data. Notesnook also lacks some advanced features found in other note-taking apps, such as rich multimedia support and integrations with other tools. The user interface may be complex for some, and the free version has limitations, requiring users to upgrade for syncing across devices. Also, if a user forgets their password, all the data is lost by design (can be good or bad). Lastly, while Notesnook has an active community, it is still relatively small, meaning support might be slower or less comprehensive than more mainstream apps.
-- **Additional Notes**: _No response_
+## 其他資訊
+- **限制與漏洞**：其平台可用性可能有限，某些平台缺乏完整的功能對等。自行託管的選項需要技術專業知識，這對於非技術使用者來說可能是一個障礙。此外，該應用程式預設依賴第三方託管，這對於希望完全控制其資料的人來說會引發隱私問題。Notesnook 還缺乏其他筆記應用程式中的一些進階功能，例如豐富的多媒體支援和與其他工具的整合。使用者介面對於某些人來說可能很複雜，免費版本有限制，需要使用者升級才能在裝置之間同步。此外，如果使用者忘記密碼，所有資料都會因設計而遺失（可能是好事也可能是壞事）。最後，雖然 Notesnook 有一個活躍的社群，但它仍然相對較小，這意味著支援可能比更主流的應用程式慢或不夠全面。
+- **其他說明**：無回應
 
-## Submission Information
-- **Submitted By**: shawnp221
-- **Submission Date**: 2025-05-05
-- **Last Updated**: 2025-05-05
+## 提交資訊
+- **提交者**：shawnp221
+- **提交日期**：2025-05-05
+- **最後更新**：2025-05-05

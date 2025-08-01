@@ -1,22 +1,22 @@
-# Ad-Tracker Blocking Tools Comparison
-## Overview
-Quick comparison of key features and ratings:
+# 廣告追蹤器攔截工具比較
+## 總覽
+主要功能和評分的快速比較：
 
-| Tool | Overall Rating | Cost | Technical Level | Key Features |
+| 工具 | 整體評分 | 費用 | 技術層級 | 主要功能 |
 |------|----------------|------|-----------------|--------------|
-| [AdGuard](https://adguard.com/) | ⭐⭐⭐⭐⯪ (4.56) | Free Core | Beginner | Ad Blocking, Tracker Blocking, Privacy Protection |
+| [AdGuard](https://adguard.com/) | ⭐⭐⭐⭐⯪ (4.56) | 免費核心 | 初學者 | 廣告攔截、追蹤器攔截、隱私保護 |
 
-## Platform Support
-| Tool | Operating Systems | Mobile Support | Offline Use | Languages | Usability Rating |
+## 平台支援
+| 工具 | 作業系統 | 行動裝置支援 | 離線使用 | 語言 | 可用性評分 |
 |------|------------------|----------------|--------------|-----------|------------------|
-| [AdGuard](https://adguard.com/) | Windows, macOS, Linux (via browsers: Chrome, Firefox, Edge, Opera, Brave, Tor), Android (via Firefox) | ✅ | ❌ | 47 languages including Chinese (Traditional & Simplified), Japanese, Korean | ⭐⭐⭐⭐☆ (4.00) |
+| [AdGuard](https://adguard.com/) | Windows、macOS、Linux（透過瀏覽器：Chrome、Firefox、Edge、Opera、Brave、Tor）、Android（透過 Firefox） | ✅ | ❌ | 47 種語言，包括中文（繁體和簡體）、日文、韓文 | ⭐⭐⭐⭐☆ (4.00) |
 
-## Security & Privacy
-| Tool | Security Features | Data Collection | License | Community Support | Security Rating |
+## 安全與隱私
+| 工具 | 安全功能 | 資料收集 | 授權 | 社群支援 | 安全評分 |
 |------|-------------------|-----------------|----------|------------------|----------------|
-| [AdGuard](https://adguard.com/) | HTTPS Filtering, No Browsing Activity Logs, Minimal Technical Diagnostics, Optional HTTPS Certificate Management, Local Rule Processing, No User Data Collection Without Consent | Minimal | GPL-3.0 | ✅ | ⭐⭐⭐⭐⯪ (4.80) |
+| [AdGuard](https://adguard.com/) | HTTPS 過濾、無瀏覽活動日誌、最少的技術診斷、可選的 HTTPS 憑證管理、本機規則處理、未經同意不收集使用者資料 | 最少 | GPL-3.0 | ✅ | ⭐⭐⭐⭐⯪ (4.80) |
 
-## Maintenance & Deployment
-| Tool | Deployment Type | Maintenance Status | Last Tested | Maintenance Rating |
+## 維護與部署
+| 工具 | 部署類型 | 維護狀態 | 最近測試日期 | 維護評分 |
 |------|----------------|-------------------|-------------|-------------------|
-| [AdGuard](https://adguard.com/) | A standalone software - Runs entirely locally (e.g., runs on computer and doesn't depend on external server) | Last release April 1, 2025, with active development (last commit 1 week ago). Development team highly responsive to GitHub issues (response within hours). Privately owned with estimated $1.2M revenue. Partnership program available but current partners not disclosed. | 2025-03-30 | ⭐⭐⭐⭐⯪ (4.30) |
+| [AdGuard](https://adguard.com/) | 一款獨立軟體 - 完全在本機端運行（例如，在電腦上運行，不依賴外部伺服器） | 最近一次發布於 2025 年 4 月 1 日，開發活躍（最近一次提交於 1 週前）。開發團隊對 GitHub 問題的回應非常迅速（數小時內回應）。私人擁有，估計收入為 120 萬美元。提供合作夥伴計畫，但目前未揭露合作夥伴。 | 2025-03-30 | ⭐⭐⭐⭐⯪ (4.30) |

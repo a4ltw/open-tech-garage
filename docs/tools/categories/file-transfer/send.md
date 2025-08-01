@@ -1,52 +1,52 @@
 # Send
 
-## Basic Information
-- **Tool Name**: Send
-- **Category**: File Transfer
-- **URL**: https://github.com/timvisee/send
-- **Description**: Send enables secure, end-to-end encrypted file transfers, ensuring user privacy and anonymity.
-- **Status**: Active
+## 基本資訊
+- **工具名稱**：Send
+- **類別**：檔案傳輸
+- **URL**：https://github.com/timvisee/send
+- **描述**：Send 可進行安全的端對端加密檔案傳輸，確保使用者隱私和匿名性。
+- **狀態**：活躍
 
-## Core Features and Compatibility
-- **Core Features**: Email Delivery, Email API, Template Management, Analytics and Reporting, Deliverability Tools, List and Contact Management, Automation and Workflows, A/B Testing, Security and Compliance, Webhooks and Integrations, User Management and Permissions
-- **Operating Systems**: Windows, macOS, Linux, Android, iOS
-- **Offline Functionality**: ✅
-- **Mobile Support**: ✅
-- **Languages Supported**: Over 71 languages including English and Simplified and Traditional Chinese
-- **Technical Level**: Beginner
+## 核心功能與相容性
+- **核心功能**：電子郵件傳送、電子郵件 API、範本管理、分析與報告、傳送能力工具、清單與聯絡人管理、自動化與工作流程、A/B 測試、安全性與合規性、Webhook 與整合、使用者管理與權限
+- **作業系統**：Windows、macOS、Linux、Android、iOS
+- **離線功能**：✅
+- **行動裝置支援**：✅
+- **支援語言**：超過 71 種語言，包括英文、簡體中文和繁體中文
+- **技術層級**：初學者
 
-## Security and Privacy
-- **Security Features**: E2EE, Transport Layer Security (TLS)
-- **Data Collection Level**: Minimal
-- **Security and Privacy Rating**: ⭐⭐⭐⯪☆ (3.40)
+## 安全與隱私
+- **安全功能**：E2EE、傳輸層安全性（TLS）
+- **資料收集層級**：最少
+- **安全與隱私評分**：⭐⭐⭐⯪☆ (3.40)
 
-## Deployment and Technical Details
-- **Deployment Architecture**: A service with a local client that’s hosted by a third party and A service that is hosted by a third party but can also be self-hosted
-- **License**: MPL-2.0
-- **Cost**: Free Core
+## 部署與技術細節
+- **部署架構**：一款帶有本機客戶端的服務，由第三方託管，也可以自行託管
+- **授權**：MPL-2.0
+- **費用**：免費核心
 
-## Maintenance and Support
-- **Maintenance Status**: It is not frequently updated but the main developer is responsive to updates. There, is no funding for this project, but you can donate to the developer. There are also no sponsorships, but the software appears to be financially sustainable.
-- **Community Support**: ✅
-- **Maintenance and Sustainability Rating**: ⭐⭐⭐⯪☆ (3.30)
+## 維護與支援
+- **維護狀態**：更新不頻繁，但主要開發人員對更新反應迅速。這個專案沒有資金，但您可以向開發人員捐款。也沒有贊助，但軟體似乎在財務上是可持續的。
+- **社群支援**：✅
+- **維護與永續性評分**：⭐⭐⭐⯪☆ (3.30)
 
-## Performance and Ratings
-- **Operational Functionality**: ⭐⭐⭐⭐⯪ (4.70)
-- **Usability**: ⭐⭐⭐⯪☆ (3.30)
-- **Effectiveness and Reliability**: ⭐⭐⭐⭐☆ (4.00)
-- **Overall Rating**: ⭐⭐⭐⯪☆ (3.62)
+## 效能與評分
+- **操作功能**：⭐⭐⭐⭐⯪ (4.70)
+- **可用性**：⭐⭐⭐⯪☆ (3.30)
+- **有效性與可靠性**：⭐⭐⭐⭐☆ (4.00)
+- **整體評分**：⭐⭐⭐⯪☆ (3.62)
 
-## Documentation & Testing
-- **Full Documentation**: [Send Documentation](https://github.com/user-attachments/files/20009272/send_analysis.pdf)
-- **Version Tested**: 3.4.23
-- **Date Tested**: 2025-03-27
-- **Testing Environment**: Dell XPS 15 i9 processor, 32 GB RAM, Windows, 4G
+## 文件與測試
+- **完整文件**：[Send 文件](https://github.com/user-attachments/files/20009272/send_analysis.pdf)
+- **測試版本**：3.4.23
+- **測試日期**：2025-03-27
+- **測試環境**：Dell XPS 15 i9 處理器，32 GB RAM，Windows，4G
 
-## Additional Information
-- **Limitations and Vulnerabilities**: Self-hosting Technical Skills: It is not very easy for non-technical users to be able to self host as it requires Node.js/Nginx setup. Limited Upload Size on Public Instances: (e.g., send.vis.ee caps at 2 GB). No Built-In Search or File Management: Links are one-time use only, no retrieval after expiry.
-- **Additional Notes**: _No response_
+## 其他資訊
+- **限制與漏洞**：自行託管技術技能：對於非技術使用者來說，自行託管並不容易，因為它需要 Node.js/Nginx 設定。公開實例的上傳大小有限：（例如，send.vis.ee 的上限為 2 GB）。沒有內建搜尋或檔案管理功能：連結僅供一次性使用，過期後無法擷取。
+- **其他說明**：無回應
 
-## Submission Information
-- **Submitted By**: adequatej
-- **Submission Date**: 2025-05-02
-- **Last Updated**: 2025-05-02
+## 提交資訊
+- **提交者**：adequatej
+- **提交日期**：2025-05-02
+- **最後更新**：2025-05-02

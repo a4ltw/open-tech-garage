@@ -1,52 +1,52 @@
 # Croc
 
-## Basic Information
-- **Tool Name**: Croc
-- **Category**: File Transfer
-- **URL**: https://github.com/schollz/croc
-- **Description**: Croc enables secure, end-to-end encrypted file transfers over the internet, ensuring user privacy and anonymity.
-- **Status**: Active
+## 基本資訊
+- **工具名稱**：Croc
+- **類別**：檔案傳輸
+- **URL**：https://github.com/schollz/croc
+- **描述**：Croc 可透過網際網路進行安全的端對端加密檔案傳輸，確保使用者隱私和匿名性。
+- **狀態**：活躍
 
-## Core Features and Compatibility
-- **Core Features**: Secure File Transfer, End-to-End Encryption, Cross-Platform Support, Relay Through Public or Custom Server, Optional Password Protection, Resumable Transfers, No Account Required, Direct Peer-to-Peer When Possible, Simple Command-Line Interface, QR Code Support for Convenience, Fast Transfer Speeds
-- **Operating Systems**: Windows, macOS, Linux, Android, iOS
-- **Offline Functionality**: ❌
-- **Mobile Support**: ❌
-- **Languages Supported**: English
-- **Technical Level**: Intermediate
+## 核心功能與相容性
+- **核心功能**：安全檔案傳輸、端對端加密、跨平台支援、透過公開或自訂伺服器中繼、可選的密碼保護、可續傳的傳輸、無需帳戶、盡可能直接點對點、簡單的命令列介面、為方便起見支援 QR Code、傳輸速度快
+- **作業系統**：Windows、macOS、Linux、Android、iOS
+- **離線功能**：❌
+- **行動裝置支援**：❌
+- **支援語言**：英文
+- **技術層級**：中級
 
-## Security and Privacy
-- **Security Features**: End-to-End Encryption with PAKE, One-Time Code Phrases, Custom Code Support, Resumable Transfers, No Port Forwarding Required, IPv6 and IPv4 Support, SOCKS5 Proxy Support (including Tor), No Account Required, Open Source under MIT License.
-- **Data Collection Level**: Minimal
-- **Security and Privacy Rating**: ⭐⭐⭐⭐☆ (4.20)
+## 安全與隱私
+- **安全功能**：使用 PAKE 進行端對端加密、一次性代碼片語、自訂代碼支援、可續傳的傳輸、無需連接埠轉送、支援 IPv6 和 IPv4、支援 SOCKS5 代理（包括 Tor）、無需帳戶、在 MIT 授權下開源。
+- **資料收集層級**：最少
+- **安全與隱私評分**：⭐⭐⭐⭐☆ (4.20)
 
-## Deployment and Technical Details
-- **Deployment Architecture**: A service that is hosted by a third party but can also be self-hosted.
-- **License**: MIT License
-- **Cost**: Fully Free
+## 部署與技術細節
+- **部署架構**：一款由第三方託管的服務，但也可以自行託管。
+- **授權**：MIT 授權
+- **費用**：完全免費
 
-## Maintenance and Support
-- **Maintenance Status**: Frequent Updates. Pretty responsive with the latest commits occurring at least a couple times a month. Funded by Zack Shollz (Software Engineer + Scientist & owner of project). Not government backed which may impact the level of security (vulnerabilities more common due to lower resources. There are about 20 monthly sponsors.
-- **Community Support**: ⚠️
-- **Maintenance and Sustainability Rating**: ⭐⭐⭐⯪☆ (3.30)
+## 維護與支援
+- **維護狀態**：頻繁更新。反應非常迅速，最新的提交至少每月幾次。由 Zack Shollz（軟體工程師 + 科學家和專案所有者）資助。沒有政府支持，這可能會影響安全等級（由於資源較少，漏洞更常見）。大約有 20 個每月贊助者。
+- **社群支援**：⚠️
+- **維護與永續性評分**：⭐⭐⭐⯪☆ (3.30)
 
-## Performance and Ratings
-- **Operational Functionality**: ⭐⭐⯪☆☆ (2.30)
-- **Usability**: ⭐⭐⭐⭐⯪ (4.30)
-- **Effectiveness and Reliability**: ⭐⭐⭐⭐⯪ (4.50)
-- **Overall Rating**: ⭐⭐⭐⯪☆ (3.98)
+## 效能與評分
+- **操作功能**：⭐⭐⯪☆☆ (2.30)
+- **可用性**：⭐⭐⭐⭐⯪ (4.30)
+- **有效性與可靠性**：⭐⭐⭐⭐⯪ (4.50)
+- **整體評分**：⭐⭐⭐⯪☆ (3.98)
 
-## Documentation & Testing
-- **Full Documentation**: [Croc Documentation](https://github.com/user-attachments/files/20009329/Croc.Analysis.pdf)
-- **Version Tested**: 10.2.2
-- **Date Tested**: 2025-04-07
-- **Testing Environment**: Dell XPS 15, Windows, 4G
+## 文件與測試
+- **完整文件**：[Croc 文件](https://github.com/user-attachments/files/20009329/Croc.Analysis.pdf)
+- **測試版本**：10.2.2
+- **測試日期**：2025-04-07
+- **測試環境**：Dell XPS 15，Windows，4G
 
-## Additional Information
-- **Limitations and Vulnerabilities**: Address major drawbacks, such as poor usability for non-technical users, etc. Croc is a CLI-only tool and does not work in web browsers(No use through Tor to increase security of file transfer). While Croc supports NAT traversal to some extent, it lacks more advanced or varied options like WebRTC or ICE-based STUN, which can better penetrate firewalls and complex NAT scenarios. Using the public relay server could expose metadata (e.g., IP addresses, timing information) to the relay operator
-- **Additional Notes**: _No response_
+## 其他資訊
+- **限制與漏洞**：解決主要缺點，例如非技術使用者可用性差等。Croc 是一個僅限 CLI 的工具，無法在網頁瀏覽器中運作（無法透過 Tor 使用以提高檔案傳輸的安全性）。雖然 Croc 在某種程度上支援 NAT 穿透，但它缺乏更進階或更多樣化的選項，例如 WebRTC 或基於 ICE 的 STUN，這些選項可以更好地穿透防火牆和複雜的 NAT 情境。使用公開中繼伺服器可能會將元資料（例如 IP 位址、時間資訊）洩漏給中繼營運商
+- **其他說明**：無回應
 
-## Submission Information
-- **Submitted By**: shawnp221
-- **Submission Date**: 2025-05-02
-- **Last Updated**: 2025-05-02
+## 提交資訊
+- **提交者**：shawnp221
+- **提交日期**：2025-05-02
+- **最後更新**：2025-05-02

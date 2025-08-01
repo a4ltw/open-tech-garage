@@ -1,52 +1,52 @@
 # LibreOffice
 
-## Basic Information
-- **Tool Name**: LibreOffice
-- **Category**: Office Suite
-- **URL**: https://www.libreoffice.org/
-- **Description**: An open source office suite designed for document creation, editing and collaboration, providing offline functionality and comprehensive document management capabilities.
-- **Status**: Active
+## 基本資訊
+- **工具名稱**：LibreOffice
+- **類別**：辦公室套件
+- **URL**：https://www.libreoffice.org/
+- **描述**：一款開源辦公室套件，專為文件建立、編輯和協作而設計，提供離線功能和全面的文件管理功能。
+- **狀態**：活躍
 
-## Core Features and Compatibility
-- **Core Features**: Document Creation and Editing, Spreadsheet Management, Presentation Tools, Database Management, Drawing and Diagrams, Formula Editor, PDF Export, Microsoft Office Format Compatibility, Password Protection, GPG Encryption Support, Offline Operation, Multiple Language Support
-- **Operating Systems**: Windows, Linux/GNU, macOS, Android (Viewer), Online/Cloud Version Available
-- **Offline Functionality**: ✅
-- **Mobile Support**: ⚠️
-- **Languages Supported**: 55 languages including Simplified & Traditional Chinese, Japanese, Tibetan, Vietnamese, Korean
-- **Technical Level**: Beginner
+## 核心功能與相容性
+- **核心功能**：文件建立與編輯、試算表管理、簡報工具、資料庫管理、繪圖與圖表、公式編輯器、PDF 匯出、Microsoft Office 格式相容性、密碼保護、GPG 加密支援、離線操作、多國語言支援
+- **作業系統**：Windows、Linux/GNU、macOS、Android（檢視器）、提供線上/雲端版本
+- **離線功能**：✅
+- **行動裝置支援**：⚠️
+- **支援語言**：55 種語言，包括簡體中文、繁體中文、日文、藏文、越南文、韓文
+- **技術層級**：初學者
 
-## Security and Privacy
-- **Security Features**: Document Password Protection, Optional AES-256 Encryption (via extension), GPG Key Support, Offline Operation Capability, No Data Collection in Offline Mode, Open Source Code Verification
-- **Data Collection Level**: Minimal
-- **Security and Privacy Rating**: ⭐⭐⭐☆☆ (3.20)
+## 安全與隱私
+- **安全功能**：文件密碼保護、可選的 AES-256 加密（透過擴充功能）、GPG 金鑰支援、離線操作功能、離線模式下不收集資料、開源程式碼驗證
+- **資料收集層級**：最少
+- **安全與隱私評分**：⭐⭐⭐☆☆ (3.20)
 
-## Deployment and Technical Details
-- **Deployment Architecture**: A standalone software - Runs entirely locally (e.g., runs on computer and doesn't depend on external server)
-- **License**: Mozilla Public License 2.0 & GPL-3.0
-- **Cost**: Fully Free
+## 部署與技術細節
+- **部署架構**：獨立軟體 - 完全在本機執行（例如，在電腦上執行且不依賴外部伺服器）
+- **授權**：Mozilla Public License 2.0 和 GPL-3.0
+- **費用**：完全免費
 
-## Maintenance and Support
-- **Maintenance Status**: Monthly updates with active development team. Non-profit organization with stable financial status according to 2023 report. Strong community support through forums, wiki, and live chat. Development team responsiveness varies based on contribution complexity.
-- **Community Support**: ✅
-- **Maintenance and Sustainability Rating**: ⭐⭐⭐⭐⯪ (4.70)
+## 維護與支援
+- **維護狀態**：每月更新，開發團隊活躍。根據 2023 年報告，為非營利組織，財務狀況穩定。透過論壇、維基和即時聊天提供強大的社群支援。開發團隊的回應時間因貢獻的複雜性而異。
+- **社群支援**：✅
+- **維護與永續性評分**：⭐⭐⭐⭐⯪ (4.70)
 
-## Performance and Ratings
-- **Operational Functionality**: ⭐⭐⭐⭐☆ (4.00)
-- **Usability**: ⭐⭐⭐⭐⯪ (4.30)
-- **Effectiveness and Reliability**: ⭐⭐⭐⭐☆ (4.00)
-- **Overall Rating**: ⭐⭐⭐⯪☆ (3.94)
+## 效能與評分
+- **操作功能**：⭐⭐⭐⭐☆ (4.00)
+- **可用性**：⭐⭐⭐⭐⯪ (4.30)
+- **有效性與可靠性**：⭐⭐⭐⭐☆ (4.00)
+- **整體評分**：⭐⭐⭐⯪☆ (3.94)
 
-## Documentation & Testing
-- **Full Documentation**: [LibreOffice Documentation](https://github.com/user-attachments/files/20054385/libreoffice.pdf)
-- **Version Tested**: 25.2.2
-- **Date Tested**: 2025-04-23
-- **Testing Environment**: HP 11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz, Windows 64, Network: WiFi
+## 文件與測試
+- **完整文件**：[LibreOffice 文件](https://github.com/user-attachments/files/20054385/libreoffice.pdf)
+- **測試版本**：25.2.2
+- **測試日期**：2025-04-23
+- **測試環境**：HP 第 11 代 Intel(R) Core(TM) i7-11800H @ 2.30GHz，Windows 64，網路：WiFi
 
-## Additional Information
-- **Limitations and Vulnerabilities**: UI feels outdated compared to Microsoft Office, Some controls lack smoothness, Limited compatibility with advanced Microsoft Office features, No built-in collaboration features, Slight startup lag (0.012 seconds), Some format compatibility issues, Limited mobile support (Android viewer only, no iOS app), Visual glitches when loading password-protected documents
-- **Additional Notes**: Particularly valuable for civil society organizations in authoritarian environments due to complete offline functionality and independence from cloud services. Not currently blocked by China's Great Firewall, making it accessible for secure document creation. Resource usage is moderate (Idle: 0.1% CPU, 554.7MB RAM; Active: 4.5% CPU, 640.2MB RAM).
+## 其他資訊
+- **限制與漏洞**：與 Microsoft Office 相比，UI 感覺過時，某些控制項不夠流暢，與進階 Microsoft Office 功能的相容性有限，沒有內建協作功能，啟動時有輕微延遲（0.012 秒），某些格式相容性問題，行動裝置支援有限（僅限 Android 檢視器，沒有 iOS 應用程式），載入受密碼保護的文件時會出現視覺問題
+- **其他說明**：由於完全離線功能和獨立於雲端服務，對於在威權環境中的公民社會組織特別有價值。目前未被中國的防火長城封鎖，因此可以安全地建立文件。資源使用量適中（閒置：0.1% CPU，554.7MB RAM；使用中：4.5% CPU，640.2MB RAM）。
 
-## Submission Information
-- **Submitted By**: adequatej
-- **Submission Date**: 2025-05-06
-- **Last Updated**: 2025-05-06
+## 提交資訊
+- **提交者**：adequatej
+- **提交日期**：2025-05-06
+- **最後更新**：2025-05-06

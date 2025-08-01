@@ -1,52 +1,52 @@
 # VeraCrypt
 
-## Basic Information
-- **Tool Name**: VeraCrypt
-- **Category**: Encryption
-- **URL**: https://www.veracrypt.fr/en/Home.html
-- **Description**: VeraCrypt is a free, open-source disk encryption software that uses strong encryption techniques to protect individual files, folders, and whole drives.
-- **Status**: Active
+## 基本資訊
+- **工具名稱**：VeraCrypt
+- **類別**：加密
+- **URL**：https://www.veracrypt.fr/en/Home.html
+- **描述**：VeraCrypt 是一款免費的開源磁碟加密軟體，它使用強大的加密技術來保護單一檔案、資料夾和整個磁碟機。
+- **狀態**：活躍
 
-## Core Features and Compatibility
-- **Core Features**: On-the-fly Encryption, Encrypted Containers, Full Disk Encryption, Pre-Boot Authentication, Hidden Volumes, Hidden Operating Systems, Support for Keyfiles and Passwords, Cross-Platform Support, Hardware Acceleration Support.
-- **Operating Systems**: Windows, macOS (Monterey 12 and later), Linux, FreeBSD
-- **Offline Functionality**: ✅
-- **Mobile Support**: ❌
-- **Languages Supported**: 40+ languages
-- **Technical Level**: Intermediate
+## 核心功能與相容性
+- **核心功能**：即時加密、加密容器、全磁碟加密、開機前驗證、隱藏磁碟區、隱藏作業系統、支援金鑰檔案和密碼、跨平台支援、硬體加速支援。
+- **作業系統**：Windows、macOS（Monterey 12 及更新版本）、Linux、FreeBSD
+- **離線功能**：✅
+- **行動裝置支援**：❌
+- **支援語言**：40 多種語言
+- **技術層級**：中級
 
-## Security and Privacy
-- **Security Features**: Strong Encryption Algorithms (AES, Serpent, Twofish), Cascaded Encryption Support, End-to-End Encryption, Hashing Algorithms (BLAKE2s-256, SHA-256, SHA-512, Whirlpool, Streebog), Plausible Deniability (Hidden Volumes and OS), Pre-Boot Authentication, Secure Key Derivation (PBKDF2, SHA-512, Whirlpool), Keyfile Support, No Backdoors, Open Source Codebase.
-- **Data Collection Level**: No Data Collection
-- **Security and Privacy Rating**: ⭐⭐⭐⭐⭐ (5.00)
+## 安全與隱私
+- **安全功能**：強加密演算法（AES、Serpent、Twofish）、串聯加密支援、端對端加密、雜湊演算法（BLAKE2s-256、SHA-256、SHA-512、Whirlpool、Streebog）、合理否認（隱藏磁碟區和作業系統）、開機前驗證、安全金鑰衍生（PBKDF2、SHA-512、Whirlpool）、金鑰檔案支援、無後門、開源程式碼庫。
+- **資料收集層級**：無資料收集
+- **安全與隱私評分**：⭐⭐⭐⭐⭐ (5.00)
 
-## Deployment and Technical Details
-- **Deployment Architecture**: A standalone software - Runs entirely locally (e.g., runs on computer and doesn’t depend on external server).
-- **License**: Apache License 2.0
-- **Cost**: Fully Free
+## 部署與技術細節
+- **部署架構**：一款獨立軟體 - 完全在本機端運行（例如，在電腦上運行，不依賴外部伺服器）。
+- **授權**：Apache 授權 2.0
+- **費用**：完全免費
 
-## Maintenance and Support
-- **Maintenance Status**: It is frequently updated with updates nearly every month. The development team is responsive and clearly looks at new contributions and approves if they are acceptable. Amount of funding not publicly known. Independent project without any major sponsors. VeraCrypt is actively involved in funding campaigns and other initiatives to support it. Users will see requests for donations on websites to help maintain the project.
-- **Community Support**: ✅
-- **Maintenance and Sustainability Rating**: ⭐⭐⭐⭐⯪ (4.30)
+## 維護與支援
+- **維護狀態**：它經常更新，幾乎每個月都有更新。開發團隊反應迅速，並且會明確審查新的貢獻，如果可以接受就會批准。資金數額不公開。獨立專案，沒有任何主要贊助商。VeraCrypt 積極參與募款活動和其他支持它的倡議。使用者會在網站上看到捐款請求，以協助維護專案。
+- **社群支援**：✅
+- **維護與永續性評分**：⭐⭐⭐⭐⯪ (4.30)
 
-## Performance and Ratings
-- **Operational Functionality**: ⭐⭐⭐⭐⯪ (4.30)
-- **Usability**: ⭐⭐⭐⭐⯪ (4.70)
-- **Effectiveness and Reliability**: ⭐⭐⭐⭐⭐ (5.00)
-- **Overall Rating**: ⭐⭐⭐⭐⯪ (4.75)
+## 效能與評分
+- **操作功能**：⭐⭐⭐⭐⯪ (4.30)
+- **可用性**：⭐⭐⭐⭐⯪ (4.70)
+- **有效性與可靠性**：⭐⭐⭐⭐⭐ (5.00)
+- **整體評分**：⭐⭐⭐⭐⯪ (4.75)
 
-## Documentation & Testing
-- **Full Documentation**: [VeraCrypt Documentation](https://github.com/user-attachments/files/20026980/VeraCrypt.Analysis.pdf)
-- **Version Tested**: 1.26.20
-- **Date Tested**: 2025-04-22
-- **Testing Environment**: Dell XPS 15, Windows, 4G
+## 文件與測試
+- **完整文件**：[VeraCrypt 文件](https://github.com/user-attachments/files/20026980/VeraCrypt.Analysis.pdf)
+- **測試版本**：1.26.20
+- **測試日期**：2025-04-22
+- **測試環境**：Dell XPS 15，Windows，4G
 
-## Additional Information
-- **Limitations and Vulnerabilities**: VeraCrypt is currently not available for iOS or Android, limiting accessibility for users who rely heavily on mobile devices. Workarounds involve using third-party tools, which may introduce security risks. VeraCrypt does not encrypt individual files; it encrypts whole disks or partitions. Even for small files, users must maintain containers and files must be transferred inside the volume to be secure. Individual files cannot be encrypted in real time until the entire container is mounted. Must mount volume manually for every time it needs to be used (might be less seamless).
-- **Additional Notes**: _No response_
+## 其他資訊
+- **限制與漏洞**：VeraCrypt 目前不適用於 iOS 或 Android，這限制了重度依賴行動裝置的使用者的可及性。解決方法包括使用第三方工具，這可能會帶來安全風險。VeraCrypt 不會加密單一檔案；它會加密整個磁碟或分割區。即使對於小檔案，使用者也必須維護容器，並且檔案必須傳輸到磁碟區內才能安全。在整個容器掛載之前，無法即時加密單一檔案。每次需要使用時都必須手動掛載磁碟區（可能不太順暢）。
+- **其他說明**：無回應
 
-## Submission Information
-- **Submitted By**: shawnp221
-- **Submission Date**: 2025-05-04
-- **Last Updated**: 2025-05-04
+## 提交資訊
+- **提交者**：shawnp221
+- **提交日期**：2025-05-04
+- **最後更新**：2025-05-04

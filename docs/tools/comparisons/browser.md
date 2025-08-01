@@ -1,22 +1,22 @@
-# Browser Tools Comparison
-## Overview
-Quick comparison of key features and ratings:
+# 瀏覽器工具比較
+## 總覽
+主要功能和評分的快速比較：
 
-| Tool | Overall Rating | Cost | Technical Level | Key Features |
+| 工具 | 整體評分 | 費用 | 技術層級 | 主要功能 |
 |------|----------------|------|-----------------|--------------|
-| [Tor Browser](https://www.torproject.org/) | ⭐⭐⭐⭐⯪ (4.51) | Fully Free | Intermediate | Anonymous browsing, Traffic encryption via Tor network, Access to .onion sites |
+| [Tor 瀏覽器](https://www.torproject.org/) | ⭐⭐⭐⭐⯪ (4.51) | 完全免費 | 中級 | 匿名瀏覽、透過 Tor 網路加密流量、存取 .onion 網站 |
 
-## Platform Support
-| Tool | Operating Systems | Mobile Support | Offline Use | Languages | Usability Rating |
+## 平台支援
+| 工具 | 作業系統 | 行動裝置支援 | 離線使用 | 語言 | 可用性評分 |
 |------|------------------|----------------|--------------|-----------|------------------|
-| [Tor Browser](https://www.torproject.org/) | Windows, Linux, macOS, Android | ⚠️ | ❌ | 32 languages | ⭐⭐⭐⭐⯪ (4.30) |
+| [Tor 瀏覽器](https://www.torproject.org/) | Windows、Linux、macOS、Android | ⚠️ | ❌ | 32 種語言 | ⭐⭐⭐⭐⯪ (4.30) |
 
-## Security & Privacy
-| Tool | Security Features | Data Collection | License | Community Support | Security Rating |
+## 安全與隱私
+| 工具 | 安全功能 | 資料收集 | 授權 | 社群支援 | 安全評分 |
 |------|-------------------|-----------------|----------|------------------|----------------|
-| [Tor Browser](https://www.torproject.org/) | Multi-layer Encryption, MITM Protection, NoScript, IP/DNS Leak Prevention, Traffic Obfuscation, Circuit Switching, Device Fingerprinting Resistance, Tracker and Cookie Isolation, Secure Defaults, Software Sandboxing | Minimal | Mozilla Public License | ✅ | ⭐⭐⭐⭐⯪ (4.60) |
+| [Tor 瀏覽器](https://www.torproject.org/) | 多層加密、MITM 保護、NoScript、IP/DNS 洩漏預防、流量混淆、電路切換、裝置指紋抵抗、追蹤器和 Cookie 隔離、安全預設值、軟體沙箱 | 最少 | Mozilla 公共授權 | ✅ | ⭐⭐⭐⭐⯪ (4.60) |
 
-## Maintenance & Deployment
-| Tool | Deployment Type | Maintenance Status | Last Tested | Maintenance Rating |
+## 維護與部署
+| 工具 | 部署類型 | 維護狀態 | 最近測試日期 | 維護評分 |
 |------|----------------|-------------------|-------------|-------------------|
-| [Tor Browser](https://www.torproject.org/) | A service with a local client that’s hosted by a third party - You install a client on your device, but it connects to and depends on a remote server (Tor Browser is a software that runs locally on a computer but connects to the Tor network to surf the web). | Frequent updates ~ every month there is an update. Status page that shows the current status of various sites of the TorProject, includes an incident history. Around $7 million in disclosed funding. Around 28.5% of the revenue was derived from individual donors, reflecting a growing base of grassroots support. Sponsorships: Open Technology Fund, Sida (Swedish International Development Cooperation Agency), Craig Newmark Philanthropies, Ford Foundation, Fastly (provides in-kind support for hosting Tor update | 2025-04-02 | ⭐⭐⭐⭐⭐ (5.00) |
+| [Tor 瀏覽器](https://www.torproject.org/) | 一款帶有本機客戶端的服務，由第三方託管 - 您在您的裝置上安裝一個客戶端，但它會連接並依賴遠端伺服器（Tor 瀏覽器是在本機端電腦上運行的軟體，但會連接到 Tor 網路來瀏覽網頁）。 | 頻繁更新 ~ 每月都有更新。狀態頁面顯示 TorProject 各個網站的目前狀態，包括事件歷史記錄。已揭露的資金約為 700 萬美元。約 28.5% 的收入來自個人捐助者，反映了草根支持基礎的日益壯大。贊助商：開放技術基金、瑞典國際開發合作署（Sida）、Craig Newmark 慈善基金會、福特基金會、Fastly（為託管 Tor 更新提供實物支援） | 2025-04-02 | ⭐⭐⭐⭐⭐ (5.00) |

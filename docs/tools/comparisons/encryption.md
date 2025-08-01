@@ -1,26 +1,26 @@
-# Encryption Tools Comparison
-## Overview
-Quick comparison of key features and ratings:
+# 加密工具比較
+## 總覽
+主要功能和評分的快速比較：
 
-| Tool | Overall Rating | Cost | Technical Level | Key Features |
+| 工具 | 整體評分 | 費用 | 技術層級 | 主要功能 |
 |------|----------------|------|-----------------|--------------|
-| [VeraCrypt](https://www.veracrypt.fr/en/Home.html) | ⭐⭐⭐⭐⯪ (4.75) | Fully Free | Intermediate | On-the-fly Encryption, Encrypted Containers, Full Disk Encryption |
-| [Cryptomator](https://cryptomator.org/) | ⭐⭐⭐⭐⯪ (4.34) | Free Core | Beginner | Local-First Encryption, Cross-Platform Support, Zero-Knowledge Architecture |
+| [VeraCrypt](https://www.veracrypt.fr/en/Home.html) | ⭐⭐⭐⭐⯪ (4.75) | 完全免費 | 中級 | 即時加密、加密容器、全磁碟加密 |
+| [Cryptomator](https://cryptomator.org/) | ⭐⭐⭐⭐⯪ (4.34) | 免費核心 | 初學者 | 本地優先加密、跨平台支援、零知識架構 |
 
-## Platform Support
-| Tool | Operating Systems | Mobile Support | Offline Use | Languages | Usability Rating |
+## 平台支援
+| 工具 | 作業系統 | 行動裝置支援 | 離線使用 | 語言 | 可用性評分 |
 |------|------------------|----------------|--------------|-----------|------------------|
-| [VeraCrypt](https://www.veracrypt.fr/en/Home.html) | Windows, macOS (Monterey 12 and later), Linux, FreeBSD | ❌ | ✅ | 40+ languages | ⭐⭐⭐⭐⯪ (4.70) |
-| [Cryptomator](https://cryptomator.org/) | Windows, macOS, Linux, Android, iOS | ✅ | ✅ | Over 50 languages including Chinese (Simplified and Traditional), Japanese, and Korean | ⭐⭐⭐⭐⯪ (4.30) |
+| [VeraCrypt](https://www.veracrypt.fr/en/Home.html) | Windows、macOS（Monterey 12 及更新版本）、Linux、FreeBSD | ❌ | ✅ | 40 多種語言 | ⭐⭐⭐⭐⯪ (4.70) |
+| [Cryptomator](https://cryptomator.org/) | Windows、macOS、Linux、Android、iOS | ✅ | ✅ | 超過 50 種語言，包括中文（簡體和繁體）、日文和韓文 | ⭐⭐⭐⭐⯪ (4.30) |
 
-## Security & Privacy
-| Tool | Security Features | Data Collection | License | Community Support | Security Rating |
+## 安全與隱私
+| 工具 | 安全功能 | 資料收集 | 授權 | 社群支援 | 安全評分 |
 |------|-------------------|-----------------|----------|------------------|----------------|
-| [VeraCrypt](https://www.veracrypt.fr/en/Home.html) | Strong Encryption Algorithms (AES, Serpent, Twofish), Cascaded Encryption Support, End-to-End Encryption, Hashing Algorithms (BLAKE2s-256, SHA-256, SHA-512, Whirlpool, Streebog), Plausible Deniability (Hidden Volumes and OS), Pre-Boot Authentication, Secure Key Derivation (PBKDF2, SHA-512, Whirlpool), Keyfile Support, No Backdoors, Open Source Codebase. | No Data Collection | Apache License 2.0 | ✅ | ⭐⭐⭐⭐⭐ (5.00) |
-| [Cryptomator](https://cryptomator.org/) | End-to-End Encryption, AES-GCM (256-bit), ECDH-ES for Key Exchange, PBES2-HS256+A128KW for Key Derivation, Zero-Knowledge Architecture, Metadata Encryption, No Third-Party Trackers, Plausible Deniability, Local Encryption Processing | Minimal | GPLv3 | ✅ | ⭐⭐⭐⭐☆ (4.20) |
+| [VeraCrypt](https://www.veracrypt.fr/en/Home.html) | 強加密演算法（AES、Serpent、Twofish）、串聯加密支援、端對端加密、雜湊演算法（BLAKE2s-256、SHA-256、SHA-512、Whirlpool、Streebog）、合理否認（隱藏磁碟區和作業系統）、開機前驗證、安全金鑰衍生（PBKDF2、SHA-512、Whirlpool）、金鑰檔案支援、無後門、開源程式碼庫。 | 無資料收集 | Apache 授權 2.0 | ✅ | ⭐⭐⭐⭐⭐ (5.00) |
+| [Cryptomator](https://cryptomator.org/) | 端對端加密、AES-GCM（256 位元）、用於金鑰交換的 ECDH-ES、用於金鑰衍生的 PBES2-HS256+A128KW、零知識架構、元資料加密、無第三方追蹤器、合理否認、本機加密處理 | 最少 | GPLv3 | ✅ | ⭐⭐⭐⭐☆ (4.20) |
 
-## Maintenance & Deployment
-| Tool | Deployment Type | Maintenance Status | Last Tested | Maintenance Rating |
+## 維護與部署
+| 工具 | 部署類型 | 維護狀態 | 最近測試日期 | 維護評分 |
 |------|----------------|-------------------|-------------|-------------------|
-| [VeraCrypt](https://www.veracrypt.fr/en/Home.html) | A standalone software - Runs entirely locally (e.g., runs on computer and doesn’t depend on external server). | It is frequently updated with updates nearly every month. The development team is responsive and clearly looks at new contributions and approves if they are acceptable. Amount of funding not publicly known. Independent project without any major sponsors. VeraCrypt is actively involved in funding campaigns and other initiatives to support it. Users will see requests for donations on websites to help maintain the project. | 2025-04-22 | ⭐⭐⭐⭐⯪ (4.30) |
-| [Cryptomator](https://cryptomator.org/) | A standalone software - Runs entirely locally (e.g., runs on computer and doesn't depend on external server) | Updated weekly/monthly with very responsive development team. Funded by Skymatic GmbH (core development company) and user contributions through direct donations, GitHub Sponsors, and app store purchases. No major NGO or government funders. 390k+ downloads and daily users. | 2025-04-22 | ⭐⭐⭐⭐⯪ (4.60) |
+| [VeraCrypt](https://www.veracrypt.fr/en/Home.html) | 一款獨立軟體 - 完全在本機端運行（例如，在電腦上運行，不依賴外部伺服器）。 | 它經常更新，幾乎每個月都有更新。開發團隊反應迅速，並且會明確審查新的貢獻，如果可以接受就會批准。資金數額不公開。獨立專案，沒有任何主要贊助商。VeraCrypt 積極參與募款活動和其他支持它的倡議。使用者會在網站上看到捐款請求，以協助維護專案。 | 2025-04-22 | ⭐⭐⭐⭐⯪ (4.30) |
+| [Cryptomator](https://cryptomator.org/) | 一款獨立軟體 - 完全在本機端運行（例如，在電腦上運行，不依賴外部伺服器） | 每週/每月更新，開發團隊反應非常迅速。由 Skymatic GmbH（核心開發公司）和使用者透過直接捐款、GitHub 贊助商和應用程式商店購買提供資金。沒有主要的非政府組織或政府資助者。下載量超過 39 萬次，每日使用者眾多。 | 2025-04-22 | ⭐⭐⭐⭐⯪ (4.60) |

@@ -1,29 +1,29 @@
-# Tool Comparisons by Category
+# 按類別比較工具
 
-Our comparison pages help you make informed decisions by comparing tools within the same category. Each comparison includes:
+我們的比較頁面可協助您透過比較同一類別中的工具來做出明智的決定。每個比較都包括：
 
-- Feature comparison matrices
-- Security and privacy analysis
-- Performance benchmarks
-- Usability ratings
-- Deployment requirements
-- Cost comparisons
-- Maintenance status
+- 功能比較矩陣
+- 安全與隱私分析
+- 效能基準
+- 可用性評分
+- 部署要求
+- 成本比較
+- 維護狀態
 
-## Available Categories
+## 可用類別
 
-- [Browser](browser.md)
-- [File Transfer](file-transfer.md)
-- [Password Management](password-management.md)
-- [PasteBins](pastebins.md)
-- [Email Clients](email-clients.md)
-- [Encryption](encryption.md)
-- [Messaging](messaging.md)
-- [Language Tools](language-tools.md)
-- [Notebooks](notebooks.md)
-- [VPN Services](vpn-services.md)
-- [Data & Metadata Redaction](data-&-metadata-redaction.md)
-- [AI Chat](ai-chat.md)
-- [Office Suite](office-suite.md)
-- [Privacy Search Engine](privacy-search-engine.md)
-- [Ad-Tracker Blocking](ad-tracker-blocking.md)
+- [瀏覽器](browser.md)
+- [檔案傳輸](file-transfer.md)
+- [密碼管理](password-management.md)
+- [貼上箱](pastebins.md)
+- [電子郵件用戶端](email-clients.md)
+- [加密](encryption.md)
+- [即時通訊](messaging.md)
+- [語言工具](language-tools.md)
+- [筆記本](notebooks.md)
+- [VPN 服務](vpn-services.md)
+- [資料和元資料編輯](data-&-metadata-redaction.md)
+- [AI 聊天](ai-chat.md)
+- [辦公室套件](office-suite.md)
+- [隱私搜尋引擎](privacy-search-engine.md)
+- [廣告追蹤器攔截](ad-tracker-blocking.md)

@@ -1,56 +1,56 @@
-# Tor Browser
+# Tor 瀏覽器
 
-## Basic Information
-- **Tool Name**: Tor Browser
-- **Category**: Browser
-- **URL**: https://www.torproject.org/
-- **Description**: Tor Browser is a free, privacy-focused web browser that uses the Tor network to encrypt traffic and protect users' anonymity online.
-- **Status**: Active
+## 基本資訊
+- **工具名稱**：Tor 瀏覽器
+- **類別**：瀏覽器
+- **URL**：https://www.torproject.org/
+- **描述**：Tor 瀏覽器是一款免費、注重隱私的網頁瀏覽器，它使用 Tor 網路來加密流量並保護使用者的線上匿名性。
+- **狀態**：活躍
 
-## Core Features and Compatibility
-- **Core Features**: Anonymous browsing, Traffic encryption via Tor network, Access to .onion sites, Tracker blocking, Fingerprint resistance, No browsing history stored, HTTPS Everywhere integration, Script blocking (via NoScript), Multi-platform support (Windows, macOS, Linux), Censorship circumvention
-- **Operating Systems**: Windows, Linux, macOS, Android
-- **Offline Functionality**: ❌
-- **Mobile Support**: ⚠️
-- **Languages Supported**: 32 languages
-- **Technical Level**: Intermediate
+## 核心功能與相容性
+- **核心功能**：匿名瀏覽、透過 Tor 網路加密流量、存取 .onion 網站、追蹤器攔截、指紋抵抗、不儲存瀏覽歷史記錄、HTTPS Everywhere 整合、指令碼攔截（透過 NoScript）、多平台支援（Windows、macOS、Linux）、規避審查
+- **作業系統**：Windows、Linux、macOS、Android
+- **離線功能**：❌
+- **行動裝置支援**：⚠️
+- **支援語言**：32 種語言
+- **技術層級**：中級
 
-## Security and Privacy
-- **Security Features**: Multi-layer Encryption, MITM Protection, NoScript, IP/DNS Leak Prevention, Traffic Obfuscation, Circuit Switching, Device Fingerprinting Resistance, Tracker and Cookie Isolation, Secure Defaults, Software Sandboxing
-- **Data Collection Level**: Minimal
-- **Security and Privacy Rating**: ⭐⭐⭐⭐⯪ (4.60)
+## 安全與隱私
+- **安全功能**：多層加密、MITM 保護、NoScript、IP/DNS 洩漏預防、流量混淆、電路切換、裝置指紋抵抗、追蹤器和 Cookie 隔離、安全預設值、軟體沙箱
+- **資料收集層級**：最少
+- **安全與隱私評分**：⭐⭐⭐⭐⯪ (4.60)
 
-## Deployment and Technical Details
-- **Deployment Architecture**: A service with a local client that’s hosted by a third party - You install a client on your device, but it connects to and depends on a remote server (Tor Browser is a software that runs locally on a computer but connects to the Tor network to surf the web).
-- **License**: Mozilla Public License
-- **Cost**: Fully Free
+## 部署與技術細節
+- **部署架構**：一款帶有本機客戶端的服務，由第三方託管 - 您在您的裝置上安裝一個客戶端，但它會連接並依賴遠端伺服器（Tor 瀏覽器是在本機端電腦上運行的軟體，但會連接到 Tor 網路來瀏覽網頁）。
+- **授權**：Mozilla 公共授權
+- **費用**：完全免費
 
-## Maintenance and Support
-- **Maintenance Status**: Frequent updates ~ every month there is an update. Status page that shows the current status of various sites of the TorProject, includes an incident history. Around $7 million in disclosed funding. Around 28.5% of the revenue was derived from individual donors, reflecting a growing base of grassroots support. Sponsorships: Open Technology Fund, Sida (Swedish International Development Cooperation Agency), Craig Newmark Philanthropies, Ford Foundation, Fastly (provides in-kind support for hosting Tor update
-- **Community Support**: ✅
-- **Maintenance and Sustainability Rating**: ⭐⭐⭐⭐⭐ (5.00)
+## 維護與支援
+- **維護狀態**：頻繁更新 ~ 每月都有更新。狀態頁面顯示 TorProject 各個網站的目前狀態，包括事件歷史記錄。已揭露的資金約為 700 萬美元。約 28.5% 的收入來自個人捐助者，反映了草根支持基礎的日益壯大。贊助商：開放技術基金、瑞典國際開發合作署（Sida）、Craig Newmark 慈善基金會、福特基金會、Fastly（為託管 Tor 更新提供實物支援
+- **社群支援**：✅
+- **維護與永續性評分**：⭐⭐⭐⭐⭐ (5.00)
 
-## Performance and Ratings
-- **Operational Functionality**: ⭐⭐⭐⭐⭐ (5.00)
-- **Usability**: ⭐⭐⭐⭐⯪ (4.30)
-- **Effectiveness and Reliability**: ⭐⭐⭐⭐☆ (4.00)
-- **Overall Rating**: ⭐⭐⭐⭐⯪ (4.51)
+## 效能與評分
+- **操作功能**：⭐⭐⭐⭐⭐ (5.00)
+- **可用性**：⭐⭐⭐⭐⯪ (4.30)
+- **有效性與可靠性**：⭐⭐⭐⭐☆ (4.00)
+- **整體評分**：⭐⭐⭐⭐⯪ (4.51)
 
-## Documentation & Testing
-- **Full Documentation**: [Tor Browser Documentation](https://github.com/user-attachments/files/20004030/Tor.Analysis.pdf)
-- **Version Tested**: 14.5a6
-- **Date Tested**: 2025-04-02
-- **Testing Environment**: Dell XPS 15, Windows
+## 文件與測試
+- **完整文件**：[Tor 瀏覽器文件](https://github.com/user-attachments/files/20004030/Tor.Analysis.pdf)
+- **測試版本**：14.5a6
+- **測試日期**：2025-04-02
+- **測試環境**：Dell XPS 15，Windows
 
-## Additional Information
-- **Limitations and Vulnerabilities**: According to 2024 3rd party audit ‘documentation could be improved to clarify the commitment to user privacy and avoid any potential data leaks’ & ‘A formal code review process ought to be implemented, focusing on privacy implications for all changes. This process should include peer reviews, automated privacy checks, and regular audits to ensure privacy considerations are consistently addressed during development.’
-Websites can limit down their search results if they can determine that you have a different screen resolution than other users. For this reason, running Tor in full screen mode is not advised nor is installing any browser extensions.
-Although Tor exclusively secures communication within the Tor Browser, many users mistakenly think it encrypts all of their data. Tor does not cover any other apps, like Zoom or Spotify.
-Tor helps protect your privacy online, but it can't protect you if your device is already infected — like if someone installed a keylogger or screen recording malware on your computer.
-Do not log into personal accounts (Gmail, Facebook, Instagram, etc.) or download documents while using Tor as it breaks anonymity.
-- **Additional Notes**: _No response_
+## 其他資訊
+- **限制與漏洞**：根據 2024 年第三方稽核，「文件可以改進以闡明對使用者隱私的承諾並避免任何潛在的資料洩漏」和「應實施正式的程式碼審查流程，重點關注所有變更的隱私影響。此流程應包括同儕審查、自動化隱私檢查和定期稽核，以確保在開發過程中始終考慮到隱私問題。」
+網站可以限制其搜尋結果，如果它們可以確定您的螢幕解析度與其他使用者不同。因此，不建議以全螢幕模式執行 Tor，也不建議安裝任何瀏覽器擴充功能。
+儘管 Tor 專門保護 Tor 瀏覽器內的通訊，但許多使用者錯誤地認為它會加密所有資料。Tor 不涵蓋任何其他應用程式，例如 Zoom 或 Spotify。
+Tor 有助於保護您的線上隱私，但如果您的裝置已被感染（例如，有人在您的電腦上安裝了鍵盤記錄器或螢幕錄製惡意軟體），它就無法保護您。
+在使用 Tor 時，請勿登入個人帳戶（Gmail、Facebook、Instagram 等）或下載文件，因為這會破壞匿名性。
+- **其他說明**：無回應
 
-## Submission Information
-- **Submitted By**: shawnp221
-- **Submission Date**: 2025-05-02
-- **Last Updated**: 2025-05-02
+## 提交資訊
+- **提交者**：shawnp221
+- **提交日期**：2025-05-02
+- **最後更新**：2025-05-02

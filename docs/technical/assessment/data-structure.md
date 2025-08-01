@@ -1,65 +1,65 @@
-# Data Structure Documentation
+# 資料結構文件
 
-This document outlines the data structure used for tool submissions and evaluations in our repository.
+本文件概述了我們儲存庫中用於工具提交和評估的資料結構。
 
-## Overview
+## 總覽
 
-Tools are stored in a JSON array where each tool is represented by an object containing various fields that describe its features, capabilities, and evaluation results.
+工具儲存在一個 JSON 陣列中，其中每個工具都由一個物件表示，該物件包含描述其功能、能力和評估結果的各種欄位。
 
-## Field Descriptions
+## 欄位說明
 
-### Metadata
-- `id` (string): Unique identifier for the tool
-- `date_submitted` (integer): Unix timestamp of initial submission
-- `date_updated` (integer): Unix timestamp of last update
-- `submitted_by` (string): GitHub username of the submitter
+### 元資料
+- `id` (字串)：工具的唯一識別碼
+- `date_submitted` (整數)：初始提交的 Unix 時間戳
+- `date_updated` (整數)：上次更新的 Unix 時間戳
+- `submitted_by` (字串)：提交者的 GitHub 使用者名稱
 
-### Basic Information
-- `tool-name` (string): Name of the tool
-- `tool-url` (string): Official website or repository URL
-- `category` (string): Tool category (e.g., Browser, Password Management)
-- `description` (string): Brief description of the tool's purpose
-- `status` (string): Current status (Active, Inactive, Experimental)
+### 基本資訊
+- `tool-name` (字串)：工具名稱
+- `tool-url` (字串)：官方網站或儲存庫 URL
+- `category` (字串)：工具類別（例如，瀏覽器、密碼管理）
+- `description` (字串)：工具用途的簡要說明
+- `status` (字串)：目前狀態（活躍、不活躍、實驗性）
 
-### Core Features & Compatibility
-- `core-features` (string): Comma-separated list of main features
-- `os-compatibility` (string): Supported operating systems
-- `offline-functionality` (string): "Yes", "No", or "Partially"
-- `mobile-friendly` (string): "Yes", "No", or "Partially"
-- `languages-supported` (string): Supported languages
-- `technical-level` (string): Required technical expertise (Beginner, Intermediate, Advanced)
+### 核心功能與相容性
+- `core-features` (字串)：以逗號分隔的主要功能清單
+- `os-compatibility` (字串)：支援的作業系統
+- `offline-functionality` (字串)：「是」、「否」或「部分」
+- `mobile-friendly` (字串)：「是」、「否」或「部分」
+- `languages-supported` (字串)：支援的語言
+- `technical-level` (字串)：所需的技術專業知識（初學者、中級、進階）
 
-### Security & Privacy
-- `security-privacy-features` (string): Key security and privacy features
-- `data-collection-level` (string): "None", "Minimal", or "Extensive"
-- `security-privacy-strength-rating` (string): Rating from 1-5
+### 安全與隱私
+- `security-privacy-features` (字串)：主要安全和隱私功能
+- `data-collection-level` (字串)：「無」、「最少」或「廣泛」
+- `security-privacy-strength-rating` (字串)：1-5 分的評分
 
-### Deployment & Technical
-- `deployment-architecture` (string): How the tool is deployed
-- `license` (string): License type (SPDX identifier preferred)
-- `cost` (string): "Fully Free", "Free Core", "Subscription Model", "One-time Purchase"
+### 部署與技術
+- `deployment-architecture` (字串)：工具的部署方式
+- `license` (字串)：授權類型（建議使用 SPDX 識別碼）
+- `cost` (字串)：「完全免費」、「免費核心」、「訂閱模式」、「一次性購買」
 
-### Maintenance & Support
-- `maintenance-sustainability` (string): Description of maintenance status and funding
-- `community-support` (string): "Yes", "No", or "Limited"
-- `maintenance-sustainability-rating` (string): Rating from 1-5
+### 維護與支援
+- `maintenance-sustainability` (字串)：維護狀態和資金的說明
+- `community-support` (字串)：「是」、「否」或「有限」
+- `maintenance-sustainability-rating` (字串)：1-5 分的評分
 
-### Performance & Ratings
-- `operational-functionality-rating` (string): Rating from 1-5
-- `usability-rating` (string): Rating from 1-5
-- `effectiveness-reliability-rating` (string): Rating from 1-5
-- `overall-rating` (string): Weighted average of all ratings
+### 效能與評分
+- `operational-functionality-rating` (字串)：1-5 分的評分
+- `usability-rating` (字串)：1-5 分的評分
+- `effectiveness-reliability-rating` (字串)：1-5 分的評分
+- `overall-rating` (字串)：所有評分的加權平均值
 
-### Documentation & Testing
-- `full-documentation` (string): URL to complete documentation
-- `version-tested` (string): Version number tested
-- `date-tested` (string): Date of testing (YYYY-MM-DD)
-- `testing-environment` (string): Description of testing environment
+### 文件與測試
+- `full-documentation` (字串)：完整文件的 URL
+- `version-tested` (字串)：測試的版本號碼
+- `date-tested` (字串)：測試日期（YYYY-MM-DD）
+- `testing-environment` (字串)：測試環境的說明
 
-### Additional Information
-- `limitations-vulnerabilities` (string): Known limitations or security concerns
+### 其他資訊
+- `limitations-vulnerabilities` (字串)：已知的限制或安全問題
 
-## Example JSON
+## 範例 JSON
 
 ```json
 {
@@ -99,10 +99,10 @@ Tools are stored in a JSON array where each tool is represented by an object con
 }
 ```
 
-## Notes
+## 說明
 
-1. All ratings are on a scale of 1-5, with higher numbers being better
-2. Dates should be in YYYY-MM-DD format
-3. URLs should include the protocol (https://)
-4. The overall rating is calculated as a weighted average of individual ratings
-5. All fields are required unless explicitly marked as optional
+1. 所有評分均為 1-5 分，數字越高越好
+2. 日期應為 YYYY-MM-DD 格式
+3. URL 應包含協定 (https://)
+4. 整體評分是個別評分的加權平均值
+5. 除非明確標示為可選，否則所有欄位都是必填的

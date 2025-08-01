@@ -1,22 +1,22 @@
-# Password Management Tools Comparison
-## Overview
-Quick comparison of key features and ratings:
+# 密碼管理工具比較
+## 總覽
+主要功能和評分的快速比較：
 
-| Tool | Overall Rating | Cost | Technical Level | Key Features |
+| 工具 | 整體評分 | 費用 | 技術層級 | 主要功能 |
 |------|----------------|------|-----------------|--------------|
-| [Bitwarden](https://bitwarden.com/) | ⭐⭐⭐⭐⯪ (4.69) | Free Core | Beginner | Password Storage, Password Generator, End-to-End Encryption |
+| [Bitwarden](https://bitwarden.com/) | ⭐⭐⭐⭐⯪ (4.69) | 免費核心 | 初學者 | 密碼儲存、密碼產生器、端對端加密 |
 
-## Platform Support
-| Tool | Operating Systems | Mobile Support | Offline Use | Languages | Usability Rating |
+## 平台支援
+| 工具 | 作業系統 | 行動裝置支援 | 離線使用 | 語言 | 可用性評分 |
 |------|------------------|----------------|--------------|-----------|------------------|
-| [Bitwarden](https://bitwarden.com/) | Windows, Linux, macOS, iOS, Android | ✅ | ⚠️ | 56 languages available | ⭐⭐⭐⭐⯪ (4.30) |
+| [Bitwarden](https://bitwarden.com/) | Windows、Linux、macOS、iOS、Android | ✅ | ⚠️ | 提供 56 種語言 | ⭐⭐⭐⭐⯪ (4.30) |
 
-## Security & Privacy
-| Tool | Security Features | Data Collection | License | Community Support | Security Rating |
+## 安全與隱私
+| 工具 | 安全功能 | 資料收集 | 授權 | 社群支援 | 安全評分 |
 |------|-------------------|-----------------|----------|------------------|----------------|
-| [Bitwarden](https://bitwarden.com/) | End-to-End Encryption, Zero-Knowledge Architecture, Two-Factor Authentication (2FA), Biometric Unlock, Encrypted Vault Sharing, Self-Hosted Option, Password Breach Monitoring, Role-Based Access Control, Open-Source Codebase, End-to-End Encrypted Data Export | Minimal | GPL-3.0 | ✅ | ⭐⭐⭐⭐⯪ (4.80) |
+| [Bitwarden](https://bitwarden.com/) | 端對端加密、零知識架構、雙因素驗證（2FA）、生物辨識解鎖、加密保險庫共用、自行託管選項、密碼外洩監控、基於角色的存取控制、開源程式碼庫、端對端加密資料匯出 | 最少 | GPL-3.0 | ✅ | ⭐⭐⭐⭐⯪ (4.80) |
 
-## Maintenance & Deployment
-| Tool | Deployment Type | Maintenance Status | Last Tested | Maintenance Rating |
+## 維護與部署
+| 工具 | 部署類型 | 維護狀態 | 最近測試日期 | 維護評分 |
 |------|----------------|-------------------|-------------|-------------------|
-| [Bitwarden](https://bitwarden.com/) | A service that is hosted by a third party but can also be self-hosted. | Frequent updates ~ 2 every month. Development team is responsive and they address the issues request. Funding and Sponsorship. Bitwarden has funding from investors, numbers vary surrounding the amount of current investors. Raised $100M in a series C September 6th 2022. Software seems financially sustainable. | 2025-03-27 | ⭐⭐⭐⭐⯪ (4.70) |
+| [Bitwarden](https.bitwarden.com/) | 一款由第三方託管的服務，但也可以自行託管。 | 頻繁更新，約每月 2 次。開發團隊反應迅速，他們會處理問題請求。資金和贊助。Bitwarden 擁有投資者的資金，目前投資者的數量各不相同。在 2022 年 9 月 6 日的 C 輪融資中籌集了 1 億美元。軟體似乎在財務上是可持續的。 | 2025-03-27 | ⭐⭐⭐⭐⯪ (4.70) |

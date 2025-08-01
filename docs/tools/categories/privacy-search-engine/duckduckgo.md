@@ -1,52 +1,52 @@
 # DuckDuckGo
 
-## Basic Information
-- **Tool Name**: DuckDuckGo
-- **Category**: Privacy Search Engine
-- **URL**: https://duckduckgo.com/
-- **Description**: A privacy-focused search engine that doesn't track users, log personal data, or personalize search results based on prior activity, offering tracker blocking and anonymous browsing capabilities.
-- **Status**: Active
+## 基本資訊
+- **工具名稱**：DuckDuckGo
+- **類別**：隱私搜尋引擎
+- **URL**：https://duckduckgo.com/
+- **描述**：一個注重隱私的搜尋引擎，不會追蹤使用者、記錄個人資料或根據先前的活動個人化搜尋結果，提供追蹤器攔截和匿名瀏覽功能。
+- **狀態**：活躍
 
-## Core Features and Compatibility
-- **Core Features**: Private Search, HTTPS Upgrading, Third-Party Tracker Blocking, Cookie Protection (First and Third Party), CNAME Cloaking Protection, Fingerprinting Protection, Link Tracking Protection, Referrer Protection, Global Privacy Control, Cookie Pop-up Management, Unfiltered Search Results
-- **Operating Systems**: Windows, macOS, Android, iOS, Browser Extensions (Chrome, Edge, Firefox, Opera)
-- **Offline Functionality**: ❌
-- **Mobile Support**: ✅
-- **Languages Supported**: 70+ languages including Traditional Chinese, Simplified Chinese, Vietnamese, Japanese, Thai, Sinhala, Korean, Kurdish
-- **Technical Level**: Beginner
+## 核心功能與相容性
+- **核心功能**：私密搜尋、HTTPS 升級、第三方追蹤器攔截、Cookie 保護（第一方和第三方）、CNAME 偽裝保護、指紋保護、連結追蹤保護、參照位址保護、全球隱私控制、Cookie 彈出視窗管理、未過濾的搜尋結果
+- **作業系統**：Windows、macOS、Android、iOS、瀏覽器擴充功能（Chrome、Edge、Firefox、Opera）
+- **離線功能**：❌
+- **行動裝置支援**：✅
+- **支援語言**：70 多種語言，包括繁體中文、簡體中文、越南語、日語、泰語、僧伽羅語、韓語、庫德語
+- **技術層級**：初學者
 
-## Security and Privacy
-- **Security Features**: No IP Address Collection, No Search History Storage, HTTPS Upgrading, Third-Party Tracker Blocking, Fingerprinting Protection, Cookie Protection, Global Privacy Control (GPC), Open Source Code, No Personal Data Collection
-- **Data Collection Level**: Minimal
-- **Security and Privacy Rating**: ⭐⭐⭐⭐☆ (4.00)
+## 安全與隱私
+- **安全功能**：不收集 IP 位址、不儲存搜尋歷史記錄、HTTPS 升級、第三方追蹤器攔截、指紋保護、Cookie 保護、全球隱私控制（GPC）、開源程式碼、不收集個人資料
+- **資料收集層級**：最少
+- **安全與隱私評分**：⭐⭐⭐⭐☆ (4.00)
 
-## Deployment and Technical Details
-- **Deployment Architecture**: A service with a local client that's hosted by a third party - You install a client on your device, but it connects to and depends on a remote server
-- **License**: Apache-2.0
-- **Cost**: Free Core
+## 部署與技術細節
+- **部署架構**：一款帶有本機客戶端的服務，由第三方託管 - 您在您的裝置上安裝一個客戶端，但它會連接並依賴遠端伺服器
+- **授權**：Apache-2.0
+- **費用**：免費核心
 
-## Maintenance and Support
-- **Maintenance Status**: Last updated February 21, 2025. Development team is responsive with updates typically within hours. Privately held company funded through privacy-respecting search ads. Limited but active GitHub community.
-- **Community Support**: ⚠️
-- **Maintenance and Sustainability Rating**: ⭐⭐⭐⭐☆ (4.00)
+## 維護與支援
+- **維護狀態**：最近更新於 2025 年 2 月 21 日。開發團隊反應迅速，通常在數小時內提供更新。由注重隱私的搜尋廣告資助的私人公司。GitHub 社群有限但活躍。
+- **社群支援**：⚠️
+- **維護與永續性評分**：⭐⭐⭐⭐☆ (4.00)
 
-## Performance and Ratings
-- **Operational Functionality**: ⭐⭐⭐⭐☆ (4.00)
-- **Usability**: ⭐⭐⭐⭐⭐ (5.00)
-- **Effectiveness and Reliability**: ⭐⭐⭐⭐⯪ (4.50)
-- **Overall Rating**: ⭐⭐⭐⭐⯪ (4.35)
+## 效能與評分
+- **操作功能**：⭐⭐⭐⭐☆ (4.00)
+- **可用性**：⭐⭐⭐⭐⭐ (5.00)
+- **有效性與可靠性**：⭐⭐⭐⭐⯪ (4.50)
+- **整體評分**：⭐⭐⭐⭐⯪ (4.35)
 
-## Documentation & Testing
-- **Full Documentation**: [DuckDuckGo Documentation](https://github.com/user-attachments/files/20054469/duckduckgo.pdf)
-- **Version Tested**: 2025.4.7
-- **Date Tested**: 2025-04-17
-- **Testing Environment**: HP 11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz, Windows 64, Network: WiFi
+## 文件與測試
+- **完整文件**：[DuckDuckGo 文件](https://github.com/user-attachments/files/20054469/duckduckgo.pdf)
+- **測試版本**：2025.4.7
+- **測試日期**：2025-04-17
+- **測試環境**：HP 第 11 代 Intel(R) Core(TM) i7-11800H @ 2.30GHz，Windows 64，網路：WiFi
 
-## Additional Information
-- **Limitations and Vulnerabilities**: Past issues with Microsoft tracker exceptions, Universal Cross-site Scripting vulnerability identified, Protection stops on external websites exposing IP, Limited fingerprinting protection effectiveness, Android app local storage vulnerability, Blocked in China and potentially other high-censorship countries, Small open-source community with limited peer review
-- **Additional Notes**: Valuable for civil society organizations seeking unfiltered content without algorithmic bias. Performance metrics show efficiency (Browser Extension: 0.4% CPU, 64,712KB RAM; Browser: 13.4% CPU, 1,314MB RAM). Search performance compared to Google shows faster initial load (9.13s vs 24.66s) but longer total finish time (45.53s vs 24.66s). Not recommended for use in regions where blocked without additional circumvention tools.
+## 其他資訊
+- **限制與漏洞**：過去曾有 Microsoft 追蹤器例外問題、已識別出通用跨網站指令碼漏洞、在外部網站上停止保護會暴露 IP、指紋保護效果有限、Android 應用程式本機儲存漏洞、在中國和可能其他高審查制度國家/地區被封鎖、開源社群規模小，同儕審查有限
+- **其他說明**：對於尋求未經過濾內容且不受演算法偏見影響的公民社會組織很有價值。效能指標顯示效率（瀏覽器擴充功能：0.4% CPU，64,712KB RAM；瀏覽器：13.4% CPU，1,314MB RAM）。與 Google 的搜尋效能比較顯示，初始載入速度更快（9.13 秒 vs 24.66 秒），但總完成時間更長（45.53 秒 vs 24.66 秒）。不建議在被封鎖的地區使用，除非使用額外的規避工具。
 
-## Submission Information
-- **Submitted By**: adequatej
-- **Submission Date**: 2025-04-30
-- **Last Updated**: 2025-04-30
+## 提交資訊
+- **提交者**：adequatej
+- **提交日期**：2025-04-30
+- **最後更新**：2025-04-30
