@@ -1,0 +1,324 @@
+Testing & Evaluation Sheet
+
+LibreOffice
+1.​ Tool Overview
+Name:
+
+LibreOffice
+
+Category:
+
+OfficeSuite
+
+Purpose:
+
+An open source office suite designed for document creation, editing
+and collaboration
+
+Date Tested
+
+4/23/2025
+
+Status:
+
+Deployed
+​ Operational - Actively running/maintained
+​ In Testing - Currently being evaluated or piloted
+​ Inactive/Deprecated - No longer maintained or functional
+
+Deployment Architecture:
+
+​ A standalone software - Runs entirely locally (e.g., runs on
+computer and doesn’t depend on external server)
+
+​ A locally hosted service with separate server and client
+component - Run both backend/frontend yourself (e.g., backend
+could be on a local network, or self-hosted on cloud)
+​ A service with a local client that’s hosted by a third party - You
+install a client on your device, but it connects to and depends on a
+remote server (e.g., Signal: install app (client), but Signal’s servers
+handle message relaying, etc.)
+​ A service that is hosted by a third party but can also be self-hosted
+Version:
+
+25.2.2
+
+2.​ Installation & Setup
+OS Compatibility
+
+Desktop: Windows, Linux/GNU,Snap Package, MacOS,
+Mobile: Portable, Android, Online/Cloud,
+
+Installation Manual:
+
+Yes
+
+Installation Steps:
+
+1.​ Go to LibreOffice.org
+
+2.​ Go to the download section in the hamburger menu
+3.​ Click either “LibreOffice Stable” or “LibreOffice Fresh”
+4.​ Click “Download”
+5.​ In the Installation Wizard Window click “Modify” and then
+“Next”
+6.​ Click any of the features you wanted downloaded and then
+“Next”
+7.​ Click “Finish”
+●​ No special configurations or command-line installs are
+required for basic installation,
+●​ Terminal-based install options are available on Linux
+
+Mention if command-line
+setup or special
+configurations are needed
+Common Installation Issues
+& Fixes:
+
+No common issues documented
+
+User Documentation:
+
+Yes
+
+Required Technical
+Knowledge
+
+Beginner
+
+3.​ Testing & Evaluation
+Category
+Operational Functionality:
+
+1
+
+Details
+Functionality
+​ The tool is mostly non-functional with many broken
+features and bugs.
+​ Several broken features or bugs
+​ Minor bugs or issues
+​ Mostly functional with few bugs or no bugs
+​ Fully functional with no bugs
+Internet Dependence:
+●​ Software is able to function completely offline
+●​ Will also be able to function on 2G & 3G networks
+Localization & Language Support
+●​ 55 languages available
+○​ Simplified & Traditional Chinese, Japanese,
+Tibetan, Vietnamese, Korean,
+●​ They have a active community working to increase
+the localization 1
+Mobile Accessibility
+
+https://wiki.documentfoundation.org/Language
+
+Score
+4.0
+
+●​ Android: LibreOffice Viewer (limited editing)
+●​ iOS: Not officially supported
+●​ Web version: Collabora Online (requires server setup
+or third-party provider)
+
+2
+
+Usability for Non-Technical
+Users
+
+Ease of Installation & Deployment
+●​ Software is easy to download
+●​ Installing takes a couple of steps however there is
+documentation provided by LibreOffice2
+●​ LibreOffice does not document when documentation
+was last updated
+●​ It took ~ 10 minutes to download, the file was
+348MB
+User Onboarding Experience
+●​ Yes, there is quick pop ups about tooltips
+Technical Experience Level Required
+●​ If a user can use Microsoft Suite then users will be
+able to transition to this software
+●​ Interface is menu driven rather than command driven
+
+4.3
+
+Security & Privacy
+Strength
+
+Encryption Standards
+●​ File level encryption is AES 256 is available but
+would have to download as an extension
+●​ Can password protect document
+●​ Can use a GSB key
+Known Strength resilience
+●​ LibreOffice is not being blocked by the Great
+Firewall
+●​ No it does not have any circumvention software
+●​ No available 3rd party audits
+Comparison with Known Standards
+●​ No known comparisons
+Data Minimization
+●​ Does not collect user data during offline use
+●​ Usage may be collected in online/cloud variants
+(opt-in)
+●​ When using their website it collects user data.
+○​ Note: Does not describe any form of
+encryption or protection matters to protect
+user data
+Privacy Policy Accessibility and Clarity
+
+3.2
+
+https://www.libreoffice.org/get-help/install-howto/
+
+●​ Their privacy policy is easy to find, as it is found at
+the bottom of the homepage
+○​ Types of Data Collected: Information such as
+IP addresses, browser details, email
+addresses, and crash reports are collected to
+enhance user experience and improve
+software quality.
+●​ The language in the privacy policy is has some
+technical jargon making it more difficult to
+understand
+○​ Note: This is a translation of their original
+document in German
+Maintenance/Sustainability
+
+Community support
+●​ Yes, they have multiple ways to look for answers
+including FAQ page, forums, wiki, and a live chat
+feature
+Development active status
+●​ It is updated at least once a month
+●​ The development team is active and responsive but
+can vary depending on the complexity of the
+contribution
+Funding and Sponsorship
+●​ The software is a non-profit organization
+●​ According to their 2023 financial report their seem to
+be financially stable
+
+4.7
+
+Performance /
+Effectiveness & Reliability
+
+Testing Environment Setup:
+●​ Device: HP 11th Gen Intel(R) Core(TM) i7-11800H
+@ 2.30GHz
+●​ OS: Windows 64
+●​ Network: Wifi
+User Experience Observations
+●​ There is a slight lag when starting up the software
+●​ During normal use, not lags or delays noticed
+Speed & Responsiveness:
+●​ Only during startup is there a slight lag
+●​ The average start up time was 0.012 seconds
+Resource Usage:
+●​ Idle:
+○​ CPU: 0.1%
+○​ Memory: 554.7 MB
+●​ Active:
+○​ CPU: 4.5%
+○​ Memory: 640.2 MB
+
+4.0
+
+Network Performance:
+●​ Bandwidth: ~8.6 kB/sec
+Reliability
+●​ Not clearly available security 3rd party audits are
+●​ When running Open/Close Test summary ~40%
+uptime
+Deployment
+Considerations:
+
+Open Source & Transparency:
+●​ Yes, the code is open for verification
+Cloud vs. Local Deployment:
+●​ It can be run locally on your device
+Dependencies:
+●​ Does not require any dependencies to download
+●​ Dependencies are documented but only needed for
+modification
+Post-Deployment Maintenance
+●​ Tool is easy to maintain
+●​ Forking the Github is easy but contributing changes
+must go through the gerrit system
+Merge/Sustainability:
+●​ They are open to contributions but would follow the
+Gerrit workflow which is different than Github Pull
+requests
+●​ There is a formal way to submit changes through
+Gerrit
+
+4.​ Testing Scenarios
+●​ Basic
+Functionality
+
+●​ Opens JPEG Files, DOCX, XLSX, HTML
+●​ Basic text editing
+●​ Copying & Pasting
+
+●​ Security
+
+●​ Able to password protect
+○​ If password is incorrect does not allow access
+○​ Note: Visual glitch when loading up the document, but
+was able to load eventually
+●​ Able to encrypt with GPG keys
+○​ Note: If user is on Windows and has not made a
+private key then it requires the user to download a
+software to generate the key
+
+5.​ Insights & Recommendations
+Key Findings
+
+Strengths:
+
+●​ Free with no hidden costs
+●​ Works offline
+●​ Basic functions are intuitive if users have used Microsoft
+software
+Weaknesses:
+●​ UI still feels outdated compared to Microsoft
+●​ Some controls are not smooth
+●​ Some formats are not compatible including more advanced
+Microsoft Office features
+●​ No collaboration
+Suggested Improvements
+
+●​ Performance Optimization
+●​ Better Microsoft Office Compatibility
+●​ Collaboration
+
+Alternative Tools:
+
+●​ OnlyOffice
+
+License
+
+Mozilla Public License 2.0.
+Github: GPL-3.0 license
+
+Cost/Resource Implications
+
+Total Cost of Ownership:
+●​ Free to use
+○​ No hidden fees, no premium features
+●​ The tool is essay to maintain sith updates
+
+Why is this useful to civil
+societies in authoritarian
+environments?
+
+LibreOffice can operate entirely offline and does not rely on cloud
+based server or external servers which provides a significant security
+advantage, particularly in high-risk environments where data privacy
+and control are critical.
+It is also not actively being blocked by China’s Great Firewall making
+it a valuable tool as it allows for secure document creation.
+
+

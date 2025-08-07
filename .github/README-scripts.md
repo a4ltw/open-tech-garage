@@ -1,164 +1,164 @@
-# 了解儲存庫自動化
+# Understanding Repository Automation
 
-## 目錄
-1. [總覽](#總覽)
-2. [GitHub 問題範本](#github-問題範本)
-3. [工具提交流程](#工具提交流程)
-   - [初始提交](#1-初始提交)
-   - [審查流程](#2-審查流程)
-   - [自動化](#3-自動化)
-4. [GitHub Action 詳細資料](#github-action-詳細資料)
-   - [工作流程步驟](#工作流程步驟)
-   - [指令碼](#指令碼)
-5. [錯誤處理](#錯誤處理)
-6. [貢獻指令碼](#貢獻指令碼)
-   - [在本機測試](#在本機測試)
-7. [需要協助嗎？](#需要協助嗎)
+## Table of Contents
+1. [Overview](#overview)
+2. [GitHub Issue Templates](#github-issue-templates)
+3. [Tool Submission Workflow](#tool-submission-workflow)
+   - [Initial Submission](#1-initial-submission)
+   - [Review Process](#2-review-process)
+   - [Automation](#3-automation)
+4. [GitHub Action Details](#github-action-details)
+   - [Workflow Steps](#workflow-steps)
+   - [Scripts](#scripts)
+5. [Error Handling](#error-handling)
+6. [Contributing to Scripts](#contributing-to-scripts)
+   - [Testing Locally](#testing-locally)
+7. [Need Help?](#need-help)
 
-## 總覽
+## Overview
 
-本儲存庫使用 GitHub 問題和動作來自動化工具提交、審查和整合流程。自動化有助於維持一致性並減少手動工作，同時確保品質標準。
+This repository uses GitHub Issues and Actions to automate the tool submission, review, and integration process. The automation helps maintain consistency and reduces manual work while ensuring quality standards.
 
-## GitHub 問題範本
+## GitHub Issue Templates
 
-我們在 `.github/ISSUE_TEMPLATE/` 中使用兩個標準化的問題範本：
+We use two standardized issue templates in `.github/ISSUE_TEMPLATE/`:
 
-| 範本 | 檔案名稱 | 用途 | 初始標籤 |
+| Template | Filename | Purpose | Initial Labels |
 |----------|----------|---------|----------------|
-| 工具提交 | `tool_submission.yml` | 提交經過完整測試且附有完整評估的工具 | `tool-submission`, `needs-review` |
-| 工具建議 | `tool_suggestion.yml` | 建議未來評估的工具 | `tool-suggestion`, `needs-review` |
+| Tool Submission | `tool_submission.yml` | Submit a fully tested tool with complete assessment | `tool-submission`, `needs-review` |
+| Tool Suggestion | `tool_suggestion.yml` | Suggest a tool for future evaluation | `tool-suggestion`, `needs-review` |
 
-### 範本欄位
+### Template Fields
 
-#### 工具提交範本
-- 基本資訊（名稱、URL、類別、描述、狀態）
-- 核心功能與相容性（功能、作業系統支援、離線功能、行動裝置支援）
-- 安全與隱私（功能、資料收集、評分）
-- 部署與技術（架構、授權、成本）
-- 維護與支援（永續性、社群支援、評分）
-- 效能與評分（操作、可用性、可靠性、整體）
-- 文件與測試（完整文件、測試版本、測試環境）
-- 其他資訊（限制、注意事項）
+#### Tool Submission Template
+- Basic Information (name, URL, category, description, status)
+- Core Features & Compatibility (features, OS support, offline functionality, mobile support)
+- Security & Privacy (features, data collection, ratings)
+- Deployment & Technical (architecture, license, cost)
+- Maintenance & Support (sustainability, community support, ratings)
+- Performance & Ratings (operational, usability, reliability, overall)
+- Documentation & Testing (full documentation, version tested, test environment)
+- Additional Information (limitations, notes)
 
-#### 工具建議範本
-- 基本資訊（名稱、URL、類別、描述）
-- 價值主張（為何有價值、類似工具）
-- 已知限制
-- 文件連結
-- 測試意願
+#### Tool Suggestion Template
+- Basic Information (name, URL, category, description)
+- Value Proposition (why valuable, similar tools)
+- Known Limitations
+- Documentation Links
+- Interest in Testing
 
-## 工具提交流程
+## Tool Submission Workflow
 
-### 1. 初始提交
-當使用者提交新工具時：
-- 使用者選擇適當的範本（提交或建議）
-- 填寫全面的評估資料（適用於提交）
-- 問題會根據範本類型自動標記
-- 系統會執行初始驗證檢查
+### 1. Initial Submission
+When a user submits a new tool:
+- User chooses appropriate template (Submission or Suggestion)
+- Fills out comprehensive assessment data (for Submissions)
+- Issue is automatically labeled based on template type
+- System performs initial validation checks
 
-### 2. 審查流程
-在審查階段：
-- 維護人員審查提交的完整性
-- 收集社群回饋
-- 驗證工具評估
-- 可能會要求提供其他資訊
-- 核准後，會新增 `approved` 標籤
+### 2. Review Process
+During the review phase:
+- Maintainers review submission completeness
+- Community feedback is gathered
+- Tool assessment is verified
+- Additional information may be requested
+- Upon approval, `approved` label is added
 
-### 3. 自動化
-當提交獲得核准時：
-1. GitHub Action 工作流程會在 `approved` 標籤上觸發
-2. 擷取並驗證工具資料
-3. 自動產生文件：
-   - 工具詳細資料頁面
-   - 類別比較更新
-   - README 更新
-4. 變更會提交至儲存庫
-5. 問題會自動關閉
+### 3. Automation
+When a submission is approved:
+1. GitHub Action workflow triggers on `approved` label
+2. Tool data is extracted and validated
+3. Documentation is automatically generated:
+   - Tool details page
+   - Category comparison updates
+   - README updates
+4. Changes are committed to the repository
+5. Issue is automatically closed
 
-## GitHub Action 詳細資料
+## GitHub Action Details
 
-### 工作流程步驟
+### Workflow Steps
 
-1. **資料處理** (`process_tool_submission.py`)
-   - 驗證提交資料
-   - 處理工具資訊
-   - 更新工具資料庫
-   - 處理元資料（時間戳、ID）
+1. **Data Processing** (`process_tool_submission.py`)
+   - Validates submission data
+   - Processes tool information
+   - Updates tools database
+   - Handles metadata (timestamps, IDs)
 
-2. **文件產生** (`update_readme.py`)
-   - 建立個別工具頁面
-   - 更新主要工具清單
-   - 產生比較表
-   - 更新 README
+2. **Documentation Generation** (`update_readme.py`)
+   - Creates individual tool pages
+   - Updates main tools list
+   - Generates comparison tables
+   - Updates README
 
-3. **類別比較** (`comparison.py`)
-   - 建立特定類別的比較
-   - 產生比較矩陣
-   - 更新比較索引
+3. **Category Comparisons** (`comparison.py`)
+   - Creates category-specific comparisons
+   - Generates comparison matrices
+   - Updates comparison index
 
-### 指令碼
+### Scripts
 
-自動化使用三個主要的 Python 指令碼：
+The automation uses three main Python scripts:
 
 1. **`process_tool_submission.py`**
-   - 處理問題表單資料
-   - 驗證必要欄位
-   - 更新工具資料庫
-   - 處理工具元資料
+   - Processes issue form data
+   - Validates required fields
+   - Updates tools database
+   - Handles tool metadata
 
 2. **`update_readme.py`**
-   - 產生工具文件
-   - 更新主要 README
-   - 建立工具詳細資料頁面
-   - 維護文件結構
+   - Generates tool documentation
+   - Updates main README
+   - Creates tool detail pages
+   - Maintains documentation structure
 
 3. **`comparison.py`**
-   - 產生類別比較
-   - 建立比較矩陣
-   - 格式化評分和指標
-   - 更新比較頁面
+   - Generates category comparisons
+   - Creates comparison matrices
+   - Formats ratings and metrics
+   - Updates comparison pages
 
-## 錯誤處理
+## Error Handling
 
-如果自動化期間發生錯誤：
-1. 工作流程執行停止
-2. 錯誤詳細資料會以問題註解的形式發布
-3. 問題會保持開啟狀態，並帶有 `error` 標籤
-4. 不會提交部分變更
-5. 維護人員會收到通知
+If errors occur during automation:
+1. Workflow execution stops
+2. Error details are posted as issue comment
+3. Issue remains open with `error` label
+4. No partial changes are committed
+5. Maintainers are notified
 
-## 貢獻指令碼
+## Contributing to Scripts
 
-若要改善自動化：
-1. 分支儲存庫
-2. 進行變更
-3. 使用本機測試流程徹底測試
-4. 提交包含您改善內容的 PR
+To improve the automation:
+1. Fork the repository
+2. Make your changes
+3. Test thoroughly using the local testing process
+4. Submit a PR with your improvements
 
-### 在本機測試
+### Testing Locally
 
-在本機測試自動化指令碼：
+Test the automation scripts locally:
 ```bash
-# 設定測試環境
+# Set up test environment
 python -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
 
-# 測試工具處理
+# Test tool processing
 python .github/scripts/process_tool_submission.py --test
 
-# 測試 README 更新
+# Test README update
 python .github/scripts/update_readme.py --test
 
-# 測試比較產生
+# Test comparison generation
 python .github/scripts/comparison.py --test
 ```
 
-## 需要協助嗎？
+## Need Help?
 
-如果您遇到問題：
-1. 檢查 Action 工作流程記錄
-2. 檢閱問題註解中的錯誤訊息
-3. 檢查現有問題是否有類似問題
-4. 建立一個帶有 `automation-help` 標籤的新問題
-5. 聯絡儲存庫維護人員
+If you encounter issues:
+1. Check the Action workflow logs
+2. Review error messages in issue comments
+3. Check existing issues for similar problems
+4. Create a new issue with `automation-help` label
+5. Contact repository maintainers

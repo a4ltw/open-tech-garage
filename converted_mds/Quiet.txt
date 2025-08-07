@@ -1,0 +1,311 @@
+Note:
+⚠ Quiet is in beta and shouldn't be used for activities requiring security.
+
+Testing & Evaluation Sheet
+
+Quiet
+1.​ Tool Overview
+Name:
+
+Quiet
+
+Category:
+
+Messaging
+
+Purpose:
+
+It is a secure messaging platform
+
+Date Tested
+
+4/23/2025
+
+Status:
+
+Deployed
+​ Operational - Actively running/maintained
+​ In Testing - Currently being evaluated or piloted
+​ Inactive/Deprecated - No longer maintained or functional
+
+Deployment Architecture:
+
+​ A standalone software - Runs entirely locally (e.g., runs on
+computer and doesn’t depend on external server)
+
+​ A locally hosted service with separate server and client
+component - Run both backend/frontend yourself (e.g., backend
+could be on a local network, or self-hosted on cloud)
+​ A service with a local client that’s hosted by a third party - You
+install a client on your device, but it connects to and depends on a
+remote server (e.g., Signal: install app (client), but Signal’s
+servers handle message relaying, etc.)
+​ A service that is hosted by a third party but can also be self-hosted
+Version:
+
+4.1.2
+
+2.​ Installation & Setup
+OS Compatibility
+
+Desktop: MacOS, Windows, Linux
+Mobile: Only Using TestFlight [GooglePlay, App Store, Android APK]
+
+Installation Manual:
+
+No
+
+Installation Steps:
+
+1.​ Go to their website
+2.​ Scroll down to the Downloads section
+
+3.​ Click on respective OS you are using
+4.​ Follow the installation pop-ups
+Common Installation Issues
+& Fixes:
+
+List common errors users might face and how to troubleshoot them
+
+User Documentation:
+
+Yes
+
+Required Technical
+Knowledge
+
+Beginner
+
+Mention if command-line
+setup or special
+configurations are needed
+
+None
+
+3.​ Testing & Evaluation
+Category
+
+Details
+
+Score
+
+Operational Functionality:
+
+Functionality.
+​ The tool is mostly non-functional with many broken
+features and bugs.
+​ Several broken features or bugs
+​ Minor bugs or issues
+​ Mostly functional with few bugs or no bugs
+​ Fully functional with no bugs
+Internet Dependence:
+●​ Requires internet since it functions over Tor
+●​ Will function on 2G & 3G networks but may be
+slower
+Localization & Language Support
+●​ Only available in English
+●​ No active localization in Github
+Mobile Accessibility
+●​ They don’t have an app on the Apple app store,
+instead they have a Beta version on Test Flight
+
+1.7
+
+Usability for Non-Technical
+Users
+
+Ease of Installation & Deployment
+●​ Installation is quick and it is a click set up
+●​ FAQ page was last updated on November 17th 2023
+●​ Installation takes under 10 minutes, as the main time
+constraint is downloading if from their website
+User Onboarding Experience
+●​ In in app guidance is provided
+Technical Experience Level Required
+
+4.0
+
+●​ Yes, the app has a similar UI to slack or other
+messaging apps
+●​ The interface is menu driven
+
+1
+
+Security & Privacy
+Strength
+
+Encryption Standards
+●​ End-to-end encryption between member devices
+●​ Connected via Tor onion services
+Known Strength resilience
+●​ Since it uses Tor onion services it will make the users
+more anonymous thus harder to block and restricted
+○​ Note: Tor is blocked and not able to be used
+in certain regions and other circumvention
+techniques may be required
+●​ It uses Tor onion services to connect community
+members
+●​ No none weaknesses, however it is not 3rd party
+audited
+Comparison with Known Standards
+●​ It has not been 3rd party audited yet\
+●​ Security protocols rely on Tor
+Data Minimization
+●​ Does not collect metadata
+Privacy Policy Accessibility and Clarity
+●​ No Usage Data Collected except in the following:1
+○​ Update Checks (Mac, Windows, Linux)
+○​ Website Hosting
+○​ Error Logging (Alpha Builds)
+
+3.8
+
+Maintenance/Sustainability
+
+Community support
+●​ There is an issues tab and a discussion tab on the
+Github repository
+Development active status
+●​ Since the software is in Beta there are lots of new
+releases, every couple of days with bug fixes and new
+additions
+●​ There are lots of “open” issues, some from 2023
+○​ Note: This may simply be due to the software
+being in Beta
+Funding and Sponsorship
+●​ They group relies on donations
+
+3.7
+
+https://github.com/TryQuiet/quiet/wiki/Privacy-Policy
+
+Performance / Effectiveness
+& Reliability
+
+Testing Environment Setup:
+●​ Device: HP 11th Gen Intel(R) Core(TM) i7-11800H
+@ 2.30GHz
+●​ OS: Windows 64
+●​ Network: Wifi
+User Experience Observations
+●​ There are occasional lags
+●​ When uploading a file it won’t allow you to send the
+file right away. You have to click again in the text
+box before sending it
+Speed & Responsiveness:
+●​ During normal use there are noticeable lags
+Resource Usage:
+●​ CPU: 7.4%
+●​ Memory: 430MB
+Network Performance:
+●​ Bandwidth: ~200KB/s
+Reliability
+●​ No 3rd party audits available currently
+●​ No crashes during testing
+
+Deployment
+Considerations:
+
+Open Source & Transparency:
+●​ Yes, all code is available on Github
+Cloud vs. Local Deployment:
+●​ It is run locally on your computer
+Dependencies:
+●​ Does not require any dependencies to use software
+Post-Deployment Maintenance
+●​ The code is easy to maintain after deployment
+●​ The code is easy to modify using the Github forking method
+Merge/Sustainability:
+●​ The project is actively looking for people to help build the
+platform
+●​ 2The have a page dedicated to committing and adding to the
+project
+
+4.​ Testing Scenarios
+●​ Basic
+Functionality
+
+2
+
+●​ Able to send messages, emojis, upload documents
+●​ Able to make a new community and add new user to
+community via link
+●​ Able to export messages sent
+●​ Able to delete channels
+
+https://github.com/TryQuiet/quiet/?tab=readme-ov-file#contributing-to-quiet
+
+2.0
+
+●​
+●​
+●​
+●​
+●​
+
+Able to use desktop QR code to add members
+Able to use the drag and drop feature for files
+Unable to have other user view documents that were sent
+Unable to delete messages
+Unable to rename or move channels around within a
+community
+●​ Unable to leave community
+●​ Unable name a channel in another language
+●​
+
+●​ TestFlight
+(iPhone)
+
+●​ You can upload files but opening files is not currently
+supported
+●​ Able to type in multiple languages
+●​ Can leave community
+●​ Unable name a channel in another language
+●​ Deleted chanel yet chanel still showed up in the community tab
+but messages have been removed
+●​ Able to access new channel from QR code
+●​ Crashed while in a channel doing nothing
+
+5.​ Insights & Recommendations
+Key Findings
+
+Strengths:
+●​ It uses Tor to protect the user’s metadata
+●​ Doesn’t have servers that it uses making it more secure
+●​ No email or iphone number required
+Weaknesses:
+●​ Beta stage: Many bugs and unrefined features compared to
+other messaging platforms
+●​ No 3rd party Audits making it a concern for long term security
+reliability
+
+Suggested Improvements
+
+●​ Getting a 3rd party security audit
+●​ Adding in the missing features
+
+Alternative Tools:
+
+●​ Signal
+
+License
+
+GPL-3.0 license
+
+Cost/Resource Implications
+
+Total Cost of Ownership:
+●​ Quiet is completely free to use with no hidden costs
+●​ Potential maintenance cost, as the software is in beta bugs
+could arise and the user would need to troubleshoot
+
+Why is this useful to civil
+societies in authoritarian
+environments?
+
+●​ No centralized servers which limits the infrastructure that can
+be blocked and surveilled
+●​ The software functions using Tor onion services ensuring
+end-to-end encryption and increased anonymization
+
+

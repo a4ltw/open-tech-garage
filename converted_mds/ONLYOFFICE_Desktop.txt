@@ -1,0 +1,335 @@
+Testing & Evaluation Sheet
+
+ONLYOFFICE Desktop
+1.​ Tool Overview
+Name:
+
+ONLYOFFICE
+
+Category:
+
+Office Suite
+
+Purpose:
+
+An open source office suite designed for document creation, editing
+and collaboration. Includes Docs and DocSpace
+
+Date Tested
+
+4/17/2025
+
+Status:
+
+Deployed
+​ Operational - Actively running/maintained
+​ In Testing - Currently being evaluated or piloted
+​ Inactive/Deprecated - No longer maintained or functional
+
+Deployment Architecture:
+
+​ A standalone software - Runs entirely locally (e.g., runs on
+computer and doesn’t depend on external server)
+
+​ A locally hosted service with separate server and client
+component - Run both backend/frontend yourself (e.g., backend
+could be on a local network, or self-hosted on cloud)
+​ A service with a local client that’s hosted by a third party - You
+install a client on your device, but it connects to and depends on a
+remote server (e.g., Signal: install app (client), but Signal’s servers
+handle message relaying, etc.)
+​ A service that is hosted by a third party but can also be self-hosted
+Version:
+
+v8.3.0
+
+2.​ Installation & Setup
+●​ Desktop: Windows, macOS, Linux
+●​ Mobile: GooglePlay, iOS, AppGallery, Galaxy
+
+OS Compatibility
+
+Installation Manual:
+Installation Steps:
+
+Yes
+1.​ Navigate to OnlyOffice
+
+2.​ Click on “Desktop” or “Mobile” depending on what device you
+are on
+3.​ Scroll down a click on the respective download button for your
+device
+●​ No command-line or special configurations needed
+
+Mention if command-line
+setup or special
+configurations are needed
+Common Installation Issues
+& Fixes:
+
+N/A
+
+User Documentation:
+
+Yes
+
+Required Technical
+Knowledge
+
+None
+
+3.​ Testing & Evaluation
+Category
+Operational Functionality:
+
+Details
+Functionality
+●​ OnlyOffice Docs, which includes document editor,
+spreadsheet editor, presentation editor, PDF editor,
+form creator, works as described.
+○​ Able to create new documents, upload
+documents from other software.
+●​ DocSpace not able to test since it is behind a paywall
+​ The tool is mostly non-functional with many broken
+features and bugs.
+​ Several broken features or bugs
+​ Minor bugs or issues
+​ Mostly functional with few bugs or no bugs
+​ Fully functional with no bugs
+Internet Dependence:
+●​ Works offline and on 2G/3G networks
+Localization & Language Support
+●​ 42 languages currently available for interface. English
+and Chinese simplified & traditional are available
+●​ Yes, they have people actively working on the
+GitHub
+Mobile Accessibility
+
+Score
+4.7
+
+●​ They have dedicated mobile versions of the
+OnlyOfficeDocs
+●​ The mobile version is functional and works as
+intended
+Usability for Non-Technical
+Users
+
+Ease of Installation & Deployment
+●​ Note: There are multiple different ways to download
+OnlyOffice including Local,Cloud, Enterprise,
+Developer, and Community
+●​ Docs desktop app download is easy to install as it is a
+one-click download
+●​ OnlyOffice has a well maintained website including a
+forum page and a help center
+●​ Installation of Docs took <5 minutes since the file
+was 267,019KB
+
+4.7
+
+User Onboarding Experience
+●​ Website has an extensive Help Center 1
+Technical Experience Level Required
+●​ Non-technical users should be able to use the
+OnlyOffice Docs software as it is set up in a similar
+fashion to Microsoft Suite
+●​ Is the interface visual and menu-driven
+Security & Privacy
+Strength
+
+1
+
+Encryption Standards
+●​ GDPR & HIPAA compliant
+●​ Encrypt-then-MAC - perform AES-256-CBC +
+HMAC-SHA256 on the entire body of data within the
+ONLYOFFICE instance
+●​ End-to-end encryption
+●​ Document password protection
+●​ Two-factor Authentication
+●​ Single Sign-On
+Censorship resilience
+●​ ONLYOFFICE is available to be used in China
+●​ Software does not have built in circumvention
+software
+Vulnerability: Its Resilience against known threats
+●​ No known risks or weaknesses
+Comparison with Known Standards
+●​ ONLYOFFICE is GDPR & HIPAA compliant
+Data Minimization
+
+https://helpcenter.onlyoffice.com/
+
+3.6
+
+●​ Collects technical data including
+○​ IP address
+○​ Location (based on the IP address);
+○​ Operation System and Internet Browser data;
+○​ Hardware specifications (screen size, other
+specifications);
+○​ Other data. Please refer to "Third-party
+service providers" section of this Policy and
+the following link: to learn more.
+Privacy Policy Accessibility and Clarity
+●​ They have a clear privacy statement, but it is hard to
+find2
+
+2
+
+Maintenance/Sustainability
+
+Community support
+●​ The gitHub is active with lots of commits and issues
+being made on weekly
+●​ Their website forum is more active however this is a
+forum for all of their categories
+Development active status
+●​ It is frequently updated with the most recent desktop
+version update 3/20/2025
+●​ The gitHub development team is not super active
+with issues remaining open
+Funding and Sponsorship
+●​ Estimated annual revenue is 5M+
+●​ The company is a subscription based company with
+various pricing models
+●​ The software seems to be financially stable
+
+4.0
+
+Performance /
+Effectiveness & Reliability
+
+Testing Environment Setup:
+●​ Device: HP 11th Gen Intel(R) Core(TM) i7-11800H
+@ 2.30GHz
+●​ OS: Windows 64
+●​ Network: Wifi
+User Experience Observations
+●​ The tool feels smooth, with no lags
+Speed & Responsiveness:
+●​ Does it load & work efficiently?
+○​ Conduct speed tests to measure loading times
+and responsiveness (e.g., using ping,
+traceroute, lighthouse)
+
+4.5
+
+https://help.onlyoffice.co/products/files/doceditor.aspx?fileid=5048502&doc=SXhWMEVzSEYxNlVVaXJJ
+eUVtS0kyYk14YWdXTEFUQmRWL250NllHNUFGbz0_IjUwNDg1MDIi0
+
+●​ Are there any noticeable delays or lag during use?
+Resource Usage:
+●​ Idle:
+○​ CPU: <1%
+○​ Memory: 50.4 MB
+●​ Active
+○​ CPU: <1%
+○​ Memory: 50-60 MB
+Network Performance:
+●​ Takes < 1 second to open the file
+●​ Takes ~ 10 seconds to start up
+○​ Normal startup time
+Reliability
+●​ No publicly available 3rd party reviews, however
+peer reviews suggest the tool has strong security
+●​ No issues with software
+Deployment
+Considerations:
+
+Open Source & Transparency:
+●​ All of their code is available on GitHub
+Cloud vs. Local Deployment:
+●​ Software can be run locally
+Dependencies:
+●​ Does not require any dependencies unless you are editing the
+software
+●​ Are dependencies clearly documented?
+Post-Deployment Maintenance
+●​ Easy to maintain after deployment
+●​ Forking the project is decently easy to modify if they have
+some coding or web development knowledge
+Merge/Sustainability:
+●​ They are open to contributions with an active development
+community
+●​ Big fixes, UI tweaks and plugin improvements are relatively
+easy to submit changes to
+
+4.​ Testing Scenarios
+Functional Testing
+
+●​ Can create, open, edit and save documents
+●​ Upload documents not saved using OnlySuite
+
+Security Testing
+
+●​ Password Protect a document - Allows user to create a
+password and won’t allow access if password is incorrect
+
+Stress Testing
+
+●​ Copying and pasting large documents of text (200+ pages)
+●​ Opening multiple files
+●​ This caused the program to become slow, and at one point
+showed the error “not responding”
+
+5.​ Insights & Recommendations
+Key Findings
+
+3
+4
+
+Strengths:
+●​ Works with multiple operating systems
+●​ Desktop app is easy to download
+●​ Similar to Google Docs or Microsoft Office
+●​ Software is lightweight and is not taxing on your computer
+Weaknesses:
+●​ Collects more data than some users would prefer
+●​ Expensive, many of the main features are not free
+
+Alternative Tools:
+
+●​ CryptPad
+●​ LibreOffice + Nextcloud
+●​ Etherpad
+
+Suggested Improvements
+
+●​ Expand a public issue tracker, and provide faster security patch
+responses
+●​ Reduce data collection or make it Opt-in
+●​ There’s room to build a stronger plugin ecosystem to support
+unique CSO needs (e.g., anonymization tools, metadata
+scrubbing, redaction).
+
+License
+
+AGPL v3
+
+Cost/Resource Implications
+
+Total Cost of Ownership:
+●​ DocSpace Pricing3
+○​ Startup: Free (Cloud)
+○​ Business: $20/month (Cloud)
+○​ Enterprise 6550/server (On-premises)
+○​ Nonprofits can request a discount4
+●​ Limited other costs required for software
+
+https://www.onlyoffice.com/docspace-prices.aspx
+https://www.onlyoffice.com/nonprofit-organizations.aspx
+
+Why is this useful to civil
+societies in authoritarian
+environments?
+
+●​ Civil society organizations (CSOs) may run ONLYOFFICE
+wholly on local infrastructure, removing the need for external
+cloud services that could be watched, stopped, or subpoenaed.
+●​ ONLYOFFICE can operate in offline or air-gapped situations,
+which is critical in locations with inconsistent internet or
+planned shutdowns.
+
+

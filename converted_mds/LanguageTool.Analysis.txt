@@ -1,0 +1,426 @@
+Testing & Evaluation Sheet
+
+LanguageTool
+1.​ Tool Overview
+Name:
+
+Language Tool
+
+Category:
+
+Language Tool
+
+Purpose:
+
+Open-source AI writing assistant that detects grammar, spelling, and
+style errors in multiple languages to improve writing.
+
+Date Tested
+
+4/29/2025
+
+Status:
+
+Deployed
+​ Operational - Actively running/maintained
+​ In Testing - Currently being evaluated or piloted
+​ Inactive/Deprecated - No longer maintained or functional
+
+Deployment Architecture:
+
+​ A standalone software - Runs entirely locally (e.g., runs on
+computer and doesn’t depend on external server)
+
+​ A locally hosted service with separate server and client
+component - Run both backend/frontend yourself (e.g., backend
+could be on a local network, or self-hosted on cloud)
+​ A service with a local client that’s hosted by a third party - You
+install a client on your device, but it connects to and depends on a
+remote server (e.g., Signal: install app (client), but Signal’s
+servers handle message relaying, etc.)
+​ A service that is hosted by a third party but can also be self-hosted
+Version:
+
+Browser: 8.19.4
+Windows: 1.1.0.0
+Mobile: 1.2.3
+
+2.​ Installation & Setup
+OS Compatibility
+
+Browser: Chrome, Microsoft Edge, Mozilla Firefox, Safari, Opera
+Desktop: macOS, Windows, Linux
+Mobile: iOS, Android
+
+Installation Manual:
+
+No
+
+Installation Steps:
+
+1.​ Go to Languagetool.org
+2.​ Click on the hamburger menu and go to the respective OS page
+3.​ Click on the appropriate OS you are using
+4.​ Download from the respective store or click the “Alternative
+download” button
+Note:
+
+Mention if command-line
+setup or special
+configurations are needed
+
+No special commands are needed to install
+
+Common Installation Issues
+& Fixes:
+
+N/A
+
+User Documentation:
+
+Yes
+
+Required Technical
+Knowledge
+
+Beginner
+
+3.​ Testing & Evaluation
+Category
+Operational Functionality:
+
+Details
+Functionality
+​ The tool is mostly non-functional with many broken
+features and bugs.
+​ Several broken features or bugs
+​ Minor bugs or issues
+​ Mostly functional with few bugs or no bugs
+​ Fully functional with no bugs
+Note: Browser extension and mobile app worked as intended,
+however desktop app downloaded but never opened
+Internet Dependence:
+●​ Tool requires use of the internet (unless you
+download the desktop version which can be used
+offline).
+●​ Functions on a 2G & 3G network, however speeds
+may vary
+Localization & Language Support
+●​ Has 30 different languages in various stages of
+localization
+○​ Chinese [does not specify simplified or
+traditional], Japanese
+
+Score
+2.7
+
+○​ Note: Chinese & Japanese as seems to be in
+the process of localization with minimal code
+for translation
+●​ Very active localization community 1
+Mobile Accessibility
+●​ Mobile application functions as intended
+●​ Some errors with grammatical issues
+●​ Works with other languages and automatically
+changes the language it fixes grammar for
+Usability for Non-Technical
+Users
+
+1
+
+Ease of Installation & Deployment
+●​ Browser:
+○​ Easy to install as it is a one click process
+from the webstore
+○​ Took under 10 minutes to install
+●​ Desktop:
+○​ Easy to install, can either install from the OS
+respective webstore or click the download
+button and download the file there
+○​ Took under 10 minutes to install
+●​ App:
+○​ Easy to install as it is a one click process
+from the webstore
+○​ Took under 10 minutes to install
+●​ FAQ does not provide a date of the last update date.
+○​ Note: FAQ page is limited with few pages
+User Onboarding Experience
+●​ Browser:
+○​ Easy to install as it is a one click process
+from the webstore
+○​ Took under 10 minutes to install
+●​ Desktop:
+○​ Easy to install, can either install from the OS
+respective webstore or click the download
+button and download the file there
+○​ Took under 10 minutes to install
+●​ App:
+○​ There is in-app pop ups telling the user what
+settings they have to allow
+○​ Both describes and provides images
+Technical Experience Level Required
+●​ Yes, the installation process is easy
+●​ Interface is menu driven with no commands needed
+
+https://dev.languagetool.org/languages
+
+4.7
+
+Security & Privacy
+Strength
+
+Encryption Standards
+●​ Does not encrypt any data
+●​ Only mention of data security is “commercially
+reasonable steps to protect your personal data from
+unauthorized access…”2
+Known Strength resilience
+●​ The website “Langugetool.org” is not being blocked
+by China’s Firewall
+●​ Does not have built in circumvention software
+●​ No known risks, however there is no publicly
+available security audits
+Comparison with Known Standards
+●​ Within website, reviewers find the software safe and
+reliable
+Data Minimization
+When you use any of our Services, we collect the following
+information:
+●​ Usage information (such as the date and time of
+visits, pages viewed, links to/from any page, and time
+spent in a session)
+●​ Device information (such as your internet protocol
+(IP) address, Internet service provider, operating
+system, computer model, language settings and CPU
+details, referrer URL, time zone information, data
+volume transferred, access status/ HTTP status code,
+and web browser type)
+●​ Inference Information about your usage of
+LanguageTool, such as whether you are a frequent
+document uploader or user of a particular feature.
+●​ Location information (approximated, based on your
+IP address).
+When you use our Apps and Extensions, we collect the
+following information:
+●​ Date and time of your usage
+●​ Length of the text
+●​ Language of the input text (but not the text itself)
+●​ Duration of processing
+●​ Number and type of errors detected, the page from
+which the request was sent (e.g. languagetool.org)
+●​ App or extension version number
+●​ Date of installation
+●​ A randomly generated ID assigned to the input text
+
+2
+
+https://languagetool.org/legal/privacy#part-one-data-security
+
+2.6
+
+●​ In the event you uninstall, we also collect the number
+of times the add-on was used and the URL of the
+page where the add-on was last used.
+●​ An anonymously generated internal ID for error rules
+whenever you accept or ignore correction
+suggestions. When you ignore a suggestion, we also
+store the text fragment underlined as incorrect and 15
+characters to the right and left of it to track and avoid
+future errors in our system.
+●​ In the rare circumstance that you experience an
+internal software error, we may store an anonymized
+record of the error for up to 14 days so that we can
+identify and fix the issue.
+●​ To improve the speed of our software, we store
+checked records and the errors found in them for up
+to 15 minutes on our servers in the main memory (not
+on a permanent storage medium). The storage is done
+without IP address or other information that would
+allow the records to be assigned to a person.
+●​ Only if you have an account on languagetool.org and
+if you are logged into the add-on with that account:
+Our extension contacts our servers periodically
+(about once a day) to let us know that you are an
+active user. The data collected for this purpose
+includes your browser type (e.g. Firefox) and the
+email address connected to the account you’re using.
+This allows us to track user activity and improve our
+software.
+Privacy Policy Accessibility and Clarity
+●​ The privacy policy is available on the bottom of the
+website. The language is the policy is easy for a
+native English speaker to read and understand
+Maintenance/Sustainability
+
+Community support
+●​ There is a LanguageTool Forum to ask for help
+Development active status
+●​ Most recent update 3/27/2025
+●​ Development team is quick often
+Funding and Sponsorship
+●​ LanguageTool is part of the larger company Learneo
+●​ Langue Tool has paid versions
+●​ The company seems to be financially stable
+
+4.3
+
+Performance / Effectiveness
+& Reliability
+
+Testing Environment Setup:
+●​ Device: HP Zbook 11th Gen Intel(R) Core(TM)
+i7-11800H @ 2.30GHz
+●​ OS: Windows
+
+3.0
+
+●​ Network: Wifi
+User Experience Observations
+●​ App: App is decently responsive with a couple of
+seconds for the software to detect grammar issues
+●​ Desktop: N/A was not able to open software
+●​ Browser: App is decently responsive with a couple
+of seconds for the software to detect grammar issues
+Speed & Responsiveness:
+●​ Loading time: The initial load of google docs is
+relatively slow
+Resource Usage:
+●​ Using Lighthouse:
+○​ The page loads slowly and is not efficient
+○​ ~30–50 ms — good network latency
+○​ Initial document load pulls around 10–20 MB
+of assets
+Resource Usage:
+●​ Memory Usage: ~39,256K
+●​ CPU: 0.2 %
+Network Performance:
+●​ Low bandwidth and low latency under normal
+conditions. It is unlikely to cause significant network
+slowdowns unless very large texts are checked
+repeatedly in a short period.
+Reliability
+●​ There are available reviews on the webstores
+●​ No readily available 3rd party audits
+●​ Software is consistent in and functional
+Deployment
+Considerations:
+
+Open Source & Transparency:
+●​ Yes, all of the code is available on their Github page
+Cloud vs. Local Deployment:
+●​ It can be run via the cloud or through local deployment
+Dependencies:
+●​ Dependencies are well documented on their Github page
+●​ Dependencies are not needed to use the software
+Post-Deployment Maintenance
+●​ Yes, relatively easy. Once set up, the local server can run
+continuously with minimal upkeep
+●​ Configuration files and documentation make updates
+straightforward.
+●​ For Docker users, updates involve simply pulling the latest
+image and restarting the container.
+●​ The project is open-source and modular, with good structure
+and clear file organization
+
+Merge/Sustainability:
+●​ LanguageTool is actively maintained with regular commits.
+●​ Community contributions are welcomed, especially for new
+languages or rules.
+●​ There is a contributors guide available for first-time
+developers.
+●​ The GitHub repository follows a typical fork-and-pull-request
+workflow
+
+4.​ Testing Scenarios
+●​ Basic Usage
+
+Mobile
+●​ Able to type text, upload text, type in multiple languages
+●​ Required users to sign in
+Desktop
+●​ Was not able to open the software.
+●​ Download both through the Windows App store and through
+their website.
+Browser
+●​ Integrated with Google Docs efficiently, took a couple of
+seconds for software to double-check the spelling and grammar
+after typing
+●​ Able to use without having to sign in
+●​ Able to add words to a personal dictionary
+
+●​ Copy & Pasting
+
+Website
+●​ Able to copy and paste text into their website grammar checker
+●​ Only available for 2,000 characters in their free version ​
+
+5.​ Insights & Recommendations
+Key Findings
+
+Strengths:
+●​ Simple interface suitable for both technical and non-technical
+users.
+●​ Provides instant grammar, spelling, and style suggestions while
+typing.
+●​ Allows for personal dictionaries and rule adjustments.
+Weaknesses:
+●​ The browser extension relies on cloud-based checks unless
+self-hosted
+●​ Restricts advanced checks and text length unless upgraded.
+●​ Performance testing showed extensions can impact load time
+and responsiveness.
+
+Suggested Improvements
+
+●​ Add full offline availability
+●​ Increase security protocols with end-to-end encryption
+
+Alternative Tools:
+
+Grammalecte, Vale
+
+License
+
+LGPL-2.1 license
+
+Cost/Resource Implications
+
+Total Cost of Ownership:
+Pricing Options
+●​ Free Version:​
+Available at no cost. It provides basic grammar and spelling
+checks, but has limited advanced features and shorter text
+length limits.
+●​ Premium (for individuals):​
+Costs around $59.90 per year (or about $4.99 per month if
+billed annually). This includes advanced grammar and style
+checking, enhanced vocabulary suggestions, and the ability to
+check longer texts (up to around 150,000 characters at once).
+●​ Teams (for businesses):​
+Starts at about $109 per user per year. It includes all Premium
+features plus team management functions, centralized billing,
+and options for organizational use.
+●​ Enterprise Plans:​
+Pricing is customized based on the organization's needs.
+Enterprise plans offer features like API access for integration
+into your own systems, service-level agreements (SLAs),
+enhanced support, and deployment flexibility (including
+self-hosted options).
+●​ Self-Hosting the Open-Source Version:​
+The open-source version of LanguageTool is free under an
+LGPL license. However, self-hosting comes with indirect
+costs: you’ll need to pay for server infrastructure, allocate IT
+staff time for setup and maintenance, and handle updates and
+security patches yourself. No official technical support is
+included unless separately contracted.
+
+Why is this useful to civil
+societies in authoritarian
+environments?
+
+Improves language communication, allowing for CSOs to better
+communicate their ideas. Since the software doesn’t have any
+circumvention built into the software, the risk of this software being
+blocked is lower.
+
+
